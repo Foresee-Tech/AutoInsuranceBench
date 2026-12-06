@@ -1,7 +1,7 @@
 [
  {
   "household": "wa-two",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "outcome": "other_price",
   "right_price_within_30_min": false,
   "any_price_within_30_min": true,
@@ -634,7 +634,7 @@
  },
  {
   "household": "or-clean",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "outcome": "right_price",
   "right_price_within_30_min": true,
   "any_price_within_30_min": true,
@@ -1376,7 +1376,7 @@
  },
  {
   "household": "az-older",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "outcome": "right_price",
   "right_price_within_30_min": true,
   "any_price_within_30_min": true,
@@ -2079,7 +2079,7 @@
  },
  {
   "household": "co-young",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "outcome": "right_price",
   "right_price_within_30_min": true,
   "any_price_within_30_min": true,
@@ -2798,7 +2798,7 @@
  },
  {
   "household": "nv-incident",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "outcome": "right_price",
   "right_price_within_30_min": true,
   "any_price_within_30_min": true,
@@ -3697,7 +3697,7 @@
  },
  {
   "household": "ca-dui-sr22-two-car",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "outcome": "right_price",
   "right_price_within_30_min": true,
   "any_price_within_30_min": true,
@@ -4313,7 +4313,7 @@
  },
  {
   "household": "ca-family-teen-three-car",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "outcome": "right_price",
   "right_price_within_30_min": true,
   "any_price_within_30_min": true,
@@ -4913,7 +4913,7 @@
  },
  {
   "household": "va-young-reckless",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "outcome": "right_price",
   "right_price_within_30_min": true,
   "any_price_within_30_min": true,
@@ -5678,7 +5678,7 @@
  },
  {
   "household": "sc-sr22-lapse-two-car",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "outcome": "right_price",
   "right_price_within_30_min": true,
   "any_price_within_30_min": true,
@@ -6449,7 +6449,7 @@
  },
  {
   "household": "ky-retirees-two-car",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "outcome": "right_price",
   "right_price_within_30_min": true,
   "any_price_within_30_min": true,

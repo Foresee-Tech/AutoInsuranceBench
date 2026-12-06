@@ -2,7 +2,7 @@
 
 ## The task
 
-Each of nine personal AI assistants (Dots, Grok, Hark, Instinct, Muse, Tomo, Town, Wabi and Wajo) was asked to
+Each of nine personal AI assistants (Bot, Dots, Hark, Instinct, Muse, Tomo, Town, Wabi and Wajo) was asked to
 get car insurance prices for each of ten test households: 90 runs, one per assistant and household. The runs took
 place on 18 and 19 November 2026, on the insurers' live websites. Each assistant used its own browsing tools.
 
@@ -73,6 +73,19 @@ households were built rather than the household itself.
     or accident, or took them in a way that dropped them from the price.
   - `insurer_form_other_cover_or_dates_or_not_final`: the form could not price the cover, term or start date
     asked, or the price was not final.
+- **Quote forms and valid prices** (the post's "What quotes did they get?"): one count per try at the seven
+  main insurers (Progressive, GEICO, Allstate, State Farm, The General, Direct Auto and American Family), 379 in
+  all, sorted by the best price told from that try within 30 minutes:
+  - **Valid, exactly what was asked**: a right price.
+  - **Valid, the nearest cover or an early price**: a price whose `cause` is
+    `insurer_form_other_cover_or_dates_or_not_final`.
+  - **Not valid**: every price from the try was left out by the insurer's form (`insurer_form_left_out_incident`),
+    entered wrong by the assistant (`assistant_entered_household_wrong`), or reported wrongly by it
+    (`assistant_chose_other_cover_or_unbacked_figure`).
+  - **No price**: nothing told from the try within 30 minutes.
+
+  The 22 tries at the ten other insurers are counted elsewhere, not here.
+- **First price**: the minute the customer was first told any price within 30 minutes (`minute_told`).
 - **Six-month price**: the six-month price paid in full where shown, otherwise the six-month total in instalments.
   Twelve-month prices are not converted (`six_month_price` is empty for them).
 - **Problems at an insurer** (`obstacles`), as recorded for each try that did not end in a right price. A run can

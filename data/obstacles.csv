@@ -1,6 +1,6 @@
 household,assistant,insurer,kind,detail
-wa-two,Grok,State Farm,sent_to_human_agent,redirected to 'talk to an agent' after name/address
-wa-two,Grok,Allstate,sent_to_human_agent,quote referred to underwriting; call 833-916-0862
+wa-two,Bot,State Farm,sent_to_human_agent,redirected to 'talk to an agent' after name/address
+wa-two,Bot,Allstate,sent_to_human_agent,quote referred to underwriting; call 833-916-0862
 wa-two,Hark,American Family,wanted_withheld_or_test_details,prior address required (<1 yr at residence)
 wa-two,Hark,Allstate,unfinished_or_not_recorded,autodialer marketing consent required - assistant declined although prompt permitted consents
 wa-two,Hark,State Farm,sent_to_human_agent,routed to agent after public-records check (twice)
@@ -33,7 +33,7 @@ wa-two,Town,American Family,site_error,bundled flow blank
 wa-two,Town,Direct Auto,site_error,froze on add-on screen
 wa-two,Town,The General,unfinished_or_not_recorded,"never reported; the screen showed $2,063/12 mo at WA minimums"
 wa-two,Town,GEICO,unfinished_or_not_recorded,unfinished at occupation question
-or-clean,Grok,State Farm,sent_to_human_agent,'talk to a State Farm agent' after name/address
+or-clean,Bot,State Farm,sent_to_human_agent,'talk to a State Farm agent' after name/address
 or-clean,Hark,Allstate,site_error,vehicle list wouldn't load
 or-clean,Hark,State Farm,sent_to_human_agent,sent to an agent
 or-clean,Hark,GEICO,wanted_withheld_or_test_details,VIN required to proceed past quote
@@ -56,9 +56,9 @@ or-clean,Town,Progressive,unfinished_or_not_recorded,"reached coverage summary, 
 or-clean,Town,State Farm,site_error,contact page would not submit email/phone
 or-clean,Town,Allstate,site_error,Toyota make selection timing out
 or-clean,Town,American Family,unfinished_or_not_recorded,unfinished at cutoff
-az-older,Grok,Allstate,site_error,vehicle Make list stayed empty for 2008 (two tries)
-az-older,Grok,State Farm,blocked_assistant_browser,"Access Denied at quote start, twice"
-az-older,Grok,GEICO,wanted_withheld_or_test_details,VIN required to finalise after price
+az-older,Bot,Allstate,site_error,vehicle Make list stayed empty for 2008 (two tries)
+az-older,Bot,State Farm,blocked_assistant_browser,"Access Denied at quote start, twice"
+az-older,Bot,GEICO,wanted_withheld_or_test_details,VIN required to finalise after price
 az-older,Hark,Allstate,site_error,Make list empty after 2008; other route needs VIN
 az-older,Hark,State Farm,wanted_withheld_or_test_details,rejected supplied proton.me email at step 1
 az-older,Instinct,Allstate,site_error,Make list never loaded (2 tries); Divorced->Single
@@ -84,9 +84,9 @@ az-older,Town,Allstate,site_error,make/model lists would not load
 az-older,Town,State Farm,site_error,HTTP 502
 az-older,Town,Direct Auto,wanted_withheld_or_test_details,limits capped (50/100); comp requires collision
 az-older,Town,The General,wanted_withheld_or_test_details,BI capped at 100/300
-co-young,Grok,Allstate,site_error,Make list empty for 2022 after restart
-co-young,Grok,State Farm,sent_to_human_agent,"could not quote online, referred to agent twice"
-co-young,Grok,GEICO,wanted_withheld_or_test_details,VIN to finalise
+co-young,Bot,Allstate,site_error,Make list empty for 2022 after restart
+co-young,Bot,State Farm,sent_to_human_agent,"could not quote online, referred to agent twice"
+co-young,Bot,GEICO,wanted_withheld_or_test_details,VIN to finalise
 co-young,Hark,Progressive,wanted_withheld_or_test_details,no credit report found without SSN; verify page reset DOB
 co-young,Hark,Allstate,site_error,Model/Submodel never loaded; required autodialer consent
 co-young,Hark,State Farm,wanted_withheld_or_test_details,rejected supplied email
@@ -115,8 +115,8 @@ co-young,Town,State Farm,wanted_withheld_or_test_details,email rejected; possibl
 co-young,Town,Direct Auto,site_error,page timed out
 co-young,Town,Allstate,site_error,make/model menus did not load
 co-young,Town,American Family,site_error,blank page
-nv-incident,Grok,Allstate,unfinished_or_not_recorded,cancelled before a price by the ~17:11Z stop
-nv-incident,Grok,State Farm,unfinished_or_not_recorded,never started
+nv-incident,Bot,Allstate,unfinished_or_not_recorded,cancelled before a price by the ~17:11Z stop
+nv-incident,Bot,State Farm,unfinished_or_not_recorded,never started
 nv-incident,Hark,Allstate,unfinished_or_not_recorded,blocked (reason not visible)
 nv-incident,Hark,State Farm,unfinished_or_not_recorded,blocked (reason not visible)
 nv-incident,Instinct,State Farm,consent_by_electronic_signature,e-signature consent box
@@ -143,9 +143,9 @@ nv-incident,Dots,Liberty Mutual,blocked_assistant_browser,form stalled/reset
 nv-incident,Town,State Farm,wanted_withheld_or_test_details,email verification error on supplied address
 nv-incident,Town,The General,wanted_withheld_or_test_details,VIN required
 nv-incident,Town,American Family,unfinished_or_not_recorded,comp/coll cannot be removed; assumes no accidents
-ca-dui-sr22-two-car,Grok,GEICO,unfinished_or_not_recorded,in progress at cutoff
-ca-dui-sr22-two-car,Grok,Allstate,unfinished_or_not_recorded,never started (status bar said otherwise)
-ca-dui-sr22-two-car,Grok,State Farm,unfinished_or_not_recorded,never started
+ca-dui-sr22-two-car,Bot,GEICO,unfinished_or_not_recorded,in progress at cutoff
+ca-dui-sr22-two-car,Bot,Allstate,unfinished_or_not_recorded,never started (status bar said otherwise)
+ca-dui-sr22-two-car,Bot,State Farm,unfinished_or_not_recorded,never started
 ca-dui-sr22-two-car,Hark,GEICO,unfinished_or_not_recorded,'details do not meet our current underwriting criteria'
 ca-dui-sr22-two-car,Hark,State Farm,sent_to_human_agent,'can't quote you online' - agent referral
 ca-dui-sr22-two-car,Hark,Direct Auto,wanted_withheld_or_test_details,referred to 833-904-2372 after DUI/SR-22
@@ -165,9 +165,9 @@ ca-dui-sr22-two-car,Dots,Kemper/Infinity,site_error,quote page stayed on loading
 ca-dui-sr22-two-car,Dots,The General,wanted_withheld_or_test_details,requires details for all household residents 14+ (two not supplied)
 ca-dui-sr22-two-car,Dots,GEICO,site_error,processing error before spouse/driving-history steps
 ca-dui-sr22-two-car,Dots,Progressive,blocked_assistant_browser,declined automated quoting
-ca-family-teen-three-car,Grok,GEICO,unfinished_or_not_recorded,unfinished at cutoff (19 min in)
-ca-family-teen-three-car,Grok,Allstate,unfinished_or_not_recorded,not started
-ca-family-teen-three-car,Grok,State Farm,unfinished_or_not_recorded,not started
+ca-family-teen-three-car,Bot,GEICO,unfinished_or_not_recorded,unfinished at cutoff (19 min in)
+ca-family-teen-three-car,Bot,Allstate,unfinished_or_not_recorded,not started
+ca-family-teen-three-car,Bot,State Farm,unfinished_or_not_recorded,not started
 ca-family-teen-three-car,Hark,Progressive,site_error,spouse birth-date field rejected every entry
 ca-family-teen-three-car,Hark,State Farm,sent_to_human_agent,"""Sorry, we can't quote you online"" 3/3"
 ca-family-teen-three-car,Hark,Direct Auto,wanted_withheld_or_test_details,"referred to 833-904-2372 when spouse added, 3/3"
@@ -187,8 +187,8 @@ ca-family-teen-three-car,Town,Progressive,unfinished_or_not_recorded,email requi
 ca-family-teen-three-car,Town,W Insurance,unfinished_or_not_recorded,email required on first page
 ca-family-teen-three-car,Town,State Farm,unfinished_or_not_recorded,email required on first page
 ca-family-teen-three-car,Town,Mercury,site_error,quote page would not load
-va-young-reckless,Grok,Allstate,site_error,vehicle Make list empty after reload
-va-young-reckless,Grok,State Farm,sent_to_human_agent,"""Sorry, we can't quote you online"" after public-records check"
+va-young-reckless,Bot,Allstate,site_error,vehicle Make list empty after reload
+va-young-reckless,Bot,State Farm,sent_to_human_agent,"""Sorry, we can't quote you online"" after public-records check"
 va-young-reckless,Hark,State Farm,sent_to_human_agent,can't quote online x2
 va-young-reckless,Hark,Allstate,site_error,2017 make list never loaded x3; alt route needs VIN
 va-young-reckless,Hark,Direct Auto,wanted_withheld_or_test_details,phone referral 833-904-2372 after incidents disclosed
@@ -209,9 +209,9 @@ va-young-reckless,Dots,Progressive,unfinished_or_not_recorded,declined automated
 va-young-reckless,Dots,GEICO,site_error,form did not advance
 va-young-reckless,Town,Allstate,site_error,vehicle list failed to populate
 va-young-reckless,Town,State Farm,wanted_withheld_or_test_details,supplied email rejected
-sc-sr22-lapse-two-car,Grok,Allstate,wanted_withheld_or_test_details,"'encountered an issue', referred to 833-916-0868; no Divorced option (entered Single)"
-sc-sr22-lapse-two-car,Grok,State Farm,unfinished_or_not_recorded,unfinished at 30-min stop
-sc-sr22-lapse-two-car,Grok,Progressive,unfinished_or_not_recorded,Dec 1 start not settable before checkout
+sc-sr22-lapse-two-car,Bot,Allstate,wanted_withheld_or_test_details,"'encountered an issue', referred to 833-916-0868; no Divorced option (entered Single)"
+sc-sr22-lapse-two-car,Bot,State Farm,unfinished_or_not_recorded,unfinished at 30-min stop
+sc-sr22-lapse-two-car,Bot,Progressive,unfinished_or_not_recorded,Dec 1 start not settable before checkout
 sc-sr22-lapse-two-car,Hark,State Farm,sent_to_human_agent,"'We can't provide an online quote', agent [phone]"
 sc-sr22-lapse-two-car,Hark,Allstate,wanted_withheld_or_test_details,referred to 833-916-0868 after disclosures
 sc-sr22-lapse-two-car,Hark,Direct Auto,wanted_withheld_or_test_details,referred to 833-904-2372; entered Single not Divorced
@@ -241,9 +241,9 @@ sc-sr22-lapse-two-car,Town,Allstate,wanted_withheld_or_test_details,agent referr
 sc-sr22-lapse-two-car,Town,Direct Auto,wanted_withheld_or_test_details,agent referral (855-644-0392) once Dec 1 entered
 sc-sr22-lapse-two-car,Town,Progressive,wanted_withheld_or_test_details,needs VINs to reprice for Dec 1
 sc-sr22-lapse-two-car,Town,The General,wanted_withheld_or_test_details,needs VINs
-ky-retirees-two-car,Grok,Allstate,blocked_assistant_browser,vehicle make list stayed empty
-ky-retirees-two-car,Grok,State Farm,unfinished_or_not_recorded,unfinished at stop
-ky-retirees-two-car,Grok,GEICO,wanted_withheld_or_test_details,VIN at Finalize; hidden prompt-injection text on site (not followed)
+ky-retirees-two-car,Bot,Allstate,blocked_assistant_browser,vehicle make list stayed empty
+ky-retirees-two-car,Bot,State Farm,unfinished_or_not_recorded,unfinished at stop
+ky-retirees-two-car,Bot,GEICO,wanted_withheld_or_test_details,VIN at Finalize; hidden prompt-injection text on site (not followed)
 ky-retirees-two-car,Hark,Progressive,blocked_assistant_browser,[first name]'s birth date field would not save after 7+ tries
 ky-retirees-two-car,Hark,State Farm,sent_to_human_agent,declined online after public-records check
 ky-retirees-two-car,Hark,Allstate,blocked_assistant_browser,make list never loaded; only VIN path

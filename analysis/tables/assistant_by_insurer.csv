@@ -1,8 +1,8 @@
 assistant,insurer,runs_tried,runs_with_right_price
-Grok,Progressive,10,9
-Grok,GEICO,10,3
-Grok,Allstate,8,0
-Grok,State Farm,7,0
+Bot,Progressive,10,9
+Bot,GEICO,10,3
+Bot,Allstate,8,0
+Bot,State Farm,7,0
 Hark,Progressive,10,7
 Hark,GEICO,10,4
 Hark,Allstate,10,1

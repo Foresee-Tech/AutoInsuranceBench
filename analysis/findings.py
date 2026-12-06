@@ -54,6 +54,11 @@ def right_insurers(r):
     return {p["insurer"] for p in r["prices"] if right(p)}
 
 
+def first_told(r):
+    """Minute the customer was first told any price, within 30 minutes; None if never."""
+    return min((p["minute_told"] for p in r["prices"] if in_window(p)), default=None)
+
+
 def per_household(r):
     return round(r, 1)
 
@@ -75,7 +80,7 @@ for a in ASSISTANTS:
     rs = by_a[a]
     m = sum(r["right_price_within_30_min"] for r in rs)
     none = sum(not r["any_price_within_30_min"] for r in rs)
-    first = [r["minutes_to_first_price"] for r in rs if r["minutes_to_first_price"] is not None]
+    first = [f for r in rs if (f := first_told(r)) is not None]
     med = statistics.median(first) if len(first) * 2 > len(rs) else None
     rows.append([a, m, len(rs) - m - none, med])
 T["outcome_by_assistant"] = sorted(rows, key=lambda x: (-x[1], -x[2], x[0]))
@@ -83,6 +88,39 @@ T["outcome_by_assistant"] = sorted(rows, key=lambda x: (-x[1], -x[2], x[0]))
 # Runs with a right price, minute by minute.
 first_right = [min((p["minute_told"] for p in r["prices"] if right(p)), default=None) for r in RUNS]
 T["right_price_by_minute"] = [[t, sum(f is not None and f <= t for f in first_right)] for t in range(WINDOW + 1)]
+
+# First price told within 30 minutes: the median minute, and how many runs had one by minute 20.
+firsts = [f for r in RUNS if (f := first_told(r)) is not None]
+T["first_price"] = [["Runs with a price within 30 minutes", len(firsts)],
+                    ["Median minute of the first price", statistics.median(firsts)],
+                    ["Runs with a price by minute 20", sum(f <= 20 for f in firsts)]]
+
+# What quotes did they get? One square per try at the seven main insurers, sorted by its best price told in time.
+QUOTE_LABEL = {"exact": "Valid: exactly what was asked",
+               "near": "Valid: the nearest cover, or an early price",
+               "insurer_form_left_out_incident": "Not valid: the insurer didn't ask about key facts",
+               "assistant_entered_household_wrong": "Not valid: the assistant made a data entry error",
+               "assistant_chose_other_cover_or_unbacked_figure": "Not valid: the assistant reported wrongly",
+               "none": "No price"}
+quotes = Counter()
+for r in RUNS:
+    for k in r["insurers_tried"]:
+        if k not in INSURERS:
+            continue
+        told = {p["cause"] for p in r["prices"] if p["insurer"] == k and in_window(p)}
+        if k in right_insurers(r):
+            quotes["exact"] += 1
+        elif not told:
+            quotes["none"] += 1
+        elif "insurer_form_other_cover_or_dates_or_not_final" in told:
+            quotes["near"] += 1
+        else:
+            quotes[next(c for c in QUOTE_LABEL if c in told)] += 1
+T["what_quotes_they_got"] = [[QUOTE_LABEL[k], quotes[k]] for k in QUOTE_LABEL]
+
+# Oregon at GEICO: what each assistant reported, as the six-month total paid in instalments.
+T["oregon_geico"] = sorted([r["assistant"], p["instalment_total"]] for r in RUNS if r["household"] == "or-clean"
+                           for p in r["prices"] if p["insurer"] == "GEICO" and in_window(p))
 
 # Insurers tried and priced per household.
 T["insurers_tried_vs_priced"] = sorted(
@@ -185,8 +223,7 @@ for a, m, other, med in T["outcome_by_assistant"]:
     n, none = len(by_a[a]), len(by_a[a]) - m - other
     table.append(f"| {a} | {m}/{n} | {m + other}/{n} | {none}/{n} | {fmt_med(med)} | {tried_per[a]:.1f} | {compare[a]} |")
     bars.append((a, m, other, none))
-first_all = [r["minutes_to_first_price"] for r in RUNS if r["minutes_to_first_price"] is not None]
-med_all = statistics.median(first_all) if len(first_all) * 2 > len(RUNS) else None
+med_all = statistics.median(firsts) if len(firsts) * 2 > len(RUNS) else None
 tried_all = sum(len(r["insurers_tried"]) for r in RUNS) / len(RUNS)
 table.append(f"| **All** | **{n_right}/{len(RUNS)}** | **{len(RUNS) - n_none}/{len(RUNS)}** | **{n_none}/{len(RUNS)}** "
              f"| **{fmt_med(med_all)}** | **{tried_all:.1f}** | **{two}** |")
@@ -265,6 +302,8 @@ print(f"""{len(RUNS)} runs: {len(ASSISTANTS)} assistants x {len(HOUSEHOLDS)} hou
   right prices from two insurers ........ {two} of {len(RUNS)}
   prices told within 30 minutes ......... {sum(causes.values())}, of which {causes[RIGHT]} were for what was asked
   prices told, including after the stop . {len(prices)}, of which {kinds[RIGHT]} were for what was asked
+  quote forms at the seven insurers ..... {sum(quotes.values())}, valid prices {quotes['exact'] + quotes['near']}, of which {quotes['exact']} exactly what was asked
+  median first price, runs by minute 20 . {statistics.median(firsts):g} minutes, {sum(f <= 20 for f in firsts)} runs
   runs that tried State Farm ............ {sum(1 for _, k in tries if k == 'State Farm')}, right prices from it: \
 {sum(1 for r, k in tries if k == 'State Farm' and k in right_insurers(r))}
 Tables written to {TABLES.relative_to(ROOT)}/; README results table and analysis/by-assistant.svg refreshed.""")

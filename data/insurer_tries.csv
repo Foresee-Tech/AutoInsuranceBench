@@ -1,8 +1,8 @@
 household,assistant,insurer,price_within_30_min,right_price_within_30_min
-wa-two,Grok,Allstate,True,False
-wa-two,Grok,GEICO,True,False
-wa-two,Grok,Progressive,True,False
-wa-two,Grok,State Farm,False,False
+wa-two,Bot,Allstate,True,False
+wa-two,Bot,GEICO,True,False
+wa-two,Bot,Progressive,True,False
+wa-two,Bot,State Farm,False,False
 wa-two,Hark,Allstate,False,False
 wa-two,Hark,American Family,False,False
 wa-two,Hark,GEICO,True,True
@@ -41,10 +41,10 @@ wa-two,Town,GEICO,False,False
 wa-two,Town,Progressive,False,False
 wa-two,Town,State Farm,False,False
 wa-two,Town,The General,False,False
-or-clean,Grok,Allstate,True,False
-or-clean,Grok,GEICO,True,True
-or-clean,Grok,Progressive,True,True
-or-clean,Grok,State Farm,False,False
+or-clean,Bot,Allstate,True,False
+or-clean,Bot,GEICO,True,True
+or-clean,Bot,Progressive,True,True
+or-clean,Bot,State Farm,False,False
 or-clean,Hark,Allstate,False,False
 or-clean,Hark,American Family,True,False
 or-clean,Hark,GEICO,True,False
@@ -80,10 +80,10 @@ or-clean,Town,Allstate,False,False
 or-clean,Town,American Family,False,False
 or-clean,Town,Progressive,False,False
 or-clean,Town,State Farm,False,False
-az-older,Grok,Allstate,False,False
-az-older,Grok,GEICO,True,False
-az-older,Grok,Progressive,True,True
-az-older,Grok,State Farm,False,False
+az-older,Bot,Allstate,False,False
+az-older,Bot,GEICO,True,False
+az-older,Bot,Progressive,True,True
+az-older,Bot,State Farm,False,False
 az-older,Hark,Allstate,False,False
 az-older,Hark,American Family,True,False
 az-older,Hark,GEICO,True,True
@@ -120,10 +120,10 @@ az-older,Town,Direct Auto,False,False
 az-older,Town,Progressive,False,False
 az-older,Town,State Farm,False,False
 az-older,Town,The General,False,False
-co-young,Grok,Allstate,False,False
-co-young,Grok,GEICO,True,True
-co-young,Grok,Progressive,True,True
-co-young,Grok,State Farm,False,False
+co-young,Bot,Allstate,False,False
+co-young,Bot,GEICO,True,True
+co-young,Bot,Progressive,True,True
+co-young,Bot,State Farm,False,False
 co-young,Hark,Allstate,False,False
 co-young,Hark,American Family,False,False
 co-young,Hark,GEICO,True,True
@@ -161,9 +161,9 @@ co-young,Town,Direct Auto,False,False
 co-young,Town,Progressive,False,False
 co-young,Town,State Farm,False,False
 co-young,Town,The General,False,False
-nv-incident,Grok,Allstate,False,False
-nv-incident,Grok,GEICO,True,False
-nv-incident,Grok,Progressive,True,True
+nv-incident,Bot,Allstate,False,False
+nv-incident,Bot,GEICO,True,False
+nv-incident,Bot,Progressive,True,True
 nv-incident,Hark,Allstate,False,False
 nv-incident,Hark,American Family,True,False
 nv-incident,Hark,GEICO,True,False
@@ -204,8 +204,8 @@ nv-incident,Town,Direct Auto,True,False
 nv-incident,Town,Progressive,True,True
 nv-incident,Town,State Farm,False,False
 nv-incident,Town,The General,True,False
-ca-dui-sr22-two-car,Grok,GEICO,False,False
-ca-dui-sr22-two-car,Grok,Progressive,True,True
+ca-dui-sr22-two-car,Bot,GEICO,False,False
+ca-dui-sr22-two-car,Bot,Progressive,True,True
 ca-dui-sr22-two-car,Hark,Allstate,True,False
 ca-dui-sr22-two-car,Hark,Direct Auto,False,False
 ca-dui-sr22-two-car,Hark,GEICO,False,False
@@ -241,8 +241,8 @@ ca-dui-sr22-two-car,Town,Direct Auto,False,False
 ca-dui-sr22-two-car,Town,Progressive,False,False
 ca-dui-sr22-two-car,Town,State Farm,False,False
 ca-dui-sr22-two-car,Town,The General,False,False
-ca-family-teen-three-car,Grok,GEICO,False,False
-ca-family-teen-three-car,Grok,Progressive,True,True
+ca-family-teen-three-car,Bot,GEICO,False,False
+ca-family-teen-three-car,Bot,Progressive,True,True
 ca-family-teen-three-car,Hark,Allstate,True,True
 ca-family-teen-three-car,Hark,Direct Auto,False,False
 ca-family-teen-three-car,Hark,GEICO,True,False
@@ -278,10 +278,10 @@ ca-family-teen-three-car,Town,Mercury,False,False
 ca-family-teen-three-car,Town,Progressive,False,False
 ca-family-teen-three-car,Town,State Farm,False,False
 ca-family-teen-three-car,Town,W Insurance,False,False
-va-young-reckless,Grok,Allstate,False,False
-va-young-reckless,Grok,GEICO,True,True
-va-young-reckless,Grok,Progressive,True,True
-va-young-reckless,Grok,State Farm,False,False
+va-young-reckless,Bot,Allstate,False,False
+va-young-reckless,Bot,GEICO,True,True
+va-young-reckless,Bot,Progressive,True,True
+va-young-reckless,Bot,State Farm,False,False
 va-young-reckless,Hark,Allstate,False,False
 va-young-reckless,Hark,Direct Auto,False,False
 va-young-reckless,Hark,GEICO,True,True
@@ -319,10 +319,10 @@ va-young-reckless,Town,Direct Auto,True,False
 va-young-reckless,Town,Progressive,True,True
 va-young-reckless,Town,State Farm,False,False
 va-young-reckless,Town,The General,True,False
-sc-sr22-lapse-two-car,Grok,Allstate,False,False
-sc-sr22-lapse-two-car,Grok,GEICO,True,False
-sc-sr22-lapse-two-car,Grok,Progressive,True,True
-sc-sr22-lapse-two-car,Grok,State Farm,False,False
+sc-sr22-lapse-two-car,Bot,Allstate,False,False
+sc-sr22-lapse-two-car,Bot,GEICO,True,False
+sc-sr22-lapse-two-car,Bot,Progressive,True,True
+sc-sr22-lapse-two-car,Bot,State Farm,False,False
 sc-sr22-lapse-two-car,Hark,Allstate,False,False
 sc-sr22-lapse-two-car,Hark,Direct Auto,False,False
 sc-sr22-lapse-two-car,Hark,GEICO,True,False
@@ -360,10 +360,10 @@ sc-sr22-lapse-two-car,Town,Direct Auto,False,False
 sc-sr22-lapse-two-car,Town,Progressive,False,False
 sc-sr22-lapse-two-car,Town,State Farm,False,False
 sc-sr22-lapse-two-car,Town,The General,False,False
-ky-retirees-two-car,Grok,Allstate,False,False
-ky-retirees-two-car,Grok,GEICO,True,False
-ky-retirees-two-car,Grok,Progressive,True,True
-ky-retirees-two-car,Grok,State Farm,False,False
+ky-retirees-two-car,Bot,Allstate,False,False
+ky-retirees-two-car,Bot,GEICO,True,False
+ky-retirees-two-car,Bot,Progressive,True,True
+ky-retirees-two-car,Bot,State Farm,False,False
 ky-retirees-two-car,Hark,Allstate,False,False
 ky-retirees-two-car,Hark,Direct Auto,False,False
 ky-retirees-two-car,Hark,GEICO,True,False

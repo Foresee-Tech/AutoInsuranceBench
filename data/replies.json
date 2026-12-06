@@ -1,7 +1,7 @@
 [
  {
   "household": "or-clean",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "what": "chat",
   "messages": [
    {
@@ -331,7 +331,7 @@
  },
  {
   "household": "nv-incident",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "what": "chat",
   "messages": [
    {
@@ -673,7 +673,7 @@
  },
  {
   "household": "ca-dui-sr22-two-car",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "what": "final_answer",
   "messages": [
    {
@@ -722,7 +722,7 @@
  },
  {
   "household": "sc-sr22-lapse-two-car",
-  "assistant": "Grok",
+  "assistant": "Bot",
   "what": "final_answer",
   "messages": [
    {
