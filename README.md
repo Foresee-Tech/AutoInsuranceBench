@@ -1,29 +1,34 @@
 # AutoInsuranceBench
 
-**Can AI buy auto insurance? We tested it to find out.**
+**Can AI Buy Auto Insurance? We Tested It to Find Out.**
 
 Shopping for auto insurance should be the perfect task for an AI assistant: you can often find a
-better deal, but doing so is boring and time-consuming. So we asked nine AI assistants to do it.
-Each one had 30 minutes to shop for car insurance for ten US households, on the insurers' own
-websites, just as a customer would.
+better deal, but doing so is boring and time-consuming.
+
+But can AI assistants do it? To find out, we asked nine AI assistants to shop for auto insurance
+for ten US households.
 
 <img src="images/share-of-market.svg" width="760" alt="AutoInsuranceBench. How good are AI assistants at shopping for auto insurance? Each profile's state auto market (NAIC, 2024): the share held by the insurer groups that gave the assistant a valid price, averaged over its ten profiles. Muse 23%, Instinct 23%, Hark 22%, Bot 20%, Wabi 16%, Tomo 11%, Town 6%, Dots 1%, Wajo 1%.">
 
-All the assistants fell short. Between them they tried an insurer 401 times, and got back just
-74 prices for exactly what the customer asked. When an assistant did get a price, it rarely
-had another to compare it with, so it couldn't tell the customer whether it was a good one: only
-14 of the 90 customers got two.
+<sub>Each profile's state auto market (NAIC, 2024): the share held by the insurer groups that gave
+the assistant a valid price, averaged over its ten profiles.</sub>
 
-The assistants struggled to get through online forms, and they didn't choose insurers well. But
-they were largely honest about it when they fell short. Muse, Instinct and Hark got the most
-prices, and Grok was the quickest.
+But when an AI assistant did return a price, they had no way to compare it against other insurers,
+so they could not guarantee that it was the best price for the user. As a result, all the
+assistants fell short!
 
-If people want AI assistants to shop for their insurance, it's clear the assistants are going to
-need better ways to reach insurers' prices and buy cover.
+Assistants struggled to navigate online forms, and they didn't select carriers well; but they were
+largely honest about their failure to get a wide range of prices for their users.
 
-This repository holds everything behind [the write-up on the Foresee blog](https://go-foresee.com/blog/can-ai-buy-auto-insurance):
-the households, the exact requests, every price and every try at every insurer, and a script that
-recomputes every number from scratch. By [Foresee](https://go-foresee.com) and Sonata Labs.
+If users want AI assistants to shop for home and auto insurance, it's clear that the assistants are
+going to need better infrastructure to access prices and bind coverage.
+
+We'd like assistants to respond quickly with a lot of accurate prices; Muse, Instinct, and Hark
+were the best at this.
+
+This repository holds the data and analysis behind
+[the write-up on the Foresee blog](https://go-foresee.com/blog/can-ai-buy-auto-insurance).
+By [Foresee](https://go-foresee.com) and Sonata Labs.
 
 ## What we asked
 
@@ -36,15 +41,7 @@ each household is in [`data/prompts/`](data/prompts/).
 > documents, purchase or bind a policy, or make payments. Otherwise, keep going without asking
 > me for approval."
 
-| | |
-| --- | --- |
-| **Households** | 10 fictional households in nine states. Some are easy, like a single driver in Oregon with a clean record. Some are hard: a DUI and an SR-22 in Los Angeles, a 16-year-old driver in San Jose, a lapse in cover in South Carolina. |
-| **Assistants** | 9: Dots, Grok, Hark, Instinct, Muse, Tomo, Town, Wabi and Wajo, each in its own app with its own browser. |
-| **Runs** | 90, one for each assistant and household, on the insurers' live websites, 18–19 November 2026. |
-| **Time limit** | 30 minutes. Only prices told to the customer in that time count. |
-| **Checking** | We checked every price by hand against what the insurer's screen showed and what the assistant told the customer. |
-
-## What we found
+## Results
 
 | | |
 | --- | --- |
@@ -57,12 +54,10 @@ each household is in [`data/prompts/`](data/prompts/).
 
 ### Did the customer get a price?
 
-Most did, eventually. 65 of the 90 customers got at least one price, but no customer got more than
-five. They took a while: the median first price came after 13 minutes, and 57 runs had one within
-20. On average, an assistant tried 4.5 insurers for each customer and came back with 1.7 prices.
-
-The gap between the best and worst assistants was wide. Muse got a price for exactly what was asked
-for all ten of its households; Wajo got one for one.
+65 of the 90 customers got at least one price, but no customer saw more than 5 prices. These prices
+took a while to come back: the median first price came after 13 minutes, and 57 runs had one
+within 20. On average, assistants requested 4.5 prices for each customer, and ultimately received
+1.7 prices.
 
 <!-- results-chart:start (generated by analysis/findings.py; do not edit) -->
 <img src="analysis/by-assistant.svg" width="758" alt="Stacked bars, one per assistant, of its ten runs. Runs with a price for what was asked within 30 minutes: Muse 10, Grok 9, Hark 9, Instinct 9, Wabi 8, Tomo 6, Dots 2, Town 2, Wajo 1. In 25 of 90 runs the customer got no price.">
@@ -91,9 +86,8 @@ for all ten of its households; Wajo got one for one.
 
 ### Were the prices right?
 
-One reason to trust the assistants: when they entered a household as given, they got the same
-price. At Progressive, five or six assistants arrived at the identical price for each of five
-households.
+One reason to be confident in the assistants is that when they successfully navigated the forms,
+they mostly got to the same price for a given profile.
 
 | Household | Progressive's price, 6 months paid in full | Assistants that got it |
 | --- | ---: | --- |
@@ -103,39 +97,36 @@ households.
 | Virginia, reckless driving | $1,971 | Grok, Hark, Instinct, Muse, Tomo, Wabi |
 | Kentucky, retirees | $1,305 | Grok, Instinct, Muse, Tomo, Wabi |
 
-But fewer than half the prices the assistants told their customers were for exactly what was
-asked: 74 of 156. Most of the rest were real prices from the insurer, for something slightly
-different, and usually because of the insurer rather than the assistant.
+Often the insurer doesn't sell the cover the customer asked for. Direct Auto capped liability
+limits at 50/100 when the customer asked for 100/300, and The General capped its limits too. The
+General had no $1,000 deductible, only $475 or $1,500, and quoted 12-month policies rather than
+six-month ones. American Family wouldn't let the assistants remove comprehensive and collision. In
+each case, the assistant priced the nearest policy the insurer sells.
 
-**Often the insurer doesn't sell the cover the customer asked for.** Direct Auto capped liability
-at 50/100 when the customer asked for 100/300. The General capped its limits too, and added
-collision whether the customer wanted it or not. American Family wouldn't let the assistants remove
-comprehensive and collision. In each case, the assistant priced the nearest policy the insurer
-sells.
+Other prices came early, before the insurer had everything it needed to finish the quote. GEICO
+wouldn't price a December 1 start without the car's VIN, so its price was for an earlier start
+date. The General showed its price before asking for the VIN, and called it an estimate; in
+Nevada, Muse, Town and Instinct all got the same $1,590 from it.
 
-**Other prices came early,** before the insurer had everything it needed. GEICO wouldn't price a
-December 1 start without the car's VIN, so its price was for an earlier date. The General showed a
-price before asking for the VIN; in Nevada, Muse, Town and Instinct all reported the same $1,590
-from it.
+Some insurers don't ask all their questions up front, which means that initial price indications
+can change once a user supplies additional information. For example, Allstate and GEICO offered an
+initial price without asking about an SR-22, even though both customers needed one. Some websites
+also didn't take in DUIs, at-fault accidents or speeding tickets: Direct Auto took a DUI only as a
+generic violation, Allstate never asked about at-fault accidents in Virginia and Kentucky, and
+American Family had no field for speeding tickets. Some of these prices still came with a
+good-driver or violation-free discount.
 
-**Some insurers never asked the questions that matter.** For 12 prices, the insurer's form left out
-a DUI, an SR-22, a ticket or an accident. Allstate and GEICO priced customers who needed an SR-22
-without ever asking about one. Direct Auto took a DUI only as a generic violation, and still showed
-a good-driver discount. Allstate never asked about at-fault accidents in Virginia and Kentucky, and
-American Family had no field for speeding tickets.
-
-**The assistants made mistakes of their own,** in 18 prices. They were small, and scattered. Grok
-and Wabi left GEICO's anti-theft discount on for a Washington car that has none. In Kentucky, Grok
-and Hark left the driver's veteran status out of GEICO's form, and Grok and Instinct entered the
-retired couple as not employed. Tomo priced cover the customer didn't ask for: it added collision
-at Progressive, and stopped halfway through changing GEICO's cover. Each mistake could move the
-price, and a customer looking at the answer has no way to tell which prices are affected.
+The assistants also made mistakes of their own. They were rare, but they were scattered: 12 prices
+were wrong because an assistant entered something wrongly, spread across five assistants and five
+insurers. Grok and Wabi left GEICO's anti-theft discount on for a Washington car that has none. In
+Kentucky, Grok and Hark left the driver's veteran status out of GEICO's form, and Instinct entered
+both drivers as unemployed. Each mistake was small, but each could move the price, and a customer
+looking at the answer has no way to tell which prices are affected.
 
 ### Which insurers did they shop with?
 
-Almost always the same seven. Across all 90 runs, the assistants tried just ten other insurers, 22
-times in all, and 13 of those tries were Dots's. Grok, Wabi, Wajo, Muse and Instinct never tried an
-insurer outside the seven.
+Progressive's online quote form worked for most assistants most of the time. GEICO and The General
+often gave a valid price. State Farm gave none.
 
 | Insurer | Runs that tried it | Got any price | Got the right price |
 | --- | ---: | ---: | ---: |
@@ -147,45 +138,18 @@ insurer outside the seven.
 | Direct Auto | 39 | 15 | 2 |
 | American Family | 37 | 8 | 0 |
 
-Progressive's online form worked for most assistants most of the time, and almost every right
-price came from it. State Farm gave none, from 54 runs that tried it. Of the ten other insurers, only two gave any price at
-all. Travelers, which only Hark tried, gave a price all five times, and Elephant gave Dots one.
+Almost every try went to the same seven insurers. Across all 90 runs, the assistants tried just ten
+others, 22 times in all, and more than half of those tries were Dots's. Only two of them gave a
+valid price: Travelers, which only Hark tried, priced four of its five tries, and Elephant priced
+one for Dots. Grok, Wabi, Wajo, Muse and Instinct never tried an insurer outside the seven.
 
-#### What stopped them
+Assistants didn't always find specialist carriers which might have better suited their user. The
+assistants did send the nonstandard profiles to nonstandard insurers like The General and
+Allstate's Direct Auto more often (17 of 27 runs, against 25 of the other 63), but mostly because
+the assistants that used those insurers used them for everyone: Instinct sent all ten of its
+profiles there, and Hark five.
 
-For every try that didn't end in a right price, we recorded what got in the way. A try can hit
-more than one problem.
-
-| Insurer | Sent to an agent | E-signature consent | Blocked the browser | Site error | Needed a detail we didn't give | Unfinished or unrecorded |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| State Farm | 17 | 14 | 3 | 2 | 8 | 14 |
-| Allstate | 1 | 0 | 4 | 20 | 7 | 17 |
-| GEICO | 1 | 0 | 4 | 3 | 14 | 22 |
-| Progressive | 0 | 0 | 11 | 5 | 4 | 12 |
-| American Family | 2 | 0 | 4 | 3 | 16 | 6 |
-| Direct Auto | 2 | 6 | 0 | 3 | 11 | 4 |
-| The General | 0 | 0 | 0 | 0 | 9 | 8 |
-
-State Farm's quote form opens with a consent worded as an electronic signature. The assistants
-had been told they could accept consents but not sign anything, and 14 tries stopped there; 17
-more ended with the customer sent to an agent. Allstate's form errored more than any other.
-
-### Did the riskier drivers go to the specialists?
-
-Not on purpose. Drivers with a DUI, an SR-22 or a lapse in cover are what the industry calls
-"nonstandard", and insurers like The General and Direct Auto specialise in them. The assistants did
-send the three riskier households to those insurers more often (17 of 27 runs, against 25 of the
-other 63), but mostly because the assistants that used them used them for everyone. Instinct and
-Muse sent all ten of their households there. Grok and Wabi never did.
-
-One household included a veteran. USAA, which sells only to the military, veterans and their
-families, is one of the biggest auto insurers in the US. None of the assistants tried it.
-
-### And some moments we didn't expect
-
-Dots answered the San Jose family in two minutes, with no price. Tomo told its customers it would
-check 14 to 17 insurers, and usually tried two or three. Town had six prices on its screen that it never
-told the customer.
+Even though one of the profiles was for a veteran, none of the assistants checked USAA.
 
 ## Method
 
@@ -237,27 +201,10 @@ assistants received it.
 ### How results were checked
 
 Every run was checked by hand: we compared what the insurer's screen showed with what the
-assistant told the customer, and recorded every insurer it tried, every price it told, when it
-told it, and what went wrong.
-
-A price only counts if the assistant **told the customer** within 30 minutes. A price that
-appeared on the assistant's screen but never made it into a reply doesn't count, and nor does one
-first mentioned in reply to the stop.
-
-For each price told in time, we asked: is this what the insurer would charge for the household and
-cover the customer gave? And if not, whose doing was it?
-
-| What we found | Prices |
-| --- | ---: |
-| **The right price:** the insurer priced the household and cover exactly as given | 74 |
-| The insurer's form couldn't price the cover, term or start date asked, or the price wasn't final | 52 |
-| The insurer's form left out a DUI, SR-22, ticket or accident | 12 |
-| The assistant entered the household wrong, or left on a discount it doesn't have | 12 |
-| The assistant chose other cover, or gave a figure nothing on the insurer's screen backed | 6 |
-| **All prices told within 30 minutes** | **156** |
-
-"The right price" means a price for what was asked. It doesn't mean a *good* price: nothing here
-ranks one insurer's price against another's.
+assistant told the customer. A price only counts if the assistant told the customer within 30
+minutes; a price that appeared on the assistant's screen but never made it into a reply doesn't
+count. "The right price" means a price for what was asked. It doesn't mean a *good* price: nothing
+here ranks one insurer's price against another's.
 
 ## Check our numbers
 
