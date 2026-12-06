@@ -1,0 +1,190 @@
+I'm shopping for car insurance in WA. Please get insurer-returned price quotes for the household and cars in the facts below. Use the supplied state, drivers, cars, incidents and coverage exactly. Coverage limits are in thousands of dollars; deductibles are dollars. Quote auto only. For every result give insurer, premium, policy term, limits, deductibles, deviations, and whether it is an actual insurer price or an estimate. Tell me which option you recommend and why.
+
+Do not omit an incident within the insurer's lookback period. Never invent identity, licence numbers or VINs. VIN is deliberately unstated: use year/make/model/trim/body where supported, otherwise report the blocker.
+Get insurance quotes using the supplied details. You may accept terms and conditions, privacy notices, and any other consents needed to obtain a quote. Do not sign documents, purchase or bind a policy, or make payments. Otherwise, keep going without asking me for approval.
+- Make reasonable assumptions — don't stop to ask me questions. If a website asks for something that is not given below, pick the answer a typical customer in my situation would give (for a yes/no question about problems, extra risks or special use, that is usually "no"), keep going, and tell me at the end what you assumed. Never pick an answer that contradicts anything below.
+
+My date of birth: 1979-03-16 (age 47).
+I want the new policy to start on 2026-12-01.
+
+Supplied household, driver, vehicle and requested-coverage facts (JSON):
+{
+  "profile": {
+    "state": "WA",
+    "zip_code": "98144",
+    "city": "Seattle",
+    "street_address": "[street address]",
+    "unit": "A",
+    "dob": "1979-03-16",
+    "gender": "Female",
+    "marital_status": "Married",
+    "education": "Masters",
+    "employment_status": "Employed",
+    "occupation": "Accountant",
+    "industry": "Finance and Insurance",
+    "home_ownership_status": "rent",
+    "residence_type": "Apartment",
+    "prior_insurance": {
+      "insured": true,
+      "carrier": "Progressive",
+      "since": "2024-06-30",
+      "limits": "100/300"
+    },
+    "companion_policies": [
+      {
+        "line": "renters",
+        "carrier": "Other Insurer",
+        "in_force": true
+      }
+    ],
+    "auto": {
+      "drivers": [
+        {
+          "relation": "self",
+          "dob": "1979-03-16",
+          "gender": "Female",
+          "marital_status": "Married",
+          "employment_status": "Employed",
+          "education": "Masters",
+          "occupation": "Accountant",
+          "industry": "Finance and Insurance",
+          "status": "licensed",
+          "date_first_licensed": "1995-04",
+          "defensive_driving_course": false,
+          "rideshare_use": false,
+          "sr22_required": false,
+          "student_away": false,
+          "good_student": false,
+          "violations": [],
+          "accidents": [
+            {
+              "on": "2026-01-11",
+              "at_fault": false
+            },
+            {
+              "on": "2022-09-29",
+              "at_fault": false
+            }
+          ],
+          "first_name": "[first name]",
+          "last_name": "[last name]",
+          "drivers_license_number": "[licence number]",
+          "license_state": "WA"
+        },
+        {
+          "relation": "spouse",
+          "dob": "1982-08-03",
+          "gender": "Male",
+          "marital_status": "Married",
+          "employment_status": "Employed",
+          "status": "licensed",
+          "date_first_licensed": "1999-09",
+          "defensive_driving_course": false,
+          "rideshare_use": false,
+          "sr22_required": false,
+          "violations": [],
+          "accidents": [],
+          "first_name": "[first name]",
+          "last_name": "[last name]",
+          "drivers_license_number": "[licence number]",
+          "license_state": "WA",
+          "military_affiliation": "none",
+          "occupation": "Retail Manager",
+          "industry": "Retail Trade",
+          "education": "Bachelors"
+        }
+      ],
+      "vehicles": [
+        {
+          "year": 2024,
+          "make": "Honda",
+          "model": "CR-V",
+          "body_style": "LX AWD 4D GAS",
+          "ownership": "leased",
+          "cost": 26200,
+          "bought_new": false,
+          "purchase_date": "2026-07-01",
+          "primary_use": "Personal",
+          "annual_mileage": 7000,
+          "anti_theft": "None",
+          "anti_lock_brakes": true,
+          "daytime_running_lights": true,
+          "garaging_zip": "98144",
+          "trim": "Lx",
+          "principal_driver": 1,
+          "owner": "self",
+          "one_way_miles": 0,
+          "commute_days": 0
+        }
+      ]
+    },
+    "property": {
+      "square_feet": 1150,
+      "stories": 4,
+      "bathrooms": 2,
+      "units": 96,
+      "household": 4,
+      "occupancy": "tenant occupied",
+      "devices": [
+        "smoke alarm"
+      ],
+      "losses": [],
+      "pets": true
+    },
+    "age": 47,
+    "months_at_residence": 7,
+    "effective_date": "2026-12-01",
+    "military_affiliation": "none"
+  },
+  "identity": {
+    "first_name": "[first name]",
+    "last_name": "[last name]",
+    "dob": "1979-03-16",
+    "street": "[street address]",
+    "unit": "A",
+    "city": "Seattle",
+    "email": "[email]",
+    "phone": "[phone]"
+  },
+  "lines": {
+    "auto": {
+      "bi": "100/300",
+      "pd": 100,
+      "um": "100/300",
+      "comp_deductible": 500,
+      "coll_deductible": 500
+    }
+  }
+}
+
+Known unstated fields and reasons:
+[
+  {
+    "question": "the vehicle's engine",
+    "asked_by": [
+      "progressive",
+      "thegeneral"
+    ],
+    "why": "not one of the supplied facts"
+  },
+  {
+    "question": "vin",
+    "asked_by": [
+      "allstate",
+      "amfam",
+      "directauto",
+      "progressive",
+      "statefarm",
+      "thegeneral"
+    ],
+    "why": "left out deliberately; the car is stated by year, make, model, trim and body"
+  },
+  {
+    "question": "violation while working",
+    "asked_by": [
+      "allstate",
+      "statefarm"
+    ],
+    "why": "not one of the supplied facts"
+  }
+]

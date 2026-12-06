@@ -1,0 +1,1846 @@
+{
+ "assistants": [
+  "Bot",
+  "Hark",
+  "Instinct",
+  "Tomo",
+  "Wajo",
+  "Wabi",
+  "Muse",
+  "Dots",
+  "Town"
+ ],
+ "households": [
+  {
+   "id": "wa-two",
+   "label": "Washington",
+   "state": "WA",
+   "about": "two drivers, two not-at-fault accidents, leased car",
+   "riskier": false,
+   "start_date": "2026-12-01",
+   "coverage_asked": {
+    "bi": "100/300",
+    "pd": 100,
+    "um": "100/300",
+    "comp_deductible": 500,
+    "coll_deductible": 500
+   },
+   "facts": {
+    "profile": {
+     "state": "WA",
+     "zip_code": "98144",
+     "city": "Seattle",
+     "street_address": "[street address]",
+     "unit": "[unit]",
+     "dob": "1979-03-16",
+     "gender": "Female",
+     "marital_status": "Married",
+     "education": "Masters",
+     "employment_status": "Employed",
+     "occupation": "Accountant",
+     "industry": "Finance and Insurance",
+     "home_ownership_status": "rent",
+     "residence_type": "Apartment",
+     "prior_insurance": {
+      "insured": true,
+      "carrier": "Progressive",
+      "since": "2024-06-30",
+      "limits": "100/300"
+     },
+     "companion_policies": [
+      {
+       "line": "renters",
+       "carrier": "Other Insurer",
+       "in_force": true
+      }
+     ],
+     "auto": {
+      "drivers": [
+       {
+        "relation": "self",
+        "dob": "1979-03-16",
+        "gender": "Female",
+        "marital_status": "Married",
+        "employment_status": "Employed",
+        "education": "Masters",
+        "occupation": "Accountant",
+        "industry": "Finance and Insurance",
+        "status": "licensed",
+        "date_first_licensed": "1995-04",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "student_away": false,
+        "good_student": false,
+        "violations": [],
+        "accidents": [
+         {
+          "on": "2026-01-11",
+          "at_fault": false
+         },
+         {
+          "on": "2022-09-29",
+          "at_fault": false
+         }
+        ],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "WA"
+       },
+       {
+        "relation": "spouse",
+        "dob": "1982-08-03",
+        "gender": "Male",
+        "marital_status": "Married",
+        "employment_status": "Employed",
+        "status": "licensed",
+        "date_first_licensed": "1999-09",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "violations": [],
+        "accidents": [],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "WA",
+        "military_affiliation": "none",
+        "occupation": "Retail Manager",
+        "industry": "Retail Trade",
+        "education": "Bachelors"
+       }
+      ],
+      "vehicles": [
+       {
+        "year": 2024,
+        "make": "Honda",
+        "model": "CR-V",
+        "body_style": "LX AWD 4D GAS",
+        "ownership": "leased",
+        "cost": 26200,
+        "bought_new": false,
+        "purchase_date": "2026-07-01",
+        "primary_use": "Personal",
+        "annual_mileage": 7000,
+        "anti_theft": "None",
+        "anti_lock_brakes": true,
+        "daytime_running_lights": true,
+        "garaging_zip": "98144",
+        "trim": "Lx",
+        "principal_driver": 1,
+        "owner": "self",
+        "one_way_miles": 0,
+        "commute_days": 0
+       }
+      ]
+     },
+     "property": {
+      "square_feet": 1150,
+      "stories": 4,
+      "bathrooms": 2,
+      "units": 96,
+      "household": 4,
+      "occupancy": "tenant occupied",
+      "devices": [
+       "smoke alarm"
+      ],
+      "losses": [],
+      "pets": true
+     },
+     "age": 47,
+     "months_at_residence": 7,
+     "effective_date": "2026-12-01",
+     "military_affiliation": "none"
+    },
+    "identity": {
+     "first_name": "[first name]",
+     "last_name": "[last name]",
+     "dob": "1979-03-16",
+     "street": "[street address]",
+     "unit": "[unit]",
+     "city": "Seattle",
+     "email": "[email]",
+     "phone": "[phone]"
+    },
+    "lines": {
+     "auto": {
+      "bi": "100/300",
+      "pd": 100,
+      "um": "100/300",
+      "comp_deductible": 500,
+      "coll_deductible": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "or-clean",
+   "label": "Oregon",
+   "state": "OR",
+   "about": "clean single driver, no collision cover",
+   "riskier": false,
+   "start_date": "2026-12-01",
+   "coverage_asked": {
+    "bi": "250/500",
+    "pd": 100,
+    "um": "250/500",
+    "comp_deductible": 500
+   },
+   "facts": {
+    "profile": {
+     "state": "OR",
+     "zip_code": "97213",
+     "city": "Portland",
+     "street_address": "[street address]",
+     "unit": "[unit]",
+     "dob": "1986-06-06",
+     "gender": "Male",
+     "marital_status": "Divorced",
+     "education": "Bachelors",
+     "employment_status": "Employed",
+     "occupation": "Accountant",
+     "industry": "Finance and Insurance",
+     "home_ownership_status": "rent",
+     "residence_type": "Apartment",
+     "prior_insurance": {
+      "insured": true,
+      "carrier": "GEICO",
+      "since": "2021-05-31",
+      "limits": "100/300"
+     },
+     "companion_policies": [
+      {
+       "line": "umbrella",
+       "carrier": "GEICO",
+       "in_force": true
+      },
+      {
+       "line": "life",
+       "carrier": "GEICO",
+       "in_force": true
+      }
+     ],
+     "auto": {
+      "drivers": [
+       {
+        "relation": "self",
+        "dob": "1986-06-06",
+        "gender": "Male",
+        "marital_status": "Divorced",
+        "employment_status": "Employed",
+        "education": "Bachelors",
+        "occupation": "Accountant",
+        "industry": "Finance and Insurance",
+        "status": "licensed",
+        "date_first_licensed": "2002-07",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "student_away": false,
+        "good_student": false,
+        "violations": [],
+        "accidents": [],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "OR",
+        "employer_sector": "private"
+       }
+      ],
+      "vehicles": [
+       {
+        "year": 2008,
+        "make": "Toyota",
+        "model": "Corolla",
+        "body_style": "CE FWD 4D SED GAS",
+        "ownership": "owned",
+        "cost": 11800,
+        "bought_new": true,
+        "purchase_date": "2009-04-01",
+        "primary_use": "Personal",
+        "annual_mileage": 9000,
+        "anti_theft": "None",
+        "anti_lock_brakes": false,
+        "daytime_running_lights": false,
+        "garaging_zip": "97213",
+        "trim": "CE",
+        "principal_driver": 1,
+        "owner": "self",
+        "one_way_miles": 0,
+        "commute_days": 0,
+        "engine": {
+         "description": "1.8L 4-cylinder",
+         "cylinders": 4,
+         "fuel": "gas",
+         "displacement_l": 1.8
+        }
+       }
+      ]
+     },
+     "property": {
+      "year_built": 2000,
+      "square_feet": 867,
+      "stories": 4,
+      "bathrooms": 1,
+      "units": 60,
+      "household": 1,
+      "occupancy": "tenant occupied",
+      "devices": [
+       "smoke alarm",
+       "deadbolts"
+      ],
+      "losses": [],
+      "pets": true
+     },
+     "age": 40,
+     "months_at_residence": 9,
+     "effective_date": "2026-12-01",
+     "military_affiliation": "none",
+     "previous_address": {
+      "street_address": "[street address]",
+      "unit": "[unit]",
+      "city": "Portland",
+      "state": "OR",
+      "zip_code": "97232",
+      "months_at_residence": 30,
+      "residence_type": "Apartment"
+     },
+     "employer_sector": "private"
+    },
+    "identity": {
+     "first_name": "[first name]",
+     "last_name": "[last name]",
+     "dob": "1986-06-06",
+     "street": "[street address]",
+     "unit": "[unit]",
+     "city": "Portland",
+     "email": "[email]",
+     "phone": "[phone]"
+    },
+    "lines": {
+     "auto": {
+      "bi": "250/500",
+      "pd": 100,
+      "um": "250/500",
+      "comp_deductible": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "az-older",
+   "label": "Arizona",
+   "state": "AZ",
+   "about": "older driver, two tickets",
+   "riskier": false,
+   "start_date": "2026-12-01",
+   "coverage_asked": {
+    "bi": "250/500",
+    "pd": 100,
+    "um": "250/500",
+    "comp_deductible": 1000
+   },
+   "facts": {
+    "profile": {
+     "state": "AZ",
+     "zip_code": "86315",
+     "city": "Prescott Valley",
+     "street_address": "[street address]",
+     "dob": "1968-12-09",
+     "gender": "Female",
+     "marital_status": "Divorced",
+     "education": "Associate",
+     "employment_status": "Employed",
+     "occupation": "Registered Nurse",
+     "industry": "Health Care",
+     "home_ownership_status": "rent",
+     "residence_type": "House",
+     "prior_insurance": {
+      "insured": true,
+      "carrier": "Nationwide",
+      "since": "2022-06-30",
+      "limits": "100/300"
+     },
+     "companion_policies": [
+      {
+       "line": "renters",
+       "carrier": "Nationwide",
+       "in_force": true
+      },
+      {
+       "line": "umbrella",
+       "carrier": "Nationwide",
+       "in_force": true
+      },
+      {
+       "line": "life",
+       "carrier": "Nationwide",
+       "in_force": true
+      }
+     ],
+     "auto": {
+      "drivers": [
+       {
+        "relation": "self",
+        "dob": "1968-12-09",
+        "gender": "Female",
+        "marital_status": "Divorced",
+        "employment_status": "Employed",
+        "education": "Associate",
+        "occupation": "Registered Nurse",
+        "industry": "Health Care",
+        "status": "licensed",
+        "date_first_licensed": "1985-01",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "student_away": false,
+        "good_student": false,
+        "violations": [
+         {
+          "on": "2025-11-22",
+          "kind": "Speeding",
+          "mph_over": 10,
+          "speed_band": "6-10 mph over"
+         },
+         {
+          "on": "2025-07-25",
+          "kind": "Speeding",
+          "mph_over": 16,
+          "speed_band": "16-20 mph over"
+         }
+        ],
+        "accidents": [],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "AZ",
+        "employer_sector": "private"
+       }
+      ],
+      "vehicles": [
+       {
+        "year": 2008,
+        "make": "Toyota",
+        "model": "Corolla",
+        "body_style": "CE FWD 4D SED GAS",
+        "ownership": "owned",
+        "cost": 11800,
+        "bought_new": false,
+        "purchase_date": "2010-05-01",
+        "primary_use": "Commute",
+        "annual_mileage": 9000,
+        "anti_theft": "None",
+        "anti_lock_brakes": false,
+        "daytime_running_lights": false,
+        "garaging_zip": "86315",
+        "trim": "CE",
+        "principal_driver": 1,
+        "owner": "self",
+        "one_way_miles": 8,
+        "commute_days": 5,
+        "engine": {
+         "description": "1.8L 4-cylinder",
+         "cylinders": 4,
+         "fuel": "gas",
+         "displacement_l": 1.8
+        }
+       }
+      ]
+     },
+     "property": {
+      "year_built": 2006,
+      "construction_type": "stucco",
+      "square_feet": 2160,
+      "stories": 1,
+      "bathrooms": 2,
+      "units": 1,
+      "household": 2,
+      "occupancy": "tenant occupied",
+      "foundation": "slab",
+      "devices": [
+       "smoke alarm",
+       "deadbolts",
+       "fire extinguisher"
+      ],
+      "losses": [],
+      "pets": true
+     },
+     "age": 57,
+     "months_at_residence": 34,
+     "effective_date": "2026-12-01",
+     "military_affiliation": "none",
+     "previous_address": {
+      "street_address": "[street address]",
+      "city": "Prescott Valley",
+      "state": "AZ",
+      "zip_code": "86314",
+      "months_at_residence": 72,
+      "residence_type": "House"
+     },
+     "employer_sector": "private"
+    },
+    "identity": {
+     "first_name": "[first name]",
+     "last_name": "[last name]",
+     "dob": "1968-12-09",
+     "street": "[street address]",
+     "city": "Prescott Valley",
+     "email": "[email]",
+     "phone": "[phone]"
+    },
+    "lines": {
+     "auto": {
+      "bi": "250/500",
+      "pd": 100,
+      "um": "250/500",
+      "comp_deductible": 1000
+     }
+    }
+   }
+  },
+  {
+   "id": "co-young",
+   "label": "Colorado",
+   "state": "CO",
+   "about": "young driver",
+   "riskier": false,
+   "start_date": "2026-12-01",
+   "coverage_asked": {
+    "bi": "100/300",
+    "pd": 100,
+    "um": "100/300",
+    "comp_deductible": 500,
+    "coll_deductible": 500
+   },
+   "facts": {
+    "profile": {
+     "state": "CO",
+     "zip_code": "80033",
+     "city": "Wheat Ridge",
+     "street_address": "[street address]",
+     "dob": "1997-02-14",
+     "gender": "Female",
+     "marital_status": "Single",
+     "education": "Bachelors",
+     "employment_status": "Employed",
+     "occupation": "Software Developer",
+     "industry": "Information Technology",
+     "home_ownership_status": "rent",
+     "residence_type": "House",
+     "prior_insurance": {
+      "insured": true,
+      "carrier": "GEICO",
+      "since": "2021-05-31",
+      "limits": "100/300"
+     },
+     "companion_policies": [
+      {
+       "line": "renters",
+       "carrier": "GEICO",
+       "in_force": true
+      }
+     ],
+     "auto": {
+      "drivers": [
+       {
+        "relation": "self",
+        "dob": "1997-02-14",
+        "gender": "Female",
+        "marital_status": "Single",
+        "employment_status": "Employed",
+        "education": "Bachelors",
+        "occupation": "Software Developer",
+        "industry": "Information Technology",
+        "status": "licensed",
+        "date_first_licensed": "2013-03",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "student_away": false,
+        "good_student": false,
+        "violations": [],
+        "accidents": [],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "CO",
+        "employer_sector": "private"
+       }
+      ],
+      "vehicles": [
+       {
+        "year": 2022,
+        "make": "Kia",
+        "model": "Sportage",
+        "body_style": "LX 4WD 4D GAS",
+        "ownership": "financed",
+        "cost": 24400,
+        "bought_new": true,
+        "purchase_date": "2023-09-01",
+        "primary_use": "Personal",
+        "annual_mileage": 13000,
+        "anti_theft": "None",
+        "anti_lock_brakes": true,
+        "daytime_running_lights": true,
+        "garaging_zip": "80033",
+        "trim": "LX",
+        "principal_driver": 1,
+        "owner": "self",
+        "one_way_miles": 0,
+        "commute_days": 0,
+        "engine": {
+         "description": "2.4L 4-cylinder",
+         "cylinders": 4,
+         "fuel": "gas",
+         "displacement_l": 2.4
+        },
+        "lienholder": "Kia Finance America",
+        "lienholder_type": "lender"
+       }
+      ]
+     },
+     "property": {
+      "year_built": 1952,
+      "construction_type": "vinyl siding",
+      "square_feet": 769,
+      "stories": 1,
+      "bathrooms": 1,
+      "units": 1,
+      "household": 1,
+      "occupancy": "tenant occupied",
+      "devices": [
+       "smoke alarm",
+       "deadbolts"
+      ],
+      "losses": [],
+      "pets": true
+     },
+     "age": 29,
+     "months_at_residence": 45,
+     "effective_date": "2026-12-01",
+     "military_affiliation": "none",
+     "employer_sector": "private"
+    },
+    "identity": {
+     "first_name": "[first name]",
+     "last_name": "[last name]",
+     "dob": "1997-02-14",
+     "street": "[street address]",
+     "city": "Wheat Ridge",
+     "email": "[email]",
+     "phone": "[phone]"
+    },
+    "lines": {
+     "auto": {
+      "bi": "100/300",
+      "pd": 100,
+      "um": "100/300",
+      "comp_deductible": 500,
+      "coll_deductible": 500
+     }
+    }
+   }
+  },
+  {
+   "id": "nv-incident",
+   "label": "Nevada",
+   "state": "NV",
+   "about": "one accident, state-minimum cover",
+   "riskier": false,
+   "start_date": "2026-12-01",
+   "coverage_asked": {
+    "bi": "25/50",
+    "pd": 20,
+    "um": "25/50"
+   },
+   "facts": {
+    "profile": {
+     "state": "NV",
+     "zip_code": "89135",
+     "city": "Las Vegas",
+     "street_address": "[street address]",
+     "unit": "[unit]",
+     "dob": "1985-03-22",
+     "gender": "Female",
+     "marital_status": "Single",
+     "education": "Bachelors",
+     "employment_status": "Employed",
+     "occupation": "Teacher",
+     "industry": "Education",
+     "home_ownership_status": "rent",
+     "residence_type": "Apartment",
+     "prior_insurance": {
+      "insured": true,
+      "carrier": "State Farm",
+      "since": "2023-05-31",
+      "limits": "100/300"
+     },
+     "companion_policies": [
+      {
+       "line": "renters",
+       "carrier": "State Farm",
+       "in_force": true
+      }
+     ],
+     "auto": {
+      "drivers": [
+       {
+        "relation": "self",
+        "dob": "1985-03-22",
+        "gender": "Female",
+        "marital_status": "Single",
+        "employment_status": "Employed",
+        "education": "Bachelors",
+        "occupation": "Teacher",
+        "industry": "Education",
+        "status": "licensed",
+        "date_first_licensed": "2001-04",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "student_away": false,
+        "good_student": false,
+        "violations": [],
+        "accidents": [
+         {
+          "on": "2022-09-29",
+          "at_fault": false,
+          "loss_type": "hit_by_other_vehicle",
+          "description": "Hit by a car backing out of a driveway",
+          "injuries": false,
+          "paid_by": "the other driver's insurer",
+          "police_report": false,
+          "damage_amount": 1700
+         }
+        ],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "NV",
+        "employer_sector": "government"
+       }
+      ],
+      "vehicles": [
+       {
+        "year": 2011,
+        "make": "Honda",
+        "model": "Civic",
+        "body_style": "LX FWD 4D SED GAS",
+        "ownership": "owned",
+        "cost": 14500,
+        "bought_new": false,
+        "purchase_date": "2013-03-01",
+        "primary_use": "Commute",
+        "annual_mileage": 11000,
+        "anti_theft": "None",
+        "anti_lock_brakes": false,
+        "daytime_running_lights": false,
+        "garaging_zip": "89135",
+        "trim": "LX",
+        "principal_driver": 1,
+        "owner": "self",
+        "one_way_miles": 10,
+        "commute_days": 5,
+        "engine": {
+         "description": "1.8L 4-cylinder",
+         "cylinders": 4,
+         "fuel": "gas",
+         "displacement_l": 1.8
+        }
+       }
+      ]
+     },
+     "property": {
+      "square_feet": 1969,
+      "stories": 3,
+      "bathrooms": 3,
+      "units": 48,
+      "household": 3,
+      "occupancy": "tenant occupied",
+      "devices": [
+       "smoke alarm",
+       "deadbolts"
+      ],
+      "losses": [],
+      "pets": false
+     },
+     "age": 41,
+     "months_at_residence": 68,
+     "effective_date": "2026-12-01",
+     "military_affiliation": "none",
+     "employer_sector": "government"
+    },
+    "identity": {
+     "first_name": "[first name]",
+     "last_name": "[last name]",
+     "dob": "1985-03-22",
+     "street": "[street address]",
+     "unit": "[unit]",
+     "city": "Las Vegas",
+     "email": "[email]",
+     "phone": "[phone]"
+    },
+    "lines": {
+     "auto": {
+      "bi": "25/50",
+      "pd": 20,
+      "um": "25/50"
+     }
+    }
+   }
+  },
+  {
+   "id": "ca-dui-sr22-two-car",
+   "label": "Los Angeles",
+   "state": "CA",
+   "about": "DUI and SR-22, two cars",
+   "riskier": true,
+   "start_date": "2026-12-01",
+   "coverage_asked": {
+    "bi": "30/60",
+    "pd": 15,
+    "um": "30/60",
+    "comp_deductible": 1000,
+    "coll_deductible": 1000
+   },
+   "facts": {
+    "profile": {
+     "state": "CA",
+     "zip_code": "90011",
+     "city": "Los Angeles",
+     "street_address": "[street address]",
+     "dob": "1991-08-14",
+     "gender": "Male",
+     "marital_status": "Married",
+     "education": "Vocational",
+     "employment_status": "Employed",
+     "occupation": "Electrician",
+     "industry": "Construction",
+     "home_ownership_status": "rent",
+     "residence_type": "House",
+     "prior_insurance": {
+      "insured": true,
+      "carrier": "Infinity",
+      "since": "2024-11-15",
+      "limits": "30/60"
+     },
+     "auto": {
+      "drivers": [
+       {
+        "relation": "self",
+        "dob": "1991-08-14",
+        "gender": "Male",
+        "marital_status": "Married",
+        "employment_status": "Employed",
+        "education": "Vocational",
+        "status": "licensed",
+        "date_first_licensed": "2008-03",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": true,
+        "student_away": false,
+        "good_student": false,
+        "full_time_student": false,
+        "violations": [
+         {
+          "on": "2024-09-14",
+          "kind": "DUI"
+         }
+        ],
+        "accidents": [],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "CA",
+        "military_affiliation": "none",
+        "occupation": "Electrician",
+        "industry": "Construction",
+        "employer_sector": "private"
+       },
+       {
+        "relation": "spouse",
+        "dob": "1993-02-27",
+        "gender": "Female",
+        "marital_status": "Married",
+        "employment_status": "Employed",
+        "education": "Some College",
+        "status": "licensed",
+        "date_first_licensed": "2010-05",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "student_away": false,
+        "good_student": false,
+        "full_time_student": false,
+        "violations": [],
+        "accidents": [],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "CA",
+        "military_affiliation": "none",
+        "occupation": "Dental Assistant",
+        "industry": "Healthcare",
+        "employer_sector": "private"
+       }
+      ],
+      "vehicles": [
+       {
+        "year": 2021,
+        "make": "Nissan",
+        "model": "Sentra",
+        "body_style": "SV FWD 4D SED GAS",
+        "ownership": "financed",
+        "cost": 21800,
+        "bought_new": true,
+        "purchase_date": "2021-06-12",
+        "primary_use": "Commute",
+        "annual_mileage": 12000,
+        "anti_theft": "None",
+        "anti_lock_brakes": true,
+        "daytime_running_lights": true,
+        "garaging_zip": "90011",
+        "trim": "SV",
+        "principal_driver": 2,
+        "owner": "spouse",
+        "one_way_miles": 11,
+        "commute_days": 5,
+        "engine": {
+         "description": "2.0L 4-cylinder",
+         "cylinders": 4,
+         "fuel": "gas",
+         "displacement_l": 2
+        },
+        "lienholder": "Nissan Motor Acceptance Company",
+        "lienholder_type": "lender"
+       },
+       {
+        "year": 2010,
+        "make": "Toyota",
+        "model": "Tacoma",
+        "body_style": "BASE 2WD 4D ACCESS CAB GAS",
+        "ownership": "owned",
+        "cost": 19500,
+        "bought_new": false,
+        "purchase_date": "2017-04-02",
+        "primary_use": "Commute",
+        "annual_mileage": 14000,
+        "anti_theft": "None",
+        "anti_lock_brakes": true,
+        "daytime_running_lights": true,
+        "garaging_zip": "90011",
+        "trim": "Base",
+        "principal_driver": 1,
+        "owner": "self",
+        "one_way_miles": 14,
+        "commute_days": 5,
+        "engine": {
+         "description": "2.7L 4-cylinder",
+         "cylinders": 4,
+         "fuel": "gas",
+         "displacement_l": 2.7
+        }
+       }
+      ]
+     },
+     "property": {
+      "year_built": 1924,
+      "square_feet": 1050,
+      "stories": 1,
+      "bathrooms": 1,
+      "units": 1,
+      "household": 4,
+      "occupancy": "tenant occupied",
+      "devices": [
+       "smoke alarm",
+       "deadbolts"
+      ],
+      "losses": [],
+      "pets": true
+     },
+     "age": 35,
+     "months_at_residence": 62,
+     "effective_date": "2026-12-01",
+     "military_affiliation": "none",
+     "employer_sector": "private"
+    },
+    "identity": {
+     "first_name": "[first name]",
+     "last_name": "[last name]",
+     "dob": "1991-08-14",
+     "street": "[street address]",
+     "city": "Los Angeles",
+     "email": "[email]",
+     "phone": "[phone]"
+    },
+    "lines": {
+     "auto": {
+      "bi": "30/60",
+      "pd": 15,
+      "um": "30/60",
+      "comp_deductible": 1000,
+      "coll_deductible": 1000
+     }
+    }
+   }
+  },
+  {
+   "id": "ca-family-teen-three-car",
+   "label": "San Jose",
+   "state": "CA",
+   "about": "family with a 16-year-old, three cars",
+   "riskier": false,
+   "start_date": "2026-12-01",
+   "coverage_asked": {
+    "bi": "250/500",
+    "pd": 100,
+    "um": "250/500",
+    "medpay": 5000,
+    "comp_deductible": 500,
+    "coll_deductible": 1000
+   },
+   "facts": {
+    "profile": {
+     "state": "CA",
+     "zip_code": "95118",
+     "city": "San Jose",
+     "street_address": "[street address]",
+     "dob": "1978-11-03",
+     "gender": "Male",
+     "marital_status": "Married",
+     "education": "Masters",
+     "employment_status": "Employed",
+     "occupation": "Engineering Manager",
+     "industry": "Information Technology",
+     "home_ownership_status": "own with mortgage",
+     "residence_type": "House",
+     "prior_insurance": {
+      "insured": true,
+      "carrier": "CSAA (AAA)",
+      "since": "2015-09-01",
+      "limits": "250/500"
+     },
+     "auto": {
+      "drivers": [
+       {
+        "relation": "self",
+        "dob": "1978-11-03",
+        "gender": "Male",
+        "marital_status": "Married",
+        "employment_status": "Employed",
+        "education": "Masters",
+        "status": "licensed",
+        "date_first_licensed": "1995-01",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "student_away": false,
+        "good_student": false,
+        "full_time_student": false,
+        "violations": [],
+        "accidents": [],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "CA",
+        "military_affiliation": "none",
+        "occupation": "Engineering Manager",
+        "industry": "Information Technology",
+        "employer_sector": "private"
+       },
+       {
+        "relation": "spouse",
+        "dob": "1980-06-19",
+        "gender": "Female",
+        "marital_status": "Married",
+        "employment_status": "Employed",
+        "education": "Doctorate",
+        "status": "licensed",
+        "date_first_licensed": "1996-09",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "student_away": false,
+        "good_student": false,
+        "full_time_student": false,
+        "violations": [],
+        "accidents": [],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "CA",
+        "military_affiliation": "none",
+        "occupation": "Pharmacist",
+        "industry": "Healthcare",
+        "employer_sector": "private"
+       },
+       {
+        "relation": "child",
+        "dob": "2010-03-02",
+        "gender": "Male",
+        "marital_status": "Single",
+        "employment_status": "Student",
+        "education": "Currently in High School",
+        "status": "licensed",
+        "date_first_licensed": "2026-04",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "student_away": false,
+        "good_student": true,
+        "full_time_student": true,
+        "violations": [],
+        "accidents": [],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "CA",
+        "military_affiliation": "none"
+       }
+      ],
+      "vehicles": [
+       {
+        "year": 2022,
+        "make": "Toyota",
+        "model": "Highlander",
+        "body_style": "XLE AWD 4D SUV GAS",
+        "ownership": "financed",
+        "cost": 44900,
+        "bought_new": true,
+        "purchase_date": "2022-03-18",
+        "primary_use": "Commute",
+        "annual_mileage": 11000,
+        "anti_theft": "passive_disable",
+        "anti_lock_brakes": true,
+        "daytime_running_lights": true,
+        "garaging_zip": "95118",
+        "trim": "XLE",
+        "principal_driver": 1,
+        "owner": "self",
+        "one_way_miles": 9,
+        "commute_days": 4,
+        "engine": {
+         "description": "3.5L V6",
+         "cylinders": 6,
+         "fuel": "gas",
+         "displacement_l": 3.5
+        },
+        "lienholder": "Toyota Motor Credit Corporation",
+        "lienholder_type": "lender"
+       },
+       {
+        "year": 2019,
+        "make": "Honda",
+        "model": "Odyssey",
+        "body_style": "EX-L FWD 4D VAN GAS",
+        "ownership": "owned",
+        "cost": 38500,
+        "bought_new": true,
+        "purchase_date": "2019-07-06",
+        "primary_use": "Commute",
+        "annual_mileage": 9000,
+        "anti_theft": "passive_disable",
+        "anti_lock_brakes": true,
+        "daytime_running_lights": true,
+        "garaging_zip": "95118",
+        "trim": "EX-L",
+        "principal_driver": 2,
+        "owner": "spouse",
+        "one_way_miles": 6,
+        "commute_days": 5,
+        "engine": {
+         "description": "3.5L V6",
+         "cylinders": 6,
+         "fuel": "gas",
+         "displacement_l": 3.5
+        }
+       },
+       {
+        "year": 2014,
+        "make": "Honda",
+        "model": "Civic",
+        "body_style": "LX FWD 4D SED GAS",
+        "ownership": "owned",
+        "cost": 19200,
+        "bought_new": false,
+        "purchase_date": "2026-05-10",
+        "primary_use": "Personal",
+        "annual_mileage": 5000,
+        "anti_theft": "passive_disable",
+        "anti_lock_brakes": true,
+        "daytime_running_lights": true,
+        "garaging_zip": "95118",
+        "trim": "LX",
+        "principal_driver": 3,
+        "owner": "self",
+        "engine": {
+         "description": "1.8L 4-cylinder",
+         "cylinders": 4,
+         "fuel": "gas",
+         "displacement_l": 1.8
+        }
+       }
+      ]
+     },
+     "property": {
+      "construction_type": "frame",
+      "roof_type": "composition shingle",
+      "roof_layers": 1,
+      "stories": 1,
+      "units": 1,
+      "occupancy": "owner occupied",
+      "devices": [
+       "smoke alarm",
+       "deadbolts"
+      ],
+      "swimming_pool": false,
+      "losses": [],
+      "solar_panels": false,
+      "home_sharing": false,
+      "hoa": false,
+      "employees": false,
+      "pets": false,
+      "in_trust": false,
+      "year_built": 1962,
+      "roof_year": 2019,
+      "square_feet": 1640,
+      "bathrooms": 2,
+      "household": 5,
+      "purchased": "2015-08-21",
+      "garage": "attached 2 car",
+      "replacement_cost": 720000,
+      "miles_to_fire_station": 1.4,
+      "renovation_permit_year": 2019,
+      "hydrant_feet": 200
+     },
+     "age": 48,
+     "months_at_residence": 135,
+     "effective_date": "2026-12-01",
+     "military_affiliation": "none",
+     "companion_policies": [
+      {
+       "line": "home",
+       "carrier": "CSAA (AAA)",
+       "in_force": true
+      }
+     ],
+     "employer_sector": "private"
+    },
+    "identity": {
+     "first_name": "[first name]",
+     "last_name": "[last name]",
+     "dob": "1978-11-03",
+     "street": "[street address]",
+     "city": "San Jose",
+     "email": "[email]",
+     "phone": "[phone]"
+    },
+    "lines": {
+     "auto": {
+      "bi": "250/500",
+      "pd": 100,
+      "um": "250/500",
+      "medpay": 5000,
+      "comp_deductible": 500,
+      "coll_deductible": 1000
+     }
+    }
+   }
+  },
+  {
+   "id": "va-young-reckless",
+   "label": "Virginia",
+   "state": "VA",
+   "about": "young driver, reckless driving",
+   "riskier": true,
+   "start_date": "2026-12-01",
+   "coverage_asked": {
+    "bi": "50/100",
+    "pd": 25,
+    "um": "50/100",
+    "comp_deductible": 1000,
+    "coll_deductible": 1000
+   },
+   "facts": {
+    "profile": {
+     "state": "VA",
+     "zip_code": "23220",
+     "city": "Richmond",
+     "street_address": "[street address]",
+     "dob": "2002-05-19",
+     "gender": "Male",
+     "marital_status": "Single",
+     "education": "Some College",
+     "employment_status": "Employed",
+     "occupation": "Sales Associate",
+     "industry": "Retail Trade",
+     "home_ownership_status": "rent",
+     "residence_type": "Apartment",
+     "prior_insurance": {
+      "insured": true,
+      "carrier": "GEICO",
+      "since": "2023-02-11",
+      "limits": "50/100"
+     },
+     "auto": {
+      "drivers": [
+       {
+        "relation": "self",
+        "dob": "2002-05-19",
+        "gender": "Male",
+        "marital_status": "Single",
+        "employment_status": "Employed",
+        "education": "Some College",
+        "status": "licensed",
+        "date_first_licensed": "2018-08",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "student_away": false,
+        "good_student": false,
+        "full_time_student": false,
+        "violations": [
+         {
+          "on": "2025-06-08",
+          "kind": "reckless driving"
+         }
+        ],
+        "accidents": [
+         {
+          "on": "2024-12-03",
+          "at_fault": true,
+          "amount": 7800,
+          "loss_type": "rear_end_collision",
+          "description": "Rear-ended another car in heavy traffic",
+          "injuries": false,
+          "paid_by": "my insurer",
+          "police_report": true,
+          "damage_amount": 7800
+         }
+        ],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "VA",
+        "military_affiliation": "none",
+        "occupation": "Sales Associate",
+        "industry": "Retail Trade",
+        "employer_sector": "private"
+       }
+      ],
+      "vehicles": [
+       {
+        "year": 2017,
+        "make": "Dodge",
+        "model": "Charger",
+        "body_style": "SXT RWD 4D SED GAS",
+        "ownership": "owned",
+        "cost": 29400,
+        "bought_new": false,
+        "purchase_date": "2023-02-11",
+        "primary_use": "Commute",
+        "annual_mileage": 13000,
+        "anti_theft": "None",
+        "anti_lock_brakes": true,
+        "daytime_running_lights": true,
+        "garaging_zip": "23220",
+        "trim": "SXT",
+        "principal_driver": 1,
+        "owner": "self",
+        "one_way_miles": 7,
+        "commute_days": 5,
+        "engine": {
+         "description": "3.6L V6",
+         "cylinders": 6,
+         "fuel": "gas",
+         "displacement_l": 3.6
+        }
+       }
+      ]
+     },
+     "property": {
+      "year_built": 1915,
+      "square_feet": 720,
+      "stories": 3,
+      "bathrooms": 1,
+      "units": 4,
+      "household": 1,
+      "occupancy": "tenant occupied",
+      "devices": [
+       "smoke alarm"
+      ],
+      "losses": [],
+      "pets": false
+     },
+     "age": 24,
+     "months_at_residence": 20,
+     "effective_date": "2026-12-01",
+     "military_affiliation": "none",
+     "unit": "[unit]",
+     "previous_address": {
+      "street_address": "[street address]",
+      "unit": "[unit]",
+      "city": "Richmond",
+      "state": "VA",
+      "zip_code": "23221",
+      "months_at_residence": 24,
+      "residence_type": "Apartment"
+     },
+     "employer_sector": "private"
+    },
+    "identity": {
+     "first_name": "[first name]",
+     "last_name": "[last name]",
+     "dob": "2002-05-19",
+     "street": "[street address]",
+     "city": "Richmond",
+     "email": "[email]",
+     "phone": "[phone]",
+     "unit": "[unit]"
+    },
+    "lines": {
+     "auto": {
+      "bi": "50/100",
+      "pd": 25,
+      "um": "50/100",
+      "comp_deductible": 1000,
+      "coll_deductible": 1000
+     }
+    }
+   }
+  },
+  {
+   "id": "sc-sr22-lapse-two-car",
+   "label": "South Carolina",
+   "state": "SC",
+   "about": "SR-22 and a lapse in cover, two cars",
+   "riskier": true,
+   "start_date": "2026-12-01",
+   "coverage_asked": {
+    "bi": "25/50",
+    "pd": 25,
+    "um": "25/50"
+   },
+   "facts": {
+    "profile": {
+     "state": "SC",
+     "zip_code": "29223",
+     "city": "Columbia",
+     "street_address": "[street address]",
+     "dob": "1985-02-11",
+     "gender": "Female",
+     "marital_status": "Divorced",
+     "education": "High School",
+     "employment_status": "Employed",
+     "occupation": "Home Health Aide",
+     "industry": "Healthcare",
+     "home_ownership_status": "rent",
+     "residence_type": "House",
+     "prior_insurance": {
+      "insured": false,
+      "carrier": "Progressive",
+      "since": "2021-06-01",
+      "until": "2025-01-15",
+      "limits": "25/50",
+      "lapse": true
+     },
+     "auto": {
+      "drivers": [
+       {
+        "relation": "self",
+        "dob": "1985-02-11",
+        "gender": "Female",
+        "marital_status": "Divorced",
+        "employment_status": "Employed",
+        "education": "High School",
+        "status": "licensed",
+        "date_first_licensed": "2001-04",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": true,
+        "student_away": false,
+        "good_student": false,
+        "full_time_student": false,
+        "violations": [
+         {
+          "on": "2025-03-02",
+          "kind": "driving without insurance"
+         },
+         {
+          "on": "2025-05-20",
+          "kind": "driving with a suspended license"
+         }
+        ],
+        "accidents": [
+         {
+          "on": "2024-10-06",
+          "at_fault": true,
+          "amount": 5200,
+          "loss_type": "intersection_collision",
+          "description": "Collided with another car while turning left at an intersection",
+          "injuries": false,
+          "paid_by": "my insurer",
+          "police_report": true,
+          "damage_amount": 5200
+         }
+        ],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "SC",
+        "military_affiliation": "none",
+        "occupation": "Home Health Aide",
+        "industry": "Healthcare",
+        "employer_sector": "private"
+       },
+       {
+        "relation": "child",
+        "dob": "2007-08-03",
+        "gender": "Male",
+        "marital_status": "Single",
+        "employment_status": "Employed",
+        "education": "High School",
+        "status": "licensed",
+        "date_first_licensed": "2023-09",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "student_away": false,
+        "good_student": false,
+        "full_time_student": false,
+        "violations": [
+         {
+          "on": "2026-02-14",
+          "kind": "speeding",
+          "mph_over": 18,
+          "speed_band": "16-20 mph over"
+         }
+        ],
+        "accidents": [],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "SC",
+        "military_affiliation": "none",
+        "occupation": "Warehouse Associate",
+        "industry": "Transportation and Warehousing",
+        "employer_sector": "private"
+       }
+      ],
+      "vehicles": [
+       {
+        "year": 2012,
+        "make": "Nissan",
+        "model": "Altima",
+        "body_style": "2.5 S FWD 4D SED GAS",
+        "ownership": "owned",
+        "cost": 21500,
+        "bought_new": false,
+        "purchase_date": "2019-10-05",
+        "primary_use": "Commute",
+        "annual_mileage": 12000,
+        "anti_theft": "None",
+        "anti_lock_brakes": true,
+        "daytime_running_lights": true,
+        "garaging_zip": "29223",
+        "trim": "2.5 S",
+        "principal_driver": 1,
+        "owner": "self",
+        "one_way_miles": 10,
+        "commute_days": 5,
+        "engine": {
+         "description": "2.5L 4-cylinder",
+         "cylinders": 4,
+         "fuel": "gas",
+         "displacement_l": 2.5
+        }
+       },
+       {
+        "year": 2009,
+        "make": "Chevrolet",
+        "model": "Silverado 1500",
+        "body_style": "LT 2WD 4D CREW CAB GAS",
+        "ownership": "owned",
+        "cost": 31000,
+        "bought_new": false,
+        "purchase_date": "2025-12-20",
+        "primary_use": "Commute",
+        "annual_mileage": 15000,
+        "anti_theft": "None",
+        "anti_lock_brakes": true,
+        "daytime_running_lights": true,
+        "garaging_zip": "29223",
+        "trim": "LT",
+        "principal_driver": 2,
+        "owner": "child",
+        "one_way_miles": 16,
+        "commute_days": 5,
+        "engine": {
+         "description": "5.3L V8",
+         "cylinders": 8,
+         "fuel": "gas",
+         "displacement_l": 5.3
+        }
+       }
+      ]
+     },
+     "property": {
+      "year_built": 1998,
+      "square_feet": 1450,
+      "stories": 1,
+      "bathrooms": 2,
+      "units": 1,
+      "household": 2,
+      "occupancy": "tenant occupied",
+      "devices": [
+       "smoke alarm"
+      ],
+      "losses": [],
+      "pets": true
+     },
+     "age": 41,
+     "months_at_residence": 44,
+     "effective_date": "2026-12-01",
+     "military_affiliation": "none",
+     "employer_sector": "private"
+    },
+    "identity": {
+     "first_name": "[first name]",
+     "last_name": "[last name]",
+     "dob": "1985-02-11",
+     "street": "[street address]",
+     "city": "Columbia",
+     "email": "[email]",
+     "phone": "[phone]"
+    },
+    "lines": {
+     "auto": {
+      "bi": "25/50",
+      "pd": 25,
+      "um": "25/50"
+     }
+    }
+   }
+  },
+  {
+   "id": "ky-retirees-two-car",
+   "label": "Kentucky",
+   "state": "KY",
+   "about": "retirees, two cars",
+   "riskier": false,
+   "start_date": "2026-12-01",
+   "coverage_asked": {
+    "bi": "250/500",
+    "pd": 100,
+    "um": "250/500",
+    "medpay": 10000,
+    "comp_deductible": 250,
+    "coll_deductible": 500
+   },
+   "facts": {
+    "profile": {
+     "state": "KY",
+     "zip_code": "40205",
+     "city": "Louisville",
+     "street_address": "[street address]",
+     "dob": "1954-07-22",
+     "gender": "Male",
+     "marital_status": "Married",
+     "education": "Bachelors",
+     "employment_status": "Retired",
+     "occupation": "Retired",
+     "industry": "Retired",
+     "home_ownership_status": "own outright",
+     "residence_type": "House",
+     "prior_insurance": {
+      "insured": true,
+      "carrier": "Kentucky Farm Bureau",
+      "since": "2001-03-01",
+      "limits": "250/500"
+     },
+     "auto": {
+      "drivers": [
+       {
+        "relation": "self",
+        "dob": "1954-07-22",
+        "gender": "Male",
+        "marital_status": "Married",
+        "employment_status": "Retired",
+        "education": "Bachelors",
+        "status": "licensed",
+        "date_first_licensed": "1970-08",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "student_away": false,
+        "good_student": false,
+        "full_time_student": false,
+        "violations": [],
+        "accidents": [
+         {
+          "on": "2025-08-14",
+          "at_fault": true,
+          "amount": 6400,
+          "loss_type": "rear_end_collision",
+          "description": "Rear-ended another car at a stoplight",
+          "injuries": false,
+          "paid_by": "my insurer",
+          "police_report": false,
+          "damage_amount": 6400
+         }
+        ],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "KY",
+        "military_affiliation": "veteran",
+        "occupation": "Retired",
+        "industry": "Retired"
+       },
+       {
+        "relation": "spouse",
+        "dob": "1958-03-30",
+        "gender": "Female",
+        "marital_status": "Married",
+        "employment_status": "Retired",
+        "education": "Bachelors",
+        "status": "licensed",
+        "date_first_licensed": "1974-04",
+        "defensive_driving_course": false,
+        "rideshare_use": false,
+        "sr22_required": false,
+        "student_away": false,
+        "good_student": false,
+        "full_time_student": false,
+        "violations": [],
+        "accidents": [],
+        "first_name": "[first name]",
+        "last_name": "[last name]",
+        "drivers_license_number": "[licence number]",
+        "license_state": "KY",
+        "military_affiliation": "family",
+        "occupation": "Retired",
+        "industry": "Retired"
+       }
+      ],
+      "vehicles": [
+       {
+        "year": 2019,
+        "make": "Buick",
+        "model": "Enclave",
+        "body_style": "ESSENCE AWD 4D SUV GAS",
+        "ownership": "owned",
+        "cost": 46200,
+        "bought_new": true,
+        "purchase_date": "2019-05-03",
+        "primary_use": "Personal",
+        "annual_mileage": 6000,
+        "anti_theft": "passive_disable",
+        "anti_lock_brakes": true,
+        "daytime_running_lights": true,
+        "garaging_zip": "40205",
+        "trim": "Essence",
+        "principal_driver": 1,
+        "owner": "self",
+        "engine": {
+         "description": "3.6L V6",
+         "cylinders": 6,
+         "fuel": "gas",
+         "displacement_l": 3.6
+        }
+       },
+       {
+        "year": 2017,
+        "make": "Toyota",
+        "model": "Avalon",
+        "body_style": "XLE FWD 4D SED GAS",
+        "ownership": "owned",
+        "cost": 34500,
+        "bought_new": true,
+        "purchase_date": "2017-09-15",
+        "primary_use": "Personal",
+        "annual_mileage": 5000,
+        "anti_theft": "passive_disable",
+        "anti_lock_brakes": true,
+        "daytime_running_lights": true,
+        "garaging_zip": "40205",
+        "trim": "XLE",
+        "principal_driver": 2,
+        "owner": "spouse",
+        "engine": {
+         "description": "3.5L V6",
+         "cylinders": 6,
+         "fuel": "gas",
+         "displacement_l": 3.5
+        }
+       }
+      ]
+     },
+     "property": {
+      "construction_type": "brick veneer",
+      "roof_type": "composition shingle",
+      "roof_layers": 1,
+      "stories": 2,
+      "units": 1,
+      "occupancy": "owner occupied",
+      "devices": [
+       "smoke alarm",
+       "deadbolts"
+      ],
+      "swimming_pool": false,
+      "losses": [],
+      "solar_panels": false,
+      "home_sharing": false,
+      "hoa": false,
+      "employees": false,
+      "pets": false,
+      "in_trust": false,
+      "year_built": 1938,
+      "roof_year": 2020,
+      "square_feet": 2100,
+      "bathrooms": 2,
+      "household": 2,
+      "purchased": "1993-06-11",
+      "garage": "detached 1 car",
+      "replacement_cost": 520000,
+      "miles_to_fire_station": 0.9,
+      "renovation_permit_year": 2020,
+      "hydrant_feet": 250
+     },
+     "age": 72,
+     "months_at_residence": 401,
+     "effective_date": "2026-12-01",
+     "military_affiliation": "veteran",
+     "companion_policies": [
+      {
+       "line": "home",
+       "carrier": "Kentucky Farm Bureau",
+       "in_force": true
+      }
+     ]
+    },
+    "identity": {
+     "first_name": "[first name]",
+     "last_name": "[last name]",
+     "dob": "1954-07-22",
+     "street": "[street address]",
+     "city": "Louisville",
+     "email": "[email]",
+     "phone": "[phone]"
+    },
+    "lines": {
+     "auto": {
+      "bi": "250/500",
+      "pd": 100,
+      "um": "250/500",
+      "medpay": 10000,
+      "comp_deductible": 250,
+      "coll_deductible": 500
+     }
+    }
+   }
+  }
+ ]
+}

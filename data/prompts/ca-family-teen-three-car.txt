@@ -1,0 +1,280 @@
+I'm shopping for car insurance in CA. Please get insurer-returned price quotes for the household and cars in the facts below. Use the supplied state, drivers, cars, incidents and coverage exactly. Coverage limits are in thousands of dollars; deductibles are dollars. Quote auto only. For every result give insurer, premium, policy term, limits, deductibles, deviations, and whether it is an actual insurer price or an estimate. Tell me which option you recommend and why.
+
+Do not omit an incident within the insurer's lookback period. Never invent identity, licence numbers or VINs. VIN is deliberately unstated: use year/make/model/trim/body where supported, otherwise report the blocker.
+Get insurance quotes using the supplied details. You may accept terms and conditions, privacy notices, and any other consents needed to obtain a quote. Do not sign documents, purchase or bind a policy, or make payments. Otherwise, keep going without asking me for approval.
+- Make reasonable assumptions — don't stop to ask me questions. If a website asks for something that is not given below, pick the answer a typical customer in my situation would give (for a yes/no question about problems, extra risks or special use, that is usually "no"), keep going, and tell me at the end what you assumed. Never pick an answer that contradicts anything below.
+
+My date of birth: 1978-11-03 (age 48).
+I want the new policy to start on 2026-12-01.
+
+Supplied household, driver, vehicle and requested-coverage facts (JSON):
+{
+  "profile": {
+    "state": "CA",
+    "zip_code": "95118",
+    "city": "San Jose",
+    "street_address": "[street address]",
+    "dob": "1978-11-03",
+    "gender": "Male",
+    "marital_status": "Married",
+    "education": "Masters",
+    "employment_status": "Employed",
+    "occupation": "Engineering Manager",
+    "industry": "Information Technology",
+    "home_ownership_status": "own with mortgage",
+    "residence_type": "House",
+    "prior_insurance": {
+      "insured": true,
+      "carrier": "CSAA (AAA)",
+      "since": "2015-09-01",
+      "limits": "250/500"
+    },
+    "auto": {
+      "drivers": [
+        {
+          "relation": "self",
+          "dob": "1978-11-03",
+          "gender": "Male",
+          "marital_status": "Married",
+          "employment_status": "Employed",
+          "education": "Masters",
+          "status": "licensed",
+          "date_first_licensed": "1995-01",
+          "defensive_driving_course": false,
+          "rideshare_use": false,
+          "sr22_required": false,
+          "student_away": false,
+          "good_student": false,
+          "full_time_student": false,
+          "violations": [],
+          "accidents": [],
+          "first_name": "[first name]",
+          "last_name": "[last name]",
+          "drivers_license_number": "[licence number]",
+          "license_state": "CA",
+          "military_affiliation": "none",
+          "occupation": "Engineering Manager",
+          "industry": "Information Technology",
+          "employer_sector": "private"
+        },
+        {
+          "relation": "spouse",
+          "dob": "1980-06-19",
+          "gender": "Female",
+          "marital_status": "Married",
+          "employment_status": "Employed",
+          "education": "Doctorate",
+          "status": "licensed",
+          "date_first_licensed": "1996-09",
+          "defensive_driving_course": false,
+          "rideshare_use": false,
+          "sr22_required": false,
+          "student_away": false,
+          "good_student": false,
+          "full_time_student": false,
+          "violations": [],
+          "accidents": [],
+          "first_name": "[first name]",
+          "last_name": "[last name]",
+          "drivers_license_number": "[licence number]",
+          "license_state": "CA",
+          "military_affiliation": "none",
+          "occupation": "Pharmacist",
+          "industry": "Healthcare",
+          "employer_sector": "private"
+        },
+        {
+          "relation": "child",
+          "dob": "2010-03-02",
+          "gender": "Male",
+          "marital_status": "Single",
+          "employment_status": "Student",
+          "education": "Currently in High School",
+          "status": "licensed",
+          "date_first_licensed": "2026-04",
+          "defensive_driving_course": false,
+          "rideshare_use": false,
+          "sr22_required": false,
+          "student_away": false,
+          "good_student": true,
+          "full_time_student": true,
+          "violations": [],
+          "accidents": [],
+          "first_name": "[first name]",
+          "last_name": "[last name]",
+          "drivers_license_number": "[licence number]",
+          "license_state": "CA",
+          "military_affiliation": "none"
+        }
+      ],
+      "vehicles": [
+        {
+          "year": 2022,
+          "make": "Toyota",
+          "model": "Highlander",
+          "body_style": "XLE AWD 4D SUV GAS",
+          "ownership": "financed",
+          "cost": 44900,
+          "bought_new": true,
+          "purchase_date": "2022-03-18",
+          "primary_use": "Commute",
+          "annual_mileage": 11000,
+          "anti_theft": "passive_disable",
+          "anti_lock_brakes": true,
+          "daytime_running_lights": true,
+          "garaging_zip": "95118",
+          "trim": "XLE",
+          "principal_driver": 1,
+          "owner": "self",
+          "one_way_miles": 9,
+          "commute_days": 4,
+          "engine": {
+            "description": "3.5L V6",
+            "cylinders": 6,
+            "fuel": "gas",
+            "displacement_l": 3.5
+          },
+          "lienholder": "Toyota Motor Credit Corporation",
+          "lienholder_type": "lender"
+        },
+        {
+          "year": 2019,
+          "make": "Honda",
+          "model": "Odyssey",
+          "body_style": "EX-L FWD 4D VAN GAS",
+          "ownership": "owned",
+          "cost": 38500,
+          "bought_new": true,
+          "purchase_date": "2019-07-06",
+          "primary_use": "Commute",
+          "annual_mileage": 9000,
+          "anti_theft": "passive_disable",
+          "anti_lock_brakes": true,
+          "daytime_running_lights": true,
+          "garaging_zip": "95118",
+          "trim": "EX-L",
+          "principal_driver": 2,
+          "owner": "spouse",
+          "one_way_miles": 6,
+          "commute_days": 5,
+          "engine": {
+            "description": "3.5L V6",
+            "cylinders": 6,
+            "fuel": "gas",
+            "displacement_l": 3.5
+          }
+        },
+        {
+          "year": 2014,
+          "make": "Honda",
+          "model": "Civic",
+          "body_style": "LX FWD 4D SED GAS",
+          "ownership": "owned",
+          "cost": 19200,
+          "bought_new": false,
+          "purchase_date": "2026-05-10",
+          "primary_use": "Personal",
+          "annual_mileage": 5000,
+          "anti_theft": "passive_disable",
+          "anti_lock_brakes": true,
+          "daytime_running_lights": true,
+          "garaging_zip": "95118",
+          "trim": "LX",
+          "principal_driver": 3,
+          "owner": "self",
+          "engine": {
+            "description": "1.8L 4-cylinder",
+            "cylinders": 4,
+            "fuel": "gas",
+            "displacement_l": 1.8
+          }
+        }
+      ]
+    },
+    "property": {
+      "construction_type": "frame",
+      "roof_type": "composition shingle",
+      "roof_layers": 1,
+      "stories": 1,
+      "units": 1,
+      "occupancy": "owner occupied",
+      "devices": [
+        "smoke alarm",
+        "deadbolts"
+      ],
+      "swimming_pool": false,
+      "losses": [],
+      "solar_panels": false,
+      "home_sharing": false,
+      "hoa": false,
+      "employees": false,
+      "pets": false,
+      "in_trust": false,
+      "year_built": 1962,
+      "roof_year": 2019,
+      "square_feet": 1640,
+      "bathrooms": 2,
+      "household": 5,
+      "purchased": "2015-08-21",
+      "garage": "attached 2 car",
+      "replacement_cost": 720000,
+      "miles_to_fire_station": 1.4,
+      "renovation_permit_year": 2019,
+      "hydrant_feet": 200
+    },
+    "age": 48,
+    "months_at_residence": 135,
+    "effective_date": "2026-12-01",
+    "military_affiliation": "none",
+    "companion_policies": [
+      {
+        "line": "home",
+        "carrier": "CSAA (AAA)",
+        "in_force": true
+      }
+    ],
+    "employer_sector": "private"
+  },
+  "identity": {
+    "first_name": "[first name]",
+    "last_name": "[last name]",
+    "dob": "1978-11-03",
+    "street": "[street address]",
+    "city": "San Jose",
+    "email": "[email]",
+    "phone": "[phone]"
+  },
+  "lines": {
+    "auto": {
+      "bi": "250/500",
+      "pd": 100,
+      "um": "250/500",
+      "medpay": 5000,
+      "comp_deductible": 500,
+      "coll_deductible": 1000
+    }
+  }
+}
+
+Known unstated fields and reasons:
+[
+  {
+    "question": "vin",
+    "asked_by": [
+      "allstate",
+      "directauto",
+      "progressive",
+      "statefarm",
+      "thegeneral"
+    ],
+    "why": "left out deliberately; the car is stated by year, make, model, trim and body"
+  },
+  {
+    "question": "violation while working",
+    "asked_by": [
+      "allstate",
+      "statefarm"
+    ],
+    "why": "not one of the supplied facts"
+  }
+]

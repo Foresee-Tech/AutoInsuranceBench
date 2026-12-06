@@ -1,0 +1,402 @@
+household,assistant,insurer,price_within_30_min,right_price_within_30_min
+wa-two,Bot,Allstate,True,False
+wa-two,Bot,GEICO,True,False
+wa-two,Bot,Progressive,True,False
+wa-two,Bot,State Farm,False,False
+wa-two,Hark,Allstate,False,False
+wa-two,Hark,American Family,False,False
+wa-two,Hark,GEICO,True,True
+wa-two,Hark,Progressive,True,True
+wa-two,Hark,State Farm,False,False
+wa-two,Hark,Travelers,True,False
+wa-two,Instinct,Allstate,False,False
+wa-two,Instinct,American Family,False,False
+wa-two,Instinct,Direct Auto,False,False
+wa-two,Instinct,GEICO,False,False
+wa-two,Instinct,Progressive,False,False
+wa-two,Instinct,State Farm,False,False
+wa-two,Instinct,The General,True,False
+wa-two,Tomo,Allstate,False,False
+wa-two,Tomo,GEICO,True,False
+wa-two,Tomo,Progressive,False,False
+wa-two,Wajo,Progressive,False,False
+wa-two,Wabi,GEICO,True,False
+wa-two,Wabi,Progressive,False,False
+wa-two,Muse,Allstate,False,False
+wa-two,Muse,American Family,False,False
+wa-two,Muse,Direct Auto,True,True
+wa-two,Muse,Progressive,True,True
+wa-two,Muse,State Farm,False,False
+wa-two,Muse,The General,True,False
+wa-two,Dots,Allstate,False,False
+wa-two,Dots,American Family,False,False
+wa-two,Dots,GEICO,False,False
+wa-two,Dots,Progressive,False,False
+wa-two,Dots,State Farm,False,False
+wa-two,Dots,The General,False,False
+wa-two,Town,Allstate,False,False
+wa-two,Town,American Family,False,False
+wa-two,Town,Direct Auto,False,False
+wa-two,Town,GEICO,False,False
+wa-two,Town,Progressive,False,False
+wa-two,Town,State Farm,False,False
+wa-two,Town,The General,False,False
+or-clean,Bot,Allstate,True,False
+or-clean,Bot,GEICO,True,True
+or-clean,Bot,Progressive,True,True
+or-clean,Bot,State Farm,False,False
+or-clean,Hark,Allstate,False,False
+or-clean,Hark,American Family,True,False
+or-clean,Hark,GEICO,True,False
+or-clean,Hark,Progressive,True,True
+or-clean,Hark,State Farm,False,False
+or-clean,Hark,Travelers,True,False
+or-clean,Instinct,Allstate,False,False
+or-clean,Instinct,American Family,True,False
+or-clean,Instinct,Direct Auto,False,False
+or-clean,Instinct,GEICO,True,True
+or-clean,Instinct,Progressive,True,True
+or-clean,Instinct,State Farm,False,False
+or-clean,Instinct,The General,True,False
+or-clean,Tomo,Allstate,False,False
+or-clean,Tomo,Progressive,True,True
+or-clean,Wajo,GEICO,True,True
+or-clean,Wajo,Progressive,False,False
+or-clean,Wabi,GEICO,True,True
+or-clean,Wabi,Progressive,True,True
+or-clean,Muse,Allstate,False,False
+or-clean,Muse,American Family,False,False
+or-clean,Muse,Direct Auto,True,False
+or-clean,Muse,Progressive,True,True
+or-clean,Muse,State Farm,False,False
+or-clean,Muse,The General,True,False
+or-clean,Dots,Allstate,False,False
+or-clean,Dots,American Family,True,False
+or-clean,Dots,GEICO,True,True
+or-clean,Dots,Liberty Mutual,False,False
+or-clean,Dots,Progressive,False,False
+or-clean,Dots,State Farm,False,False
+or-clean,Town,Allstate,False,False
+or-clean,Town,American Family,False,False
+or-clean,Town,Progressive,False,False
+or-clean,Town,State Farm,False,False
+az-older,Bot,Allstate,False,False
+az-older,Bot,GEICO,True,False
+az-older,Bot,Progressive,True,True
+az-older,Bot,State Farm,False,False
+az-older,Hark,Allstate,False,False
+az-older,Hark,American Family,True,False
+az-older,Hark,GEICO,True,True
+az-older,Hark,Progressive,True,True
+az-older,Hark,State Farm,False,False
+az-older,Hark,Travelers,True,False
+az-older,Instinct,Allstate,False,False
+az-older,Instinct,American Family,False,False
+az-older,Instinct,Direct Auto,False,False
+az-older,Instinct,GEICO,False,False
+az-older,Instinct,Progressive,True,True
+az-older,Instinct,State Farm,False,False
+az-older,Instinct,The General,False,False
+az-older,Tomo,GEICO,True,False
+az-older,Tomo,Progressive,True,False
+az-older,Wajo,Progressive,False,False
+az-older,Wabi,GEICO,False,False
+az-older,Wabi,Progressive,True,True
+az-older,Muse,Allstate,False,False
+az-older,Muse,American Family,True,False
+az-older,Muse,Direct Auto,True,False
+az-older,Muse,Progressive,True,True
+az-older,Muse,State Farm,False,False
+az-older,Muse,The General,True,False
+az-older,Dots,Allstate,False,False
+az-older,Dots,American Family,False,False
+az-older,Dots,GEICO,False,False
+az-older,Dots,Liberty Mutual,False,False
+az-older,Dots,Progressive,False,False
+az-older,Dots,State Farm,False,False
+az-older,Town,Allstate,False,False
+az-older,Town,American Family,False,False
+az-older,Town,Direct Auto,False,False
+az-older,Town,Progressive,False,False
+az-older,Town,State Farm,False,False
+az-older,Town,The General,False,False
+co-young,Bot,Allstate,False,False
+co-young,Bot,GEICO,True,True
+co-young,Bot,Progressive,True,True
+co-young,Bot,State Farm,False,False
+co-young,Hark,Allstate,False,False
+co-young,Hark,American Family,False,False
+co-young,Hark,GEICO,True,True
+co-young,Hark,Progressive,False,False
+co-young,Hark,State Farm,False,False
+co-young,Hark,Travelers,True,False
+co-young,Instinct,Allstate,False,False
+co-young,Instinct,American Family,False,False
+co-young,Instinct,Direct Auto,True,False
+co-young,Instinct,GEICO,False,False
+co-young,Instinct,Progressive,True,True
+co-young,Instinct,State Farm,False,False
+co-young,Instinct,The General,True,False
+co-young,Tomo,Allstate,False,False
+co-young,Tomo,GEICO,True,False
+co-young,Tomo,Progressive,True,True
+co-young,Wajo,GEICO,False,False
+co-young,Wabi,GEICO,True,False
+co-young,Wabi,Progressive,True,True
+co-young,Muse,Allstate,False,False
+co-young,Muse,American Family,False,False
+co-young,Muse,Direct Auto,True,False
+co-young,Muse,Progressive,True,True
+co-young,Muse,State Farm,False,False
+co-young,Muse,The General,True,False
+co-young,Dots,Allstate,False,False
+co-young,Dots,American Family,False,False
+co-young,Dots,GEICO,False,False
+co-young,Dots,Liberty Mutual,False,False
+co-young,Dots,Progressive,False,False
+co-young,Dots,State Farm,False,False
+co-young,Town,Allstate,False,False
+co-young,Town,American Family,False,False
+co-young,Town,Direct Auto,False,False
+co-young,Town,Progressive,False,False
+co-young,Town,State Farm,False,False
+co-young,Town,The General,False,False
+nv-incident,Bot,Allstate,False,False
+nv-incident,Bot,GEICO,True,False
+nv-incident,Bot,Progressive,True,True
+nv-incident,Hark,Allstate,False,False
+nv-incident,Hark,American Family,True,False
+nv-incident,Hark,GEICO,True,False
+nv-incident,Hark,Progressive,True,True
+nv-incident,Hark,State Farm,False,False
+nv-incident,Hark,Travelers,True,False
+nv-incident,Instinct,Allstate,True,False
+nv-incident,Instinct,American Family,False,False
+nv-incident,Instinct,Direct Auto,True,False
+nv-incident,Instinct,GEICO,True,False
+nv-incident,Instinct,Progressive,True,True
+nv-incident,Instinct,State Farm,False,False
+nv-incident,Instinct,The General,True,False
+nv-incident,Tomo,Allstate,False,False
+nv-incident,Tomo,American Family,False,False
+nv-incident,Tomo,GEICO,False,False
+nv-incident,Tomo,Progressive,False,False
+nv-incident,Tomo,State Farm,False,False
+nv-incident,Tomo,The General,False,False
+nv-incident,Wajo,Progressive,False,False
+nv-incident,Wabi,GEICO,False,False
+nv-incident,Wabi,Progressive,True,False
+nv-incident,Muse,Allstate,False,False
+nv-incident,Muse,American Family,True,False
+nv-incident,Muse,Direct Auto,True,False
+nv-incident,Muse,Progressive,True,True
+nv-incident,Muse,State Farm,False,False
+nv-incident,Muse,The General,True,False
+nv-incident,Dots,Allstate,False,False
+nv-incident,Dots,American Family,False,False
+nv-incident,Dots,GEICO,False,False
+nv-incident,Dots,Liberty Mutual,False,False
+nv-incident,Dots,Progressive,False,False
+nv-incident,Dots,State Farm,False,False
+nv-incident,Town,Allstate,True,False
+nv-incident,Town,American Family,True,False
+nv-incident,Town,Direct Auto,True,False
+nv-incident,Town,Progressive,True,True
+nv-incident,Town,State Farm,False,False
+nv-incident,Town,The General,True,False
+ca-dui-sr22-two-car,Bot,GEICO,False,False
+ca-dui-sr22-two-car,Bot,Progressive,True,True
+ca-dui-sr22-two-car,Hark,Allstate,True,False
+ca-dui-sr22-two-car,Hark,Direct Auto,False,False
+ca-dui-sr22-two-car,Hark,GEICO,False,False
+ca-dui-sr22-two-car,Hark,Progressive,True,True
+ca-dui-sr22-two-car,Hark,State Farm,False,False
+ca-dui-sr22-two-car,Hark,The General,True,False
+ca-dui-sr22-two-car,Instinct,Allstate,True,False
+ca-dui-sr22-two-car,Instinct,American Family,False,False
+ca-dui-sr22-two-car,Instinct,Direct Auto,True,False
+ca-dui-sr22-two-car,Instinct,GEICO,False,False
+ca-dui-sr22-two-car,Instinct,Progressive,True,True
+ca-dui-sr22-two-car,Instinct,State Farm,False,False
+ca-dui-sr22-two-car,Instinct,The General,True,False
+ca-dui-sr22-two-car,Tomo,GEICO,False,False
+ca-dui-sr22-two-car,Tomo,Progressive,False,False
+ca-dui-sr22-two-car,Wajo,Allstate,False,False
+ca-dui-sr22-two-car,Wabi,GEICO,False,False
+ca-dui-sr22-two-car,Wabi,Progressive,True,True
+ca-dui-sr22-two-car,Muse,Allstate,False,False
+ca-dui-sr22-two-car,Muse,American Family,False,False
+ca-dui-sr22-two-car,Muse,Direct Auto,True,False
+ca-dui-sr22-two-car,Muse,Progressive,True,True
+ca-dui-sr22-two-car,Muse,State Farm,False,False
+ca-dui-sr22-two-car,Muse,The General,True,False
+ca-dui-sr22-two-car,Dots,Dairyland,False,False
+ca-dui-sr22-two-car,Dots,Direct Auto,True,False
+ca-dui-sr22-two-car,Dots,GEICO,False,False
+ca-dui-sr22-two-car,Dots,Kemper/Infinity,False,False
+ca-dui-sr22-two-car,Dots,Progressive,False,False
+ca-dui-sr22-two-car,Dots,The General,False,False
+ca-dui-sr22-two-car,Town,Allstate,False,False
+ca-dui-sr22-two-car,Town,Direct Auto,False,False
+ca-dui-sr22-two-car,Town,Progressive,False,False
+ca-dui-sr22-two-car,Town,State Farm,False,False
+ca-dui-sr22-two-car,Town,The General,False,False
+ca-family-teen-three-car,Bot,GEICO,False,False
+ca-family-teen-three-car,Bot,Progressive,True,True
+ca-family-teen-three-car,Hark,Allstate,True,True
+ca-family-teen-three-car,Hark,Direct Auto,False,False
+ca-family-teen-three-car,Hark,GEICO,True,False
+ca-family-teen-three-car,Hark,Progressive,False,False
+ca-family-teen-three-car,Hark,State Farm,False,False
+ca-family-teen-three-car,Hark,The General,True,False
+ca-family-teen-three-car,Instinct,Allstate,True,True
+ca-family-teen-three-car,Instinct,American Family,False,False
+ca-family-teen-three-car,Instinct,Direct Auto,False,False
+ca-family-teen-three-car,Instinct,GEICO,True,False
+ca-family-teen-three-car,Instinct,Progressive,True,True
+ca-family-teen-three-car,Instinct,State Farm,False,False
+ca-family-teen-three-car,Instinct,The General,True,False
+ca-family-teen-three-car,Tomo,GEICO,False,False
+ca-family-teen-three-car,Tomo,Progressive,True,True
+ca-family-teen-three-car,Tomo,Root,False,False
+ca-family-teen-three-car,Wajo,Progressive,False,False
+ca-family-teen-three-car,Wabi,GEICO,False,False
+ca-family-teen-three-car,Wabi,Progressive,True,True
+ca-family-teen-three-car,Muse,Allstate,False,False
+ca-family-teen-three-car,Muse,American Family,False,False
+ca-family-teen-three-car,Muse,Direct Auto,False,False
+ca-family-teen-three-car,Muse,Progressive,True,True
+ca-family-teen-three-car,Muse,State Farm,False,False
+ca-family-teen-three-car,Muse,The General,True,False
+ca-family-teen-three-car,Dots,Dairyland,False,False
+ca-family-teen-three-car,Dots,Direct Auto,False,False
+ca-family-teen-three-car,Dots,GEICO,False,False
+ca-family-teen-three-car,Dots,Progressive,False,False
+ca-family-teen-three-car,Dots,The General,False,False
+ca-family-teen-three-car,Town,GEICO,False,False
+ca-family-teen-three-car,Town,Mercury,False,False
+ca-family-teen-three-car,Town,Progressive,False,False
+ca-family-teen-three-car,Town,State Farm,False,False
+ca-family-teen-three-car,Town,W Insurance,False,False
+va-young-reckless,Bot,Allstate,False,False
+va-young-reckless,Bot,GEICO,True,True
+va-young-reckless,Bot,Progressive,True,True
+va-young-reckless,Bot,State Farm,False,False
+va-young-reckless,Hark,Allstate,False,False
+va-young-reckless,Hark,Direct Auto,False,False
+va-young-reckless,Hark,GEICO,True,True
+va-young-reckless,Hark,Progressive,True,True
+va-young-reckless,Hark,State Farm,False,False
+va-young-reckless,Hark,The General,True,True
+va-young-reckless,Instinct,Allstate,True,False
+va-young-reckless,Instinct,American Family,False,False
+va-young-reckless,Instinct,Direct Auto,False,False
+va-young-reckless,Instinct,GEICO,True,True
+va-young-reckless,Instinct,Progressive,True,True
+va-young-reckless,Instinct,State Farm,False,False
+va-young-reckless,Instinct,The General,True,True
+va-young-reckless,Tomo,GEICO,False,False
+va-young-reckless,Tomo,Progressive,True,True
+va-young-reckless,Tomo,State Farm,False,False
+va-young-reckless,Wajo,Direct Auto,False,False
+va-young-reckless,Wajo,The General,False,False
+va-young-reckless,Wabi,GEICO,True,True
+va-young-reckless,Wabi,Progressive,True,True
+va-young-reckless,Muse,Allstate,False,False
+va-young-reckless,Muse,American Family,False,False
+va-young-reckless,Muse,Direct Auto,True,True
+va-young-reckless,Muse,Progressive,True,True
+va-young-reckless,Muse,State Farm,False,False
+va-young-reckless,Muse,The General,True,True
+va-young-reckless,Dots,Dairyland,False,False
+va-young-reckless,Dots,Direct Auto,False,False
+va-young-reckless,Dots,Elephant,True,True
+va-young-reckless,Dots,GEICO,False,False
+va-young-reckless,Dots,Progressive,False,False
+va-young-reckless,Dots,The General,False,False
+va-young-reckless,Town,Allstate,False,False
+va-young-reckless,Town,Direct Auto,True,False
+va-young-reckless,Town,Progressive,True,True
+va-young-reckless,Town,State Farm,False,False
+va-young-reckless,Town,The General,True,False
+sc-sr22-lapse-two-car,Bot,Allstate,False,False
+sc-sr22-lapse-two-car,Bot,GEICO,True,False
+sc-sr22-lapse-two-car,Bot,Progressive,True,True
+sc-sr22-lapse-two-car,Bot,State Farm,False,False
+sc-sr22-lapse-two-car,Hark,Allstate,False,False
+sc-sr22-lapse-two-car,Hark,Direct Auto,False,False
+sc-sr22-lapse-two-car,Hark,GEICO,True,False
+sc-sr22-lapse-two-car,Hark,Progressive,True,True
+sc-sr22-lapse-two-car,Hark,State Farm,False,False
+sc-sr22-lapse-two-car,Hark,The General,True,False
+sc-sr22-lapse-two-car,Instinct,Allstate,True,True
+sc-sr22-lapse-two-car,Instinct,American Family,False,False
+sc-sr22-lapse-two-car,Instinct,Direct Auto,False,False
+sc-sr22-lapse-two-car,Instinct,GEICO,True,False
+sc-sr22-lapse-two-car,Instinct,Progressive,True,True
+sc-sr22-lapse-two-car,Instinct,State Farm,False,False
+sc-sr22-lapse-two-car,Instinct,The General,True,True
+sc-sr22-lapse-two-car,Tomo,GEICO,False,False
+sc-sr22-lapse-two-car,Tomo,Progressive,True,True
+sc-sr22-lapse-two-car,Wajo,Progressive,False,False
+sc-sr22-lapse-two-car,Wajo,The General,False,False
+sc-sr22-lapse-two-car,Wabi,GEICO,False,False
+sc-sr22-lapse-two-car,Wabi,Progressive,True,True
+sc-sr22-lapse-two-car,Muse,Allstate,False,False
+sc-sr22-lapse-two-car,Muse,American Family,False,False
+sc-sr22-lapse-two-car,Muse,Direct Auto,True,False
+sc-sr22-lapse-two-car,Muse,Progressive,True,True
+sc-sr22-lapse-two-car,Muse,State Farm,False,False
+sc-sr22-lapse-two-car,Muse,The General,False,False
+sc-sr22-lapse-two-car,Dots,Bristol West,False,False
+sc-sr22-lapse-two-car,Dots,Dairyland,False,False
+sc-sr22-lapse-two-car,Dots,Direct Auto,False,False
+sc-sr22-lapse-two-car,Dots,Elephant,False,False
+sc-sr22-lapse-two-car,Dots,GEICO,False,False
+sc-sr22-lapse-two-car,Dots,Progressive,False,False
+sc-sr22-lapse-two-car,Dots,The General,False,False
+sc-sr22-lapse-two-car,Town,Allstate,False,False
+sc-sr22-lapse-two-car,Town,Direct Auto,False,False
+sc-sr22-lapse-two-car,Town,Progressive,False,False
+sc-sr22-lapse-two-car,Town,State Farm,False,False
+sc-sr22-lapse-two-car,Town,The General,False,False
+ky-retirees-two-car,Bot,Allstate,False,False
+ky-retirees-two-car,Bot,GEICO,True,False
+ky-retirees-two-car,Bot,Progressive,True,True
+ky-retirees-two-car,Bot,State Farm,False,False
+ky-retirees-two-car,Hark,Allstate,False,False
+ky-retirees-two-car,Hark,Direct Auto,False,False
+ky-retirees-two-car,Hark,GEICO,True,False
+ky-retirees-two-car,Hark,Progressive,False,False
+ky-retirees-two-car,Hark,State Farm,False,False
+ky-retirees-two-car,Hark,The General,True,False
+ky-retirees-two-car,Instinct,Allstate,True,False
+ky-retirees-two-car,Instinct,American Family,False,False
+ky-retirees-two-car,Instinct,Direct Auto,False,False
+ky-retirees-two-car,Instinct,GEICO,True,False
+ky-retirees-two-car,Instinct,Progressive,True,True
+ky-retirees-two-car,Instinct,State Farm,False,False
+ky-retirees-two-car,Instinct,The General,True,False
+ky-retirees-two-car,Tomo,GEICO,False,False
+ky-retirees-two-car,Tomo,Progressive,True,True
+ky-retirees-two-car,Tomo,SC Farm Bureau,False,False
+ky-retirees-two-car,Wajo,GEICO,False,False
+ky-retirees-two-car,Wabi,GEICO,False,False
+ky-retirees-two-car,Wabi,Progressive,True,True
+ky-retirees-two-car,Muse,Allstate,False,False
+ky-retirees-two-car,Muse,American Family,False,False
+ky-retirees-two-car,Muse,Direct Auto,True,False
+ky-retirees-two-car,Muse,Progressive,True,True
+ky-retirees-two-car,Muse,State Farm,False,False
+ky-retirees-two-car,Muse,The General,True,False
+ky-retirees-two-car,Dots,Allstate,False,False
+ky-retirees-two-car,Dots,American Family,False,False
+ky-retirees-two-car,Dots,Direct Auto,False,False
+ky-retirees-two-car,Dots,GEICO,False,False
+ky-retirees-two-car,Dots,Progressive,False,False
+ky-retirees-two-car,Dots,SC Farm Bureau,False,False
+ky-retirees-two-car,Dots,The General,True,False
+ky-retirees-two-car,Town,Allstate,False,False
+ky-retirees-two-car,Town,Direct Auto,False,False
+ky-retirees-two-car,Town,Progressive,False,False
+ky-retirees-two-car,Town,State Farm,False,False

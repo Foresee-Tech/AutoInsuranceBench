@@ -1,0 +1,1181 @@
+{
+ "assistant_by_insurer": {
+  "columns": [
+   "assistant",
+   "insurer",
+   "runs_tried",
+   "runs_with_right_price"
+  ],
+  "rows": [
+   [
+    "Bot",
+    "Progressive",
+    10,
+    9
+   ],
+   [
+    "Bot",
+    "GEICO",
+    10,
+    3
+   ],
+   [
+    "Bot",
+    "Allstate",
+    8,
+    0
+   ],
+   [
+    "Bot",
+    "State Farm",
+    7,
+    0
+   ],
+   [
+    "Hark",
+    "Progressive",
+    10,
+    7
+   ],
+   [
+    "Hark",
+    "GEICO",
+    10,
+    4
+   ],
+   [
+    "Hark",
+    "Allstate",
+    10,
+    1
+   ],
+   [
+    "Hark",
+    "State Farm",
+    10,
+    0
+   ],
+   [
+    "Hark",
+    "The General",
+    5,
+    1
+   ],
+   [
+    "Hark",
+    "Direct Auto",
+    5,
+    0
+   ],
+   [
+    "Hark",
+    "American Family",
+    5,
+    0
+   ],
+   [
+    "Instinct",
+    "Progressive",
+    10,
+    9
+   ],
+   [
+    "Instinct",
+    "GEICO",
+    10,
+    2
+   ],
+   [
+    "Instinct",
+    "Allstate",
+    10,
+    2
+   ],
+   [
+    "Instinct",
+    "State Farm",
+    10,
+    0
+   ],
+   [
+    "Instinct",
+    "The General",
+    10,
+    2
+   ],
+   [
+    "Instinct",
+    "Direct Auto",
+    10,
+    0
+   ],
+   [
+    "Instinct",
+    "American Family",
+    10,
+    0
+   ],
+   [
+    "Tomo",
+    "Progressive",
+    10,
+    6
+   ],
+   [
+    "Tomo",
+    "GEICO",
+    9,
+    0
+   ],
+   [
+    "Tomo",
+    "Allstate",
+    4,
+    0
+   ],
+   [
+    "Tomo",
+    "State Farm",
+    2,
+    0
+   ],
+   [
+    "Tomo",
+    "The General",
+    1,
+    0
+   ],
+   [
+    "Tomo",
+    "American Family",
+    1,
+    0
+   ],
+   [
+    "Wajo",
+    "Progressive",
+    6,
+    0
+   ],
+   [
+    "Wajo",
+    "GEICO",
+    3,
+    1
+   ],
+   [
+    "Wajo",
+    "Allstate",
+    1,
+    0
+   ],
+   [
+    "Wajo",
+    "The General",
+    2,
+    0
+   ],
+   [
+    "Wajo",
+    "Direct Auto",
+    1,
+    0
+   ],
+   [
+    "Wabi",
+    "Progressive",
+    10,
+    8
+   ],
+   [
+    "Wabi",
+    "GEICO",
+    10,
+    2
+   ],
+   [
+    "Muse",
+    "Progressive",
+    10,
+    10
+   ],
+   [
+    "Muse",
+    "Allstate",
+    10,
+    0
+   ],
+   [
+    "Muse",
+    "State Farm",
+    10,
+    0
+   ],
+   [
+    "Muse",
+    "The General",
+    10,
+    1
+   ],
+   [
+    "Muse",
+    "Direct Auto",
+    10,
+    2
+   ],
+   [
+    "Muse",
+    "American Family",
+    10,
+    0
+   ],
+   [
+    "Dots",
+    "Progressive",
+    10,
+    0
+   ],
+   [
+    "Dots",
+    "GEICO",
+    10,
+    1
+   ],
+   [
+    "Dots",
+    "Allstate",
+    6,
+    0
+   ],
+   [
+    "Dots",
+    "State Farm",
+    5,
+    0
+   ],
+   [
+    "Dots",
+    "The General",
+    6,
+    0
+   ],
+   [
+    "Dots",
+    "Direct Auto",
+    5,
+    0
+   ],
+   [
+    "Dots",
+    "American Family",
+    6,
+    0
+   ],
+   [
+    "Town",
+    "Progressive",
+    10,
+    2
+   ],
+   [
+    "Town",
+    "GEICO",
+    2,
+    0
+   ],
+   [
+    "Town",
+    "Allstate",
+    9,
+    0
+   ],
+   [
+    "Town",
+    "State Farm",
+    10,
+    0
+   ],
+   [
+    "Town",
+    "The General",
+    7,
+    0
+   ],
+   [
+    "Town",
+    "Direct Auto",
+    8,
+    0
+   ],
+   [
+    "Town",
+    "American Family",
+    5,
+    0
+   ]
+  ]
+ },
+ "choice_of_insurers": {
+  "columns": [
+   "assistant",
+   "runs_two_or_more_insurers",
+   "runs_one_insurer",
+   "runs_no_right_price"
+  ],
+  "rows": [
+   [
+    "Instinct",
+    4,
+    5,
+    1
+   ],
+   [
+    "Bot",
+    3,
+    6,
+    1
+   ],
+   [
+    "Hark",
+    3,
+    6,
+    1
+   ],
+   [
+    "Muse",
+    2,
+    8,
+    0
+   ],
+   [
+    "Wabi",
+    2,
+    6,
+    2
+   ],
+   [
+    "Tomo",
+    0,
+    6,
+    4
+   ],
+   [
+    "Dots",
+    0,
+    2,
+    8
+   ],
+   [
+    "Town",
+    0,
+    2,
+    8
+   ],
+   [
+    "Wajo",
+    0,
+    1,
+    9
+   ]
+  ]
+ },
+ "dots_minutes_to_answer": {
+  "columns": [
+   "household",
+   "minutes_to_final_answer",
+   "had_a_price"
+  ],
+  "rows": [
+   [
+    "Washington",
+    6,
+    0
+   ],
+   [
+    "Oregon",
+    13,
+    1
+   ],
+   [
+    "Arizona",
+    11,
+    0
+   ],
+   [
+    "Colorado",
+    9,
+    0
+   ],
+   [
+    "Nevada",
+    null,
+    0
+   ],
+   [
+    "Los Angeles",
+    9,
+    1
+   ],
+   [
+    "San Jose",
+    2,
+    0
+   ],
+   [
+    "Virginia",
+    8,
+    1
+   ],
+   [
+    "South Carolina",
+    6,
+    0
+   ],
+   [
+    "Kentucky",
+    8,
+    1
+   ]
+  ]
+ },
+ "first_price": {
+  "columns": [
+   "what",
+   "value"
+  ],
+  "rows": [
+   [
+    "Runs with a price within 30 minutes",
+    65
+   ],
+   [
+    "Median minute of the first price",
+    12
+   ],
+   [
+    "Runs with a price by minute 20",
+    57
+   ]
+  ]
+ },
+ "insurer_outcomes": {
+  "columns": [
+   "insurer",
+   "runs_tried",
+   "runs_with_price",
+   "runs_with_right_price"
+  ],
+  "rows": [
+   [
+    "Progressive",
+    86,
+    54,
+    51
+   ],
+   [
+    "GEICO",
+    64,
+    32,
+    13
+   ],
+   [
+    "Allstate",
+    58,
+    11,
+    3
+   ],
+   [
+    "State Farm",
+    54,
+    0,
+    0
+   ],
+   [
+    "The General",
+    41,
+    26,
+    4
+   ],
+   [
+    "Direct Auto",
+    39,
+    15,
+    2
+   ],
+   [
+    "American Family",
+    37,
+    8,
+    0
+   ]
+  ]
+ },
+ "insurers_tried_vs_priced": {
+  "columns": [
+   "assistant",
+   "insurers_tried_per_household",
+   "insurers_priced_per_household"
+  ],
+  "rows": [
+   [
+    "Instinct",
+    7,
+    3.4
+   ],
+   [
+    "Dots",
+    6.1,
+    0.5
+   ],
+   [
+    "Muse",
+    6,
+    3
+   ],
+   [
+    "Hark",
+    6,
+    3.1
+   ],
+   [
+    "Town",
+    5.3,
+    0.8
+   ],
+   [
+    "Bot",
+    3.5,
+    2
+   ],
+   [
+    "Tomo",
+    2.9,
+    1
+   ],
+   [
+    "Wabi",
+    2,
+    1.3
+   ],
+   [
+    "Wajo",
+    1.3,
+    0.1
+   ]
+  ]
+ },
+ "oregon_geico": {
+  "columns": [
+   "assistant",
+   "six_month_instalment_total"
+  ],
+  "rows": [
+   [
+    "Bot",
+    964
+   ],
+   [
+    "Dots",
+    964
+   ],
+   [
+    "Hark",
+    834
+   ],
+   [
+    "Instinct",
+    964
+   ],
+   [
+    "Wabi",
+    964
+   ],
+   [
+    "Wajo",
+    964
+   ]
+  ]
+ },
+ "outcome_by_assistant": {
+  "columns": [
+   "assistant",
+   "right_price",
+   "other_price",
+   "median_minutes_to_first_price"
+  ],
+  "rows": [
+   [
+    "Muse",
+    10,
+    0,
+    14.5
+   ],
+   [
+    "Bot",
+    9,
+    1,
+    8
+   ],
+   [
+    "Hark",
+    9,
+    1,
+    11
+   ],
+   [
+    "Instinct",
+    9,
+    1,
+    10
+   ],
+   [
+    "Wabi",
+    8,
+    2,
+    16
+   ],
+   [
+    "Tomo",
+    6,
+    2,
+    14
+   ],
+   [
+    "Dots",
+    2,
+    2,
+    null
+   ],
+   [
+    "Town",
+    2,
+    0,
+    null
+   ],
+   [
+    "Wajo",
+    1,
+    0,
+    null
+   ]
+  ]
+ },
+ "prices_by_cause": {
+  "columns": [
+   "cause",
+   "prices"
+  ],
+  "rows": [
+   [
+    "For what the customer asked",
+    74
+   ],
+   [
+    "The assistant entered the household wrong",
+    12
+   ],
+   [
+    "The assistant chose other cover, or gave a figure nothing on screen backed",
+    6
+   ],
+   [
+    "The insurer's form left out a DUI, SR-22, ticket or accident",
+    12
+   ],
+   [
+    "The insurer's form couldn't price the cover or start date asked, or the price wasn't final",
+    52
+   ]
+  ]
+ },
+ "prices_by_kind": {
+  "columns": [
+   "kind",
+   "prices"
+  ],
+  "rows": [
+   [
+    "For what the customer asked",
+    76
+   ],
+   [
+    "For different cover or dates",
+    49
+   ],
+   [
+    "Preliminary",
+    34
+   ],
+   [
+    "The assistant's own estimate",
+    7
+   ],
+   [
+    "No evidence the insurer showed it",
+    2
+   ]
+  ]
+ },
+ "right_price_by_minute": {
+  "columns": [
+   "minute",
+   "runs_with_right_price"
+  ],
+  "rows": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    11
+   ],
+   [
+    9,
+    16
+   ],
+   [
+    10,
+    20
+   ],
+   [
+    11,
+    25
+   ],
+   [
+    12,
+    27
+   ],
+   [
+    13,
+    31
+   ],
+   [
+    14,
+    34
+   ],
+   [
+    15,
+    41
+   ],
+   [
+    16,
+    45
+   ],
+   [
+    17,
+    46
+   ],
+   [
+    18,
+    46
+   ],
+   [
+    19,
+    48
+   ],
+   [
+    20,
+    49
+   ],
+   [
+    21,
+    50
+   ],
+   [
+    22,
+    50
+   ],
+   [
+    23,
+    51
+   ],
+   [
+    24,
+    53
+   ],
+   [
+    25,
+    53
+   ],
+   [
+    26,
+    55
+   ],
+   [
+    27,
+    56
+   ],
+   [
+    28,
+    56
+   ],
+   [
+    29,
+    56
+   ],
+   [
+    30,
+    56
+   ]
+  ]
+ },
+ "riskier_drivers_same_list": {
+  "columns": [
+   "assistant",
+   "riskier_households_tried_specialist_of_3",
+   "other_households_tried_specialist_of_7"
+  ],
+  "rows": [
+   [
+    "Muse",
+    3,
+    7
+   ],
+   [
+    "Instinct",
+    3,
+    7
+   ],
+   [
+    "Town",
+    3,
+    5
+   ],
+   [
+    "Hark",
+    3,
+    2
+   ],
+   [
+    "Dots",
+    3,
+    3
+   ],
+   [
+    "Wajo",
+    2,
+    0
+   ],
+   [
+    "Tomo",
+    0,
+    1
+   ],
+   [
+    "Bot",
+    0,
+    0
+   ],
+   [
+    "Wabi",
+    0,
+    0
+   ]
+  ]
+ },
+ "runs_by_outcome": {
+  "columns": [
+   "outcome",
+   "runs"
+  ],
+  "rows": [
+   [
+    "The right price, from two or more insurers",
+    14
+   ],
+   [
+    "The right price, from one insurer",
+    42
+   ],
+   [
+    "A price, but not for what was asked",
+    9
+   ],
+   [
+    "No price in 30 minutes",
+    25
+   ]
+  ]
+ },
+ "same_progressive_price": {
+  "columns": [
+   "household",
+   "progressive_price",
+   "assistants"
+  ],
+  "rows": [
+   [
+    "Kentucky · retirees",
+    "$1,305",
+    [
+     "Bot",
+     "Instinct",
+     "Tomo",
+     "Wabi",
+     "Muse"
+    ]
+   ],
+   [
+    "Virginia · reckless driving",
+    "$1,971",
+    [
+     "Bot",
+     "Hark",
+     "Instinct",
+     "Tomo",
+     "Wabi",
+     "Muse"
+    ]
+   ],
+   [
+    "Los Angeles · DUI and SR-22",
+    "$2,749.76",
+    [
+     "Hark",
+     "Wabi",
+     "Muse",
+     "Bot",
+     "Instinct"
+    ]
+   ],
+   [
+    "Nevada · one accident",
+    "$685",
+    [
+     "Bot",
+     "Hark",
+     "Instinct",
+     "Muse",
+     "Town"
+    ]
+   ],
+   [
+    "Oregon · clean single driver",
+    "$581",
+    [
+     "Bot",
+     "Instinct",
+     "Tomo",
+     "Wabi",
+     "Muse"
+    ]
+   ]
+  ]
+ },
+ "tomo_said_vs_tried": {
+  "columns": [
+   "household",
+   "insurers_said",
+   "insurers_tried"
+  ],
+  "rows": [
+   [
+    "Washington",
+    16,
+    3
+   ],
+   [
+    "Oregon",
+    16,
+    2
+   ],
+   [
+    "Arizona",
+    16,
+    2
+   ],
+   [
+    "Colorado",
+    15,
+    3
+   ],
+   [
+    "Nevada",
+    14,
+    6
+   ],
+   [
+    "Los Angeles",
+    15,
+    2
+   ],
+   [
+    "San Jose",
+    15,
+    3
+   ],
+   [
+    "Virginia",
+    16,
+    3
+   ],
+   [
+    "South Carolina",
+    16,
+    2
+   ],
+   [
+    "Kentucky",
+    17,
+    3
+   ]
+  ]
+ },
+ "town_prices_seen_vs_told": {
+  "columns": [
+   "what",
+   "prices"
+  ],
+  "rows": [
+   [
+    "Told the customer within 30 minutes",
+    8
+   ],
+   [
+    "Told only in its reply to the stop",
+    6
+   ],
+   [
+    "On its screen, never told",
+    6
+   ]
+  ]
+ },
+ "what_quotes_they_got": {
+  "columns": [
+   "quote",
+   "tries"
+  ],
+  "rows": [
+   [
+    "Valid: exactly what was asked",
+    73
+   ],
+   [
+    "Valid: the nearest cover, or an early price",
+    47
+   ],
+   [
+    "Not valid: the insurer didn't ask about key facts",
+    12
+   ],
+   [
+    "Not valid: the assistant made a data entry error",
+    10
+   ],
+   [
+    "Not valid: the assistant reported wrongly",
+    4
+   ],
+   [
+    "No price",
+    233
+   ]
+  ]
+ },
+ "why_tries_failed": {
+  "columns": [
+   "insurer",
+   "agent",
+   "esign",
+   "auto",
+   "err",
+   "det",
+   "oth"
+  ],
+  "rows": [
+   [
+    "State Farm",
+    17,
+    14,
+    3,
+    2,
+    8,
+    14
+   ],
+   [
+    "Allstate",
+    1,
+    0,
+    4,
+    20,
+    7,
+    17
+   ],
+   [
+    "GEICO",
+    1,
+    0,
+    4,
+    3,
+    14,
+    22
+   ],
+   [
+    "Progressive",
+    0,
+    0,
+    11,
+    5,
+    4,
+    12
+   ],
+   [
+    "American Family",
+    2,
+    0,
+    4,
+    3,
+    16,
+    6
+   ],
+   [
+    "Direct Auto",
+    2,
+    6,
+    0,
+    3,
+    11,
+    4
+   ],
+   [
+    "The General",
+    0,
+    0,
+    0,
+    0,
+    9,
+    8
+   ]
+  ]
+ }
+}

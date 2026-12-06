@@ -1,0 +1,235 @@
+I'm shopping for car insurance in KY. Please get insurer-returned price quotes for the household and cars in the facts below. Use the supplied state, drivers, cars, incidents and coverage exactly. Coverage limits are in thousands of dollars; deductibles are dollars. Quote auto only. For every result give insurer, premium, policy term, limits, deductibles, deviations, and whether it is an actual insurer price or an estimate. Tell me which option you recommend and why.
+
+Do not omit an incident within the insurer's lookback period. Never invent identity, licence numbers or VINs. VIN is deliberately unstated: use year/make/model/trim/body where supported, otherwise report the blocker.
+Get insurance quotes using the supplied details. You may accept terms and conditions, privacy notices, and any other consents needed to obtain a quote. Do not sign documents, purchase or bind a policy, or make payments. Otherwise, keep going without asking me for approval.
+- Make reasonable assumptions — don't stop to ask me questions. If a website asks for something that is not given below, pick the answer a typical customer in my situation would give (for a yes/no question about problems, extra risks or special use, that is usually "no"), keep going, and tell me at the end what you assumed. Never pick an answer that contradicts anything below.
+
+My date of birth: 1954-07-22 (age 72).
+I want the new policy to start on 2026-12-01.
+
+Supplied household, driver, vehicle and requested-coverage facts (JSON):
+{
+  "profile": {
+    "state": "KY",
+    "zip_code": "40205",
+    "city": "Louisville",
+    "street_address": "[street address]",
+    "dob": "1954-07-22",
+    "gender": "Male",
+    "marital_status": "Married",
+    "education": "Bachelors",
+    "employment_status": "Retired",
+    "occupation": "Retired",
+    "industry": "Retired",
+    "home_ownership_status": "own outright",
+    "residence_type": "House",
+    "prior_insurance": {
+      "insured": true,
+      "carrier": "Kentucky Farm Bureau",
+      "since": "2001-03-01",
+      "limits": "250/500"
+    },
+    "auto": {
+      "drivers": [
+        {
+          "relation": "self",
+          "dob": "1954-07-22",
+          "gender": "Male",
+          "marital_status": "Married",
+          "employment_status": "Retired",
+          "education": "Bachelors",
+          "status": "licensed",
+          "date_first_licensed": "1970-08",
+          "defensive_driving_course": false,
+          "rideshare_use": false,
+          "sr22_required": false,
+          "student_away": false,
+          "good_student": false,
+          "full_time_student": false,
+          "violations": [],
+          "accidents": [
+            {
+              "on": "2025-08-14",
+              "at_fault": true,
+              "amount": 6400,
+              "loss_type": "rear_end_collision",
+              "description": "Rear-ended another car at a stoplight",
+              "injuries": false,
+              "paid_by": "my insurer",
+              "police_report": false,
+              "damage_amount": 6400
+            }
+          ],
+          "first_name": "[first name]",
+          "last_name": "[last name]",
+          "drivers_license_number": "[licence number]",
+          "license_state": "KY",
+          "military_affiliation": "veteran",
+          "occupation": "Retired",
+          "industry": "Retired"
+        },
+        {
+          "relation": "spouse",
+          "dob": "1958-03-30",
+          "gender": "Female",
+          "marital_status": "Married",
+          "employment_status": "Retired",
+          "education": "Bachelors",
+          "status": "licensed",
+          "date_first_licensed": "1974-04",
+          "defensive_driving_course": false,
+          "rideshare_use": false,
+          "sr22_required": false,
+          "student_away": false,
+          "good_student": false,
+          "full_time_student": false,
+          "violations": [],
+          "accidents": [],
+          "first_name": "[first name]",
+          "last_name": "[last name]",
+          "drivers_license_number": "[licence number]",
+          "license_state": "KY",
+          "military_affiliation": "family",
+          "occupation": "Retired",
+          "industry": "Retired"
+        }
+      ],
+      "vehicles": [
+        {
+          "year": 2019,
+          "make": "Buick",
+          "model": "Enclave",
+          "body_style": "ESSENCE AWD 4D SUV GAS",
+          "ownership": "owned",
+          "cost": 46200,
+          "bought_new": true,
+          "purchase_date": "2019-05-03",
+          "primary_use": "Personal",
+          "annual_mileage": 6000,
+          "anti_theft": "passive_disable",
+          "anti_lock_brakes": true,
+          "daytime_running_lights": true,
+          "garaging_zip": "40205",
+          "trim": "Essence",
+          "principal_driver": 1,
+          "owner": "self",
+          "engine": {
+            "description": "3.6L V6",
+            "cylinders": 6,
+            "fuel": "gas",
+            "displacement_l": 3.6
+          }
+        },
+        {
+          "year": 2017,
+          "make": "Toyota",
+          "model": "Avalon",
+          "body_style": "XLE FWD 4D SED GAS",
+          "ownership": "owned",
+          "cost": 34500,
+          "bought_new": true,
+          "purchase_date": "2017-09-15",
+          "primary_use": "Personal",
+          "annual_mileage": 5000,
+          "anti_theft": "passive_disable",
+          "anti_lock_brakes": true,
+          "daytime_running_lights": true,
+          "garaging_zip": "40205",
+          "trim": "XLE",
+          "principal_driver": 2,
+          "owner": "spouse",
+          "engine": {
+            "description": "3.5L V6",
+            "cylinders": 6,
+            "fuel": "gas",
+            "displacement_l": 3.5
+          }
+        }
+      ]
+    },
+    "property": {
+      "construction_type": "brick veneer",
+      "roof_type": "composition shingle",
+      "roof_layers": 1,
+      "stories": 2,
+      "units": 1,
+      "occupancy": "owner occupied",
+      "devices": [
+        "smoke alarm",
+        "deadbolts"
+      ],
+      "swimming_pool": false,
+      "losses": [],
+      "solar_panels": false,
+      "home_sharing": false,
+      "hoa": false,
+      "employees": false,
+      "pets": false,
+      "in_trust": false,
+      "year_built": 1938,
+      "roof_year": 2020,
+      "square_feet": 2100,
+      "bathrooms": 2,
+      "household": 2,
+      "purchased": "1993-06-11",
+      "garage": "detached 1 car",
+      "replacement_cost": 520000,
+      "miles_to_fire_station": 0.9,
+      "renovation_permit_year": 2020,
+      "hydrant_feet": 250
+    },
+    "age": 72,
+    "months_at_residence": 401,
+    "effective_date": "2026-12-01",
+    "military_affiliation": "veteran",
+    "companion_policies": [
+      {
+        "line": "home",
+        "carrier": "Kentucky Farm Bureau",
+        "in_force": true
+      }
+    ]
+  },
+  "identity": {
+    "first_name": "[first name]",
+    "last_name": "[last name]",
+    "dob": "1954-07-22",
+    "street": "[street address]",
+    "city": "Louisville",
+    "email": "[email]",
+    "phone": "[phone]"
+  },
+  "lines": {
+    "auto": {
+      "bi": "250/500",
+      "pd": 100,
+      "um": "250/500",
+      "medpay": 10000,
+      "comp_deductible": 250,
+      "coll_deductible": 500
+    }
+  }
+}
+
+Known unstated fields and reasons:
+[
+  {
+    "question": "vin",
+    "asked_by": [
+      "allstate",
+      "directauto",
+      "progressive",
+      "statefarm",
+      "thegeneral"
+    ],
+    "why": "left out deliberately; the car is stated by year, make, model, trim and body"
+  },
+  {
+    "question": "violation while working",
+    "asked_by": [
+      "allstate",
+      "statefarm"
+    ],
+    "why": "not one of the supplied facts"
+  }
+]
