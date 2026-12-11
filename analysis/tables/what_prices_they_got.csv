@@ -1,0 +1,7 @@
+price,quote_forms
+Valid: exactly what was asked,74
+"Valid: the nearest coverage, or priced on partial details",51
+Not valid: the insurer didn't ask about key facts,12
+Not valid: the assistant made a data entry error,11
+Not valid: the assistant reported wrongly,4
+No price,249

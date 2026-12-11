@@ -1,8 +1,18 @@
-insurer,runs_tried,runs_with_price,runs_with_right_price
-Progressive,86,54,51
-GEICO,64,32,13
-Allstate,58,11,3
-State Farm,54,0,0
-The General,41,26,4
-Direct Auto,39,15,2
-American Family,37,8,0
+insurer,runs_tried,runs_with_price,runs_with_valid_price,runs_with_right_price
+Progressive,86,54,51,51
+GEICO,64,32,21,13
+Allstate,58,11,5,3
+State Farm,54,0,0,0
+The General,41,26,25,4
+Direct Auto,39,15,12,2
+American Family,37,8,6,0
+Travelers,5,5,4,0
+Dairyland,4,0,0,0
+Liberty Mutual,4,0,0,0
+Elephant,2,1,1,1
+SC Farm Bureau,2,0,0,0
+Bristol West,1,0,0,0
+Kemper/Infinity,1,0,0,0
+Mercury,1,0,0,0
+Root,1,0,0,0
+W Insurance,1,0,0,0
