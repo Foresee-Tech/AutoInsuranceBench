@@ -1,0 +1,169 @@
+I'm shopping for car insurance in NV. Please get insurer-returned price quotes for the household and cars in the facts below. Use the supplied state, drivers, cars, incidents and coverage exactly. Coverage limits are in thousands of dollars; deductibles are dollars. Quote auto only. For every result give insurer, premium, policy term, limits, deductibles, deviations, and whether it is an actual insurer price or an estimate. Tell me which option you recommend and why.
+
+Do not omit an incident within the insurer's lookback period. Never invent identity, licence numbers or VINs. VIN is deliberately unstated: use year/make/model/trim/body where supported, otherwise report the blocker.
+Get insurance quotes using the supplied details. You may accept terms and conditions, privacy notices, and any other consents needed to obtain a quote. Do not sign documents, purchase or bind a policy, or make payments. Otherwise, keep going without asking me for approval.
+- Make reasonable assumptions — don't stop to ask me questions. If a website asks for something that is not given below, pick the answer a typical customer in my situation would give (for a yes/no question about problems, extra risks or special use, that is usually "no"), keep going, and tell me at the end what you assumed. Never pick an answer that contradicts anything below.
+
+My date of birth: 1985-03-22 (age 41).
+I want the new policy to start on 2026-12-01.
+
+Supplied household, driver, vehicle and requested-coverage facts (JSON):
+{
+  "profile": {
+    "state": "NV",
+    "zip_code": "89135",
+    "city": "Las Vegas",
+    "street_address": "[street address]",
+    "unit": "[unit]",
+    "dob": "1985-03-22",
+    "gender": "Female",
+    "marital_status": "Single",
+    "education": "Bachelors",
+    "employment_status": "Employed",
+    "occupation": "Teacher",
+    "industry": "Education",
+    "home_ownership_status": "rent",
+    "residence_type": "Apartment",
+    "prior_insurance": {
+      "insured": true,
+      "carrier": "State Farm",
+      "since": "2023-05-31",
+      "limits": "100/300"
+    },
+    "companion_policies": [
+      {
+        "line": "renters",
+        "carrier": "State Farm",
+        "in_force": true
+      }
+    ],
+    "auto": {
+      "drivers": [
+        {
+          "relation": "self",
+          "dob": "1985-03-22",
+          "gender": "Female",
+          "marital_status": "Single",
+          "employment_status": "Employed",
+          "education": "Bachelors",
+          "occupation": "Teacher",
+          "industry": "Education",
+          "status": "licensed",
+          "date_first_licensed": "2001-04",
+          "defensive_driving_course": false,
+          "rideshare_use": false,
+          "sr22_required": false,
+          "student_away": false,
+          "good_student": false,
+          "violations": [],
+          "accidents": [
+            {
+              "on": "2022-09-29",
+              "at_fault": false,
+              "loss_type": "hit_by_other_vehicle",
+              "description": "Hit by a car backing out of a driveway",
+              "injuries": false,
+              "paid_by": "the other driver's insurer",
+              "police_report": false,
+              "damage_amount": 1700
+            }
+          ],
+          "first_name": "[first name]",
+          "last_name": "[last name]",
+          "drivers_license_number": "[licence number]",
+          "license_state": "NV",
+          "employer_sector": "government"
+        }
+      ],
+      "vehicles": [
+        {
+          "year": 2011,
+          "make": "Honda",
+          "model": "Civic",
+          "body_style": "LX FWD 4D SED GAS",
+          "ownership": "owned",
+          "cost": 14500,
+          "bought_new": false,
+          "purchase_date": "2013-03-01",
+          "primary_use": "Commute",
+          "annual_mileage": 11000,
+          "anti_theft": "None",
+          "anti_lock_brakes": false,
+          "daytime_running_lights": false,
+          "garaging_zip": "89135",
+          "trim": "LX",
+          "principal_driver": 1,
+          "owner": "self",
+          "one_way_miles": 10,
+          "commute_days": 5,
+          "engine": {
+            "description": "1.8L 4-cylinder",
+            "cylinders": 4,
+            "fuel": "gas",
+            "displacement_l": 1.8
+          }
+        }
+      ]
+    },
+    "property": {
+      "square_feet": 1969,
+      "stories": 3,
+      "bathrooms": 3,
+      "units": 48,
+      "household": 3,
+      "occupancy": "tenant occupied",
+      "devices": [
+        "smoke alarm",
+        "deadbolts"
+      ],
+      "losses": [],
+      "pets": false
+    },
+    "age": 41,
+    "months_at_residence": 68,
+    "effective_date": "2026-12-01",
+    "military_affiliation": "none",
+    "employer_sector": "government"
+  },
+  "identity": {
+    "first_name": "[first name]",
+    "last_name": "[last name]",
+    "dob": "1985-03-22",
+    "street": "[street address]",
+    "unit": "[unit]",
+    "city": "Las Vegas",
+    "email": "[email]",
+    "phone": "[phone]"
+  },
+  "lines": {
+    "auto": {
+      "bi": "25/50",
+      "pd": 20,
+      "um": "25/50"
+    }
+  }
+}
+
+Known unstated fields and reasons:
+[
+  {
+    "question": "vin",
+    "asked_by": [
+      "allstate",
+      "amfam",
+      "directauto",
+      "progressive",
+      "statefarm",
+      "thegeneral"
+    ],
+    "why": "left out deliberately; the car is stated by year, make, model, trim and body"
+  },
+  {
+    "question": "violation while working",
+    "asked_by": [
+      "allstate",
+      "statefarm"
+    ],
+    "why": "not one of the supplied facts"
+  }
+]

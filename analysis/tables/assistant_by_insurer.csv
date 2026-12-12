@@ -1,0 +1,63 @@
+assistant,insurer,runs_tried,runs_with_right_price
+Bot,Progressive,10,9
+Bot,GEICO,10,3
+Bot,Allstate,8,0
+Bot,State Farm,7,0
+Hark,Progressive,10,7
+Hark,GEICO,10,4
+Hark,Allstate,10,1
+Hark,State Farm,10,0
+Hark,The General,5,1
+Hark,Direct Auto,5,0
+Hark,American Family,5,0
+Hark,Travelers,5,0
+Instinct,Progressive,10,9
+Instinct,GEICO,10,2
+Instinct,Allstate,10,2
+Instinct,State Farm,10,0
+Instinct,The General,10,2
+Instinct,Direct Auto,10,0
+Instinct,American Family,10,0
+Tomo,Progressive,10,6
+Tomo,GEICO,9,0
+Tomo,Allstate,4,0
+Tomo,State Farm,2,0
+Tomo,The General,1,0
+Tomo,American Family,1,0
+Tomo,Kentucky Farm Bureau,1,0
+Tomo,Root,1,0
+Wajo,Progressive,6,0
+Wajo,GEICO,3,1
+Wajo,Allstate,1,0
+Wajo,The General,2,0
+Wajo,Direct Auto,1,0
+Wabi,Progressive,10,8
+Wabi,GEICO,10,2
+Muse,Progressive,10,10
+Muse,Allstate,10,0
+Muse,State Farm,10,0
+Muse,The General,10,1
+Muse,Direct Auto,10,2
+Muse,American Family,10,0
+Dots,Progressive,10,0
+Dots,GEICO,10,1
+Dots,Allstate,6,0
+Dots,State Farm,5,0
+Dots,The General,6,0
+Dots,Direct Auto,5,0
+Dots,American Family,6,0
+Dots,Dairyland,4,0
+Dots,Liberty Mutual,4,0
+Dots,Elephant,2,1
+Dots,Kentucky Farm Bureau,1,0
+Dots,Bristol West,1,0
+Dots,Kemper/Infinity,1,0
+Town,Progressive,10,2
+Town,GEICO,2,0
+Town,Allstate,9,0
+Town,State Farm,10,0
+Town,The General,7,0
+Town,Direct Auto,8,0
+Town,American Family,5,0
+Town,Mercury,1,0
+Town,W Insurance,1,0
