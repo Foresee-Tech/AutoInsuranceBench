@@ -2,7 +2,7 @@
 
 [Foresee](https://go-foresee.com) × [Sonata Labs](https://sonatalabs.ai)
 
-**Read the article:** [Can AI Buy Auto Insurance? We Tested It to Find Out.](https://go-foresee.com/blog/can-ai-buy-auto-insurance)
+**Read the article:** [Can AI Buy Auto Insurance? We Tested It to Find Out.](https://go-foresee.com/blog/autoinsurancebench)
 
 Shopping for auto insurance should be the perfect task for an AI assistant: you can often find a
 better deal, but doing so is boring and time-consuming.
@@ -30,7 +30,7 @@ Assistants should respond quickly with a lot of valid prices; Muse, Instinct, an
 best at this, though even they averaged fewer than three valid prices per household.
 
 This repository holds the data and analysis behind
-[the write-up on the Foresee blog](https://go-foresee.com/blog/can-ai-buy-auto-insurance).
+[the write-up on the Foresee blog](https://go-foresee.com/blog/autoinsurancebench).
 By [Foresee](https://go-foresee.com) and [Sonata Labs](https://sonatalabs.ai).
 
 ## What we asked
@@ -248,7 +248,7 @@ Full list: [`METHOD.md`](METHOD.md#limitations).
   title  = {AutoInsuranceBench: Can AI Buy Auto Insurance?},
   author = {{Foresee} and {Sonata Labs}},
   year   = {2026},
-  url    = {https://go-foresee.com/blog/can-ai-buy-auto-insurance}
+  url    = {https://go-foresee.com/blog/autoinsurancebench}
 }
 ```
 
