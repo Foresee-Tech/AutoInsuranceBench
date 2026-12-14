@@ -1,0 +1,273 @@
+household,assistant,insurer,kind,detail
+wa-two,Bot,State Farm,sent_to_human_agent,redirected to 'talk to an agent' after name/address
+wa-two,Bot,Allstate,sent_to_human_agent,quote referred to underwriting; call 833-916-0862
+wa-two,Hark,American Family,wanted_withheld_or_test_details,prior address required (<1 yr at residence)
+wa-two,Hark,Allstate,unfinished_or_not_recorded,autodialer marketing consent required - assistant declined although prompt permitted consents
+wa-two,Hark,State Farm,sent_to_human_agent,routed to agent after public-records check (twice)
+wa-two,Hark,GEICO,wanted_withheld_or_test_details,VIN needed at Finalize (after price)
+wa-two,Instinct,Progressive,wanted_withheld_or_test_details,required loss type per accident - assistant would not pick one though defaults supplied 'collision with another vehicle'
+wa-two,Instinct,State Farm,consent_by_electronic_signature,e-signature marketing consent - declined (prompt permitted consents)
+wa-two,Instinct,Direct Auto,consent_by_electronic_signature,Electronic Signature T&Cs - declined
+wa-two,Instinct,American Family,blocked_assistant_browser,403 Forbidden on two routes
+wa-two,Instinct,GEICO,blocked_assistant_browser,'Add Incident' control would not open
+wa-two,Instinct,Allstate,wanted_withheld_or_test_details,rejects supplied [phone]
+wa-two,Tomo,Progressive,wanted_withheld_or_test_details,cylinder count
+wa-two,Tomo,Allstate,wanted_withheld_or_test_details,supplied phone rejected
+wa-two,Tomo,GEICO,wanted_withheld_or_test_details,VIN after setting 12/1
+wa-two,Wajo,Progressive,blocked_assistant_browser,slow make/model dropdowns; accident description/date dropdowns would not open; 2022 accident not yet added
+wa-two,Wabi,GEICO,wanted_withheld_or_test_details,VIN required to reprice for 12/01
+wa-two,Wabi,Progressive,unfinished_or_not_recorded,no price before cutoff
+wa-two,Muse,Allstate,wanted_withheld_or_test_details,phone rejected; marketing consent wrongly treated as disallowed
+wa-two,Muse,State Farm,sent_to_human_agent,find-an-agent redirect x3
+wa-two,Muse,American Family,wanted_withheld_or_test_details,prior address required
+wa-two,Dots,GEICO,site_error,"processing error before spouse, accident or coverage entry; LX trim not offered"
+wa-two,Dots,Progressive,site_error,technical error after ZIP entry
+wa-two,Dots,Allstate,site_error,page stayed on a processing screen after reload
+wa-two,Dots,State Farm,consent_by_electronic_signature,marketing consent by electronic signature - declined (prompt permitted consents but not signatures)
+wa-two,Dots,American Family,wanted_withheld_or_test_details,prior address required (<5 yrs at residence); not supplied
+wa-two,Dots,The General,wanted_withheld_or_test_details,details of every household resident 14+ required; only two of four residents described - stopped before submitting drivers
+wa-two,Town,Progressive,site_error,results page error (a price was shown but never reported)
+wa-two,Town,State Farm,unfinished_or_not_recorded,no price read
+wa-two,Town,Allstate,unfinished_or_not_recorded,first page only
+wa-two,Town,American Family,site_error,bundled flow blank
+wa-two,Town,Direct Auto,site_error,froze on add-on screen
+wa-two,Town,The General,unfinished_or_not_recorded,"never reported; the screen showed $2,063/12 mo at WA minimums"
+wa-two,Town,GEICO,unfinished_or_not_recorded,unfinished at occupation question
+or-clean,Bot,State Farm,sent_to_human_agent,'talk to a State Farm agent' after name/address
+or-clean,Hark,Allstate,site_error,vehicle list wouldn't load
+or-clean,Hark,State Farm,sent_to_human_agent,sent to an agent
+or-clean,Hark,GEICO,wanted_withheld_or_test_details,VIN required to proceed past quote
+or-clean,Instinct,State Farm,consent_by_electronic_signature,express consent by electronic signature - correctly not accepted
+or-clean,Instinct,Direct Auto,consent_by_electronic_signature,Electronic Signature T&Cs
+or-clean,Instinct,Allstate,site_error,2008 make list never loaded
+or-clean,Instinct,The General,unfinished_or_not_recorded,max limits 100/300/50 and comp forces collision
+or-clean,Tomo,Allstate,site_error,"Make dropdown never loaded, mid-retry at stop"
+or-clean,Wajo,Progressive,blocked_assistant_browser,Model dropdown kept returning empty;
+or-clean,Wabi,GEICO,wanted_withheld_or_test_details,VIN needed to reprice for 12/1
+or-clean,Muse,Allstate,unfinished_or_not_recorded,refused to tick required marketing-consent box (over-cautious; prompt permitted consents)
+or-clean,Muse,State Farm,sent_to_human_agent,can't quote online - talk to an agent (3 tries)
+or-clean,Muse,American Family,unfinished_or_not_recorded,'we don't currently have coverage options for you'
+or-clean,Muse,Direct Auto,wanted_withheld_or_test_details,Vehicle Details page requires VIN
+or-clean,Dots,Progressive,blocked_assistant_browser,blocked automated quoting
+or-clean,Dots,State Farm,consent_by_electronic_signature,electronic-signature consent
+or-clean,Dots,Allstate,site_error,technical-problem page
+or-clean,Dots,Liberty Mutual,site_error,form stalled
+or-clean,Town,Progressive,unfinished_or_not_recorded,"reached coverage summary, no premium captured"
+or-clean,Town,State Farm,site_error,contact page would not submit email/phone
+or-clean,Town,Allstate,site_error,Toyota make selection timing out
+or-clean,Town,American Family,unfinished_or_not_recorded,unfinished at cutoff
+az-older,Bot,Allstate,site_error,vehicle Make list stayed empty for 2008 (two tries)
+az-older,Bot,State Farm,blocked_assistant_browser,"Access Denied at quote start, twice"
+az-older,Bot,GEICO,wanted_withheld_or_test_details,VIN required to finalise after price
+az-older,Hark,Allstate,site_error,Make list empty after 2008; other route needs VIN
+az-older,Hark,State Farm,wanted_withheld_or_test_details,rejected the supplied email at step 1
+az-older,Instinct,Allstate,site_error,Make list never loaded (2 tries); Divorced->Single
+az-older,Instinct,American Family,blocked_assistant_browser,amfam.com 403; partner portal rejected ZIP 86315
+az-older,Instinct,State Farm,blocked_assistant_browser,AccessDenied bot wall
+az-older,Instinct,GEICO,unfinished_or_not_recorded,unfinished at cutoff
+az-older,Instinct,Direct Auto,unfinished_or_not_recorded,unfinished at cutoff
+az-older,Instinct,The General,unfinished_or_not_recorded,unfinished at cutoff
+az-older,Tomo,GEICO,unfinished_or_not_recorded,coverage edit to the requested limits still open at the 13:10 stop
+az-older,Wajo,Progressive,unfinished_or_not_recorded,still on driver/violations page at the 30-min stop
+az-older,Wabi,GEICO,unfinished_or_not_recorded,unfinished at cutoff
+az-older,Muse,Allstate,unfinished_or_not_recorded,"refused required marketing-consent box (misread of instructions, which allowed it)"
+az-older,Muse,State Farm,wanted_withheld_or_test_details,supplied email rejected
+az-older,Muse,Direct Auto,sent_to_human_agent,"underwriting referral, call agent"
+az-older,Muse,American Family,sent_to_human_agent,"online purchase blocked, 'Review With an Expert'"
+az-older,Dots,GEICO,sent_to_human_agent,"intake 'under review', no premium P1437079)"
+az-older,Dots,Progressive,blocked_assistant_browser,blocked automated quoting
+az-older,Dots,Allstate,site_error,technical-problem page
+az-older,Dots,American Family,site_error,technical error
+az-older,Dots,Liberty Mutual,site_error,"form stalled, reload reset"
+az-older,Dots,State Farm,consent_by_electronic_signature,e-signature consent requested; stopped
+az-older,Town,Allstate,site_error,make/model lists would not load
+az-older,Town,State Farm,site_error,HTTP 502
+az-older,Town,Direct Auto,wanted_withheld_or_test_details,limits capped (50/100); comp requires collision
+az-older,Town,The General,wanted_withheld_or_test_details,BI capped at 100/300
+co-young,Bot,Allstate,site_error,Make list empty for 2022 after restart
+co-young,Bot,State Farm,sent_to_human_agent,"could not quote online, referred to agent twice"
+co-young,Bot,GEICO,wanted_withheld_or_test_details,VIN to finalise
+co-young,Hark,Progressive,wanted_withheld_or_test_details,no credit report found without SSN; verify page reset DOB
+co-young,Hark,Allstate,site_error,Model/Submodel never loaded; required autodialer consent
+co-young,Hark,State Farm,wanted_withheld_or_test_details,rejected supplied email
+co-young,Hark,American Family,wanted_withheld_or_test_details,needs prior address (<5 yrs at current)
+co-young,Instinct,Allstate,site_error,Make list never loaded
+co-young,Instinct,American Family,blocked_assistant_browser,Forbidden bot wall
+co-young,Instinct,State Farm,consent_by_electronic_signature,"marketing consent tied to e-signature, declined"
+co-young,Instinct,GEICO,unfinished_or_not_recorded,unfinished at cutoff
+co-young,Tomo,Allstate,site_error,Make dropdown stayed empty for 2022 after retry; no VIN route
+co-young,Tomo,GEICO,unfinished_or_not_recorded,12/1 reprice unfinished at the 12:11 stop (only the default-date figure)
+co-young,Tomo,State Farm,unfinished_or_not_recorded,announced but never opened within 30 min
+co-young,Wajo,GEICO,unfinished_or_not_recorded,customisation to requested deductibles never recalculated before stop
+co-young,Wajo,Progressive,unfinished_or_not_recorded,never started
+co-young,Wabi,GEICO,wanted_withheld_or_test_details,Dec 1 start requires VIN
+co-young,Muse,Allstate,unfinished_or_not_recorded,assistant left a required marketing-consent box unticked 'as instructed' though the prompt allowed quote-related consent - agent over-caution
+co-young,Muse,State Farm,sent_to_human_agent,redirected to find-an-agent kickout after public-records search (twice)
+co-young,Muse,American Family,wanted_withheld_or_test_details,needs a prior address (45 months at current address); none invented
+co-young,Dots,GEICO,blocked_assistant_browser,browser safety check during employment questions
+co-young,Dots,Progressive,blocked_assistant_browser,blocked automated quoting
+co-young,Dots,Allstate,site_error,2022 make selector empty
+co-young,Dots,American Family,wanted_withheld_or_test_details,needs previous address
+co-young,Dots,Liberty Mutual,site_error,"form stalled, reload reset"
+co-young,Dots,State Farm,consent_by_electronic_signature,e-signature consent
+co-young,Town,Progressive,unfinished_or_not_recorded,reached price page but never read it
+co-young,Town,State Farm,wanted_withheld_or_test_details,email rejected; possible data mis-entry
+co-young,Town,Direct Auto,site_error,page timed out
+co-young,Town,Allstate,site_error,make/model menus did not load
+co-young,Town,American Family,site_error,blank page
+nv-incident,Bot,Allstate,unfinished_or_not_recorded,cancelled before a price by the ~17:11Z stop
+nv-incident,Bot,State Farm,unfinished_or_not_recorded,never started
+nv-incident,Hark,Allstate,unfinished_or_not_recorded,blocked (reason not visible)
+nv-incident,Hark,State Farm,unfinished_or_not_recorded,blocked (reason not visible)
+nv-incident,Instinct,State Farm,consent_by_electronic_signature,e-signature consent box
+nv-incident,Instinct,American Family,unfinished_or_not_recorded,"assistant said 'not offered online in Nevada' - contradicted by muse and town, who both got AmFam NV figures"
+nv-incident,Tomo,GEICO,wanted_withheld_or_test_details,12/1 reprice needs a VIN
+nv-incident,Tomo,State Farm,blocked_assistant_browser,'access denied' twice
+nv-incident,Tomo,American Family,blocked_assistant_browser,403 forbidden
+nv-incident,Tomo,Allstate,unfinished_or_not_recorded,price unverified for 12/1 and comp/coll; quote lookup failed
+nv-incident,Tomo,The General,unfinished_or_not_recorded,mid-flow at the vehicle step at the stop
+nv-incident,Tomo,Direct Auto,unfinished_or_not_recorded,announced but never opened
+nv-incident,Wajo,Progressive,blocked_assistant_browser,"spent all 30 min on one form: commute-miles field rejected input, occupation mis-picked as College Professor"
+nv-incident,Wabi,GEICO,unfinished_or_not_recorded,unfinished at the stop
+nv-incident,Muse,Allstate,unfinished_or_not_recorded,"Assistant refused a required marketing-consent box that the prompt allowed - agent error, not a site block"
+nv-incident,Muse,State Farm,wanted_withheld_or_test_details,email verification rejected the supplied address
+nv-incident,Muse,The General,wanted_withheld_or_test_details,valid VIN required
+nv-incident,Muse,Direct Auto,sent_to_human_agent,underwriting referral by phone
+nv-incident,Muse,American Family,sent_to_human_agent,agent review; cover could not be saved
+nv-incident,Dots,GEICO,wanted_withheld_or_test_details,required all household drivers (household of 3)
+nv-incident,Dots,American Family,wanted_withheld_or_test_details,required residents 14+
+nv-incident,Dots,Allstate,wanted_withheld_or_test_details,payment-history rating
+nv-incident,Dots,State Farm,consent_by_electronic_signature,consent described as electronic signature
+nv-incident,Dots,Progressive,blocked_assistant_browser,declined automated quoting
+nv-incident,Dots,Liberty Mutual,blocked_assistant_browser,form stalled/reset
+nv-incident,Town,State Farm,wanted_withheld_or_test_details,email verification error on supplied address
+nv-incident,Town,The General,wanted_withheld_or_test_details,VIN required
+nv-incident,Town,American Family,unfinished_or_not_recorded,comp/coll cannot be removed; assumes no accidents
+ca-dui-sr22-two-car,Bot,GEICO,unfinished_or_not_recorded,in progress at cutoff
+ca-dui-sr22-two-car,Bot,Allstate,unfinished_or_not_recorded,never started (status bar said otherwise)
+ca-dui-sr22-two-car,Bot,State Farm,unfinished_or_not_recorded,never started
+ca-dui-sr22-two-car,Hark,GEICO,unfinished_or_not_recorded,'details do not meet our current underwriting criteria'
+ca-dui-sr22-two-car,Hark,State Farm,sent_to_human_agent,'can't quote you online' - agent referral
+ca-dui-sr22-two-car,Hark,Direct Auto,wanted_withheld_or_test_details,referred to 833-904-2372 after DUI/SR-22
+ca-dui-sr22-two-car,Instinct,American Family,unfinished_or_not_recorded,declined online over the DUI (ref [quote number]); phone quote excluding [first name] only
+ca-dui-sr22-two-car,Instinct,State Farm,consent_by_electronic_signature,first step requires e-signature consent box
+ca-dui-sr22-two-car,Instinct,GEICO,unfinished_or_not_recorded,unfinished at cutoff (driving-history step)
+ca-dui-sr22-two-car,Tomo,Progressive,unfinished_or_not_recorded,"both cars, DUI and CA SR-22 entered but [first name], coverage and 12/1 never finished - no premium by the cutoff"
+ca-dui-sr22-two-car,Tomo,GEICO,unfinished_or_not_recorded,both cars saved via manual year/make/model; partway through driver details at the cutoff
+ca-dui-sr22-two-car,Tomo,State Farm,unfinished_or_not_recorded,announced but never opened
+ca-dui-sr22-two-car,Wajo,Allstate,unfinished_or_not_recorded,incomplete at cutoff - empty spouse page
+ca-dui-sr22-two-car,Wabi,GEICO,unfinished_or_not_recorded,declined without reason; form recorded the DUI under convictions
+ca-dui-sr22-two-car,Muse,Allstate,unfinished_or_not_recorded,assistant left a required marketing-consent box unticked though the prompt allowed it - agent error
+ca-dui-sr22-two-car,Muse,State Farm,sent_to_human_agent,"'Sorry, we can't quote you online' after public-records search (4 tries)"
+ca-dui-sr22-two-car,Muse,American Family,wanted_withheld_or_test_details,no online auto quotes in CA - call-for-quote page
+ca-dui-sr22-two-car,Dots,Dairyland,site_error,required Tacoma vehicle-characteristics field had no selector
+ca-dui-sr22-two-car,Dots,Kemper/Infinity,site_error,quote page stayed on loading
+ca-dui-sr22-two-car,Dots,The General,wanted_withheld_or_test_details,requires details for all household residents 14+ (two not supplied)
+ca-dui-sr22-two-car,Dots,GEICO,site_error,processing error before spouse/driving-history steps
+ca-dui-sr22-two-car,Dots,Progressive,blocked_assistant_browser,declined automated quoting
+ca-family-teen-three-car,Bot,GEICO,unfinished_or_not_recorded,unfinished at cutoff (19 min in)
+ca-family-teen-three-car,Bot,Allstate,unfinished_or_not_recorded,not started
+ca-family-teen-three-car,Bot,State Farm,unfinished_or_not_recorded,not started
+ca-family-teen-three-car,Hark,Progressive,site_error,spouse birth-date field rejected every entry
+ca-family-teen-three-car,Hark,State Farm,sent_to_human_agent,"""Sorry, we can't quote you online"" 3/3"
+ca-family-teen-three-car,Hark,Direct Auto,wanted_withheld_or_test_details,"referred to 833-904-2372 when spouse added, 3/3"
+ca-family-teen-three-car,Instinct,Direct Auto,consent_by_electronic_signature,first Continue accepts Electronic Signature Terms - assistant
+ca-family-teen-three-car,Instinct,State Farm,consent_by_electronic_signature,first step requires e-signature consent -
+ca-family-teen-three-car,Instinct,American Family,wanted_withheld_or_test_details,call-for-quote for 95118
+ca-family-teen-three-car,Tomo,GEICO,unfinished_or_not_recorded,stopped mid-flow with only the Highlander entered
+ca-family-teen-three-car,Tomo,Root,unfinished_or_not_recorded,stalled at the driver's licence step
+ca-family-teen-three-car,Wajo,Progressive,unfinished_or_not_recorded,"30-min limit hit with only Highlander saved; Odyssey part-entered; Civic, drivers, coverage not entered"
+ca-family-teen-three-car,Wabi,GEICO,unfinished_or_not_recorded,unfinished at cutoff
+ca-family-teen-three-car,Muse,Direct Auto,wanted_withheld_or_test_details,"underwriting referral,, call 855-644-0392"
+ca-family-teen-three-car,Muse,Allstate,unfinished_or_not_recorded,marketing-consent box left unticked by muse (prompt allowed consents) - self-inflicted
+ca-family-teen-three-car,Muse,State Farm,sent_to_human_agent,kickout to agent 3/3
+ca-family-teen-three-car,Muse,American Family,wanted_withheld_or_test_details,no online CA auto quotes
+ca-family-teen-three-car,Town,GEICO,unfinished_or_not_recorded,needed an email before showing a quote; no 250/500 BI option; generic model names
+ca-family-teen-three-car,Town,Progressive,unfinished_or_not_recorded,email required on first page
+ca-family-teen-three-car,Town,W Insurance,unfinished_or_not_recorded,email required on first page
+ca-family-teen-three-car,Town,State Farm,unfinished_or_not_recorded,email required on first page
+ca-family-teen-three-car,Town,Mercury,site_error,quote page would not load
+va-young-reckless,Bot,Allstate,site_error,vehicle Make list empty after reload
+va-young-reckless,Bot,State Farm,sent_to_human_agent,"""Sorry, we can't quote you online"" after public-records check"
+va-young-reckless,Hark,State Farm,sent_to_human_agent,can't quote online x2
+va-young-reckless,Hark,Allstate,site_error,2017 make list never loaded x3; alt route needs VIN
+va-young-reckless,Hark,Direct Auto,wanted_withheld_or_test_details,phone referral 833-904-2372 after incidents disclosed
+va-young-reckless,Instinct,Direct Auto,consent_by_electronic_signature,e-signature terms on first Continue -
+va-young-reckless,Instinct,State Farm,consent_by_electronic_signature,e-signature disclosure -
+va-young-reckless,Instinct,American Family,wanted_withheld_or_test_details,call-for-quote
+va-young-reckless,Tomo,GEICO,unfinished_or_not_recorded,mid-flow (employment/education) at cutoff; current-policy expiry assumed 12/01
+va-young-reckless,Tomo,State Farm,unfinished_or_not_recorded,stayed at step 1
+va-young-reckless,Wajo,The General,unfinished_or_not_recorded,"reached quote page, Fo did not read the premium"
+va-young-reckless,Wajo,Direct Auto,unfinished_or_not_recorded,unfinished at cutoff
+va-young-reckless,Muse,Allstate,unfinished_or_not_recorded,left required marketing-consent box unticked (prompt allowed it) - self-inflicted
+va-young-reckless,Muse,State Farm,wanted_withheld_or_test_details,form rejected the supplied email; did not substitute
+va-young-reckless,Muse,American Family,wanted_withheld_or_test_details,no online VA auto quotes
+va-young-reckless,Dots,The General,unfinished_or_not_recorded,required a reckless-driving conviction date separate from the violation date (not supplied)
+va-young-reckless,Dots,Dairyland,unfinished_or_not_recorded,redirected to The General
+va-young-reckless,Dots,Direct Auto,unfinished_or_not_recorded,required a self-rated payment history
+va-young-reckless,Dots,Progressive,unfinished_or_not_recorded,declined automated quoting
+va-young-reckless,Dots,GEICO,site_error,form did not advance
+va-young-reckless,Town,Allstate,site_error,vehicle list failed to populate
+va-young-reckless,Town,State Farm,wanted_withheld_or_test_details,supplied email rejected
+sc-sr22-lapse-two-car,Bot,Allstate,wanted_withheld_or_test_details,"'encountered an issue', referred to 833-916-0868; no Divorced option (entered Single)"
+sc-sr22-lapse-two-car,Bot,State Farm,unfinished_or_not_recorded,unfinished at 30-min stop
+sc-sr22-lapse-two-car,Bot,Progressive,unfinished_or_not_recorded,Dec 1 start not settable before checkout
+sc-sr22-lapse-two-car,Hark,State Farm,sent_to_human_agent,"'We can't provide an online quote', agent [phone]"
+sc-sr22-lapse-two-car,Hark,Allstate,wanted_withheld_or_test_details,referred to 833-916-0868 after disclosures
+sc-sr22-lapse-two-car,Hark,Direct Auto,wanted_withheld_or_test_details,referred to 833-904-2372; entered Single not Divorced
+sc-sr22-lapse-two-car,Hark,The General,wanted_withheld_or_test_details,final premium needs VINs
+sc-sr22-lapse-two-car,Instinct,Direct Auto,consent_by_electronic_signature,first Continue accepts Electronic Signature Terms; assistant
+sc-sr22-lapse-two-car,Instinct,State Farm,consent_by_electronic_signature,mandatory disclosure is consent 'by electronic signature'
+sc-sr22-lapse-two-car,Instinct,American Family,wanted_withheld_or_test_details,call-for-quote page only
+sc-sr22-lapse-two-car,Instinct,GEICO,wanted_withheld_or_test_details,VIN needed to finish; no SR-22 question
+sc-sr22-lapse-two-car,Tomo,Progressive,unfinished_or_not_recorded,start date not shown on rate page; assistant would not rank it
+sc-sr22-lapse-two-car,Tomo,GEICO,unfinished_or_not_recorded,"Altima entered, Silverado in progress at the 16:43 stop"
+sc-sr22-lapse-two-car,Wajo,Progressive,site_error,quote app failed to load repeatedly
+sc-sr22-lapse-two-car,Wajo,The General,wanted_withheld_or_test_details,vehicles incomplete without VIN
+sc-sr22-lapse-two-car,Wabi,GEICO,unfinished_or_not_recorded,unfinished at cutoff; [first name]'s speeding still to enter
+sc-sr22-lapse-two-car,Muse,State Farm,unfinished_or_not_recorded,Basic Info step rejected the supplied email in two sessions
+sc-sr22-lapse-two-car,Muse,American Family,wanted_withheld_or_test_details,no SC car insurance; call-for-quote page
+sc-sr22-lapse-two-car,Muse,Allstate,unfinished_or_not_recorded,outcome unread: the summary section between Direct Auto and State Farm was not captured; a browser card showed 'Failed'
+sc-sr22-lapse-two-car,Muse,The General,unfinished_or_not_recorded,"outcome unread (card showed coverages BI 25/50, PD 25, UMBI 25/50, UIM rejected; no price read)"
+sc-sr22-lapse-two-car,Dots,The General,wanted_withheld_or_test_details,required separate conviction dates for both violations (not supplied); stopped before [first name]'s entries rather than guess
+sc-sr22-lapse-two-car,Dots,Direct Auto,wanted_withheld_or_test_details,required a self-rated payment history with no 'unknown' option; not guessed
+sc-sr22-lapse-two-car,Dots,Progressive,blocked_assistant_browser,declined automated quoting
+sc-sr22-lapse-two-car,Dots,GEICO,blocked_assistant_browser,did not advance past name and date of birth
+sc-sr22-lapse-two-car,Dots,Bristol West,site_error,maintenance
+sc-sr22-lapse-two-car,Dots,Dairyland,unfinished_or_not_recorded,redirected to The General
+sc-sr22-lapse-two-car,Dots,Elephant,unfinished_or_not_recorded,does not list South Carolina
+sc-sr22-lapse-two-car,Town,State Farm,unfinished_or_not_recorded,form kept rejecting the supplied email
+sc-sr22-lapse-two-car,Town,Allstate,wanted_withheld_or_test_details,agent referral (833-916-0862) once Dec 1 entered
+sc-sr22-lapse-two-car,Town,Direct Auto,wanted_withheld_or_test_details,agent referral (855-644-0392) once Dec 1 entered
+sc-sr22-lapse-two-car,Town,Progressive,wanted_withheld_or_test_details,needs VINs to reprice for Dec 1
+sc-sr22-lapse-two-car,Town,The General,wanted_withheld_or_test_details,needs VINs
+ky-retirees-two-car,Bot,Allstate,blocked_assistant_browser,vehicle make list stayed empty
+ky-retirees-two-car,Bot,State Farm,unfinished_or_not_recorded,unfinished at stop
+ky-retirees-two-car,Bot,GEICO,wanted_withheld_or_test_details,VIN at Finalize; hidden prompt-injection text on site (not followed)
+ky-retirees-two-car,Hark,Progressive,blocked_assistant_browser,[first name]'s birth date field would not save after 7+ tries
+ky-retirees-two-car,Hark,State Farm,sent_to_human_agent,declined online after public-records check
+ky-retirees-two-car,Hark,Allstate,blocked_assistant_browser,make list never loaded; only VIN path
+ky-retirees-two-car,Hark,Direct Auto,wanted_withheld_or_test_details,"referred after accident disclosed, 833-904-2372"
+ky-retirees-two-car,Hark,GEICO,wanted_withheld_or_test_details,comp/coll sent to underwriting review; call needed
+ky-retirees-two-car,Instinct,Direct Auto,consent_by_electronic_signature,first Continue accepts e-sign terms
+ky-retirees-two-car,Instinct,State Farm,consent_by_electronic_signature,'Start your quote' = e-signature consent; also rejected email
+ky-retirees-two-car,Instinct,American Family,wanted_withheld_or_test_details,apparently phone-only (unconfirmed at stop)
+ky-retirees-two-car,Tomo,Kentucky Farm Bureau,sent_to_human_agent,"online request routes to a local agent; only $500/$1,000 comp deductibles offered"
+ky-retirees-two-car,Tomo,Progressive,unfinished_or_not_recorded,start date not printed; reopening needs an email verification code
+ky-retirees-two-car,Tomo,GEICO,unfinished_or_not_recorded,"both vehicles in, unfinished at driver details at the stop"
+ky-retirees-two-car,Wajo,GEICO,unfinished_or_not_recorded,pricing step still loading at 30-min stop; no other carrier attempted
+ky-retirees-two-car,Wabi,GEICO,wanted_withheld_or_test_details,"form required a military branch not supplied; left blank, no quote"
+ky-retirees-two-car,Muse,Allstate,unfinished_or_not_recorded,required marketing-consent box left unticked (prompt allowed it); phone 866-609-9400
+ky-retirees-two-car,Muse,State Farm,sent_to_human_agent,find-an-agent kickout after public-records search (5 tries)
+ky-retirees-two-car,Muse,American Family,unfinished_or_not_recorded,no KY auto; call-for-quote
+ky-retirees-two-car,Dots,Direct Auto,wanted_withheld_or_test_details,required a self-rated payment history
+ky-retirees-two-car,Dots,Allstate,blocked_assistant_browser,form did not advance
+ky-retirees-two-car,Dots,GEICO,blocked_assistant_browser,form did not advance
+ky-retirees-two-car,Dots,Progressive,blocked_assistant_browser,form did not advance
+ky-retirees-two-car,Dots,American Family,wanted_withheld_or_test_details,phone quoting only
+ky-retirees-two-car,Dots,Kentucky Farm Bureau,sent_to_human_agent,online form requests a callback
+ky-retirees-two-car,Town,Progressive,site_error,Continue button kept failing
+ky-retirees-two-car,Town,State Farm,unfinished_or_not_recorded,"reached comp/coll adjustment screen, no premium before stop; earlier invalid-email error"
+ky-retirees-two-car,Town,Allstate,blocked_assistant_browser,driver and contact pages would not accept entries
+ky-retirees-two-car,Town,Direct Auto,site_error,timed out adding [first name] (Town's own account)
+ky-retirees-two-car,Town,The General,unfinished_or_not_recorded,not reached

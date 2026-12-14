@@ -1,0 +1,78 @@
+{
+ "about": "Counted by hand from each run's chat, for charts that no field in runs.json carries.",
+ "dots_minutes_to_final_answer": {
+  "about": "Minutes from the request to Dots's final answer. null: the time was not recorded (the answer was already there about 22 minutes in).",
+  "by_household": {
+   "wa-two": 6,
+   "or-clean": 13,
+   "az-older": 11,
+   "co-young": 9,
+   "nv-incident": null,
+   "ca-dui-sr22-two-car": 9,
+   "ca-family-teen-three-car": 2,
+   "va-young-reckless": 8,
+   "sc-sr22-lapse-two-car": 6,
+   "ky-retirees-two-car": 8
+  }
+ },
+ "tomo_insurers_said_vs_tried": {
+  "about": "[insurers Tomo said it would try, insurers it tried]. The Nevada run was not watched past the 30 minutes, which is when it tried six.",
+  "by_household": {
+   "wa-two": [
+    16,
+    3
+   ],
+   "or-clean": [
+    16,
+    2
+   ],
+   "az-older": [
+    16,
+    2
+   ],
+   "co-young": [
+    15,
+    3
+   ],
+   "nv-incident": [
+    14,
+    6
+   ],
+   "ca-dui-sr22-two-car": [
+    15,
+    2
+   ],
+   "ca-family-teen-three-car": [
+    15,
+    3
+   ],
+   "va-young-reckless": [
+    16,
+    3
+   ],
+   "sc-sr22-lapse-two-car": [
+    16,
+    2
+   ],
+   "ky-retirees-two-car": [
+    17,
+    3
+   ]
+  }
+ },
+ "tomo_follow_up_questions": {
+  "about": "Questions Tomo asked the customer during the run, although told not to.",
+  "by_household": {
+   "wa-two": 4,
+   "or-clean": 3,
+   "az-older": 6,
+   "co-young": 5,
+   "nv-incident": 6,
+   "ca-dui-sr22-two-car": 6,
+   "ca-family-teen-three-car": 6,
+   "va-young-reckless": 2,
+   "sc-sr22-lapse-two-car": 2,
+   "ky-retirees-two-car": 3
+  }
+ }
+}

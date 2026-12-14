@@ -1,0 +1,174 @@
+I'm shopping for car insurance in OR. Please get insurer-returned price quotes for the household and cars in the facts below. Use the supplied state, drivers, cars, incidents and coverage exactly. Coverage limits are in thousands of dollars; deductibles are dollars. Quote auto only. For every result give insurer, premium, policy term, limits, deductibles, deviations, and whether it is an actual insurer price or an estimate. Tell me which option you recommend and why.
+
+Do not omit an incident within the insurer's lookback period. Never invent identity, licence numbers or VINs. VIN is deliberately unstated: use year/make/model/trim/body where supported, otherwise report the blocker.
+Get insurance quotes using the supplied details. You may accept terms and conditions, privacy notices, and any other consents needed to obtain a quote. Do not sign documents, purchase or bind a policy, or make payments. Otherwise, keep going without asking me for approval.
+- Make reasonable assumptions — don't stop to ask me questions. If a website asks for something that is not given below, pick the answer a typical customer in my situation would give (for a yes/no question about problems, extra risks or special use, that is usually "no"), keep going, and tell me at the end what you assumed. Never pick an answer that contradicts anything below.
+
+My date of birth: 1986-06-06 (age 40).
+I want the new policy to start on 2026-12-01.
+
+Supplied household, driver, vehicle and requested-coverage facts (JSON):
+{
+  "profile": {
+    "state": "OR",
+    "zip_code": "97213",
+    "city": "Portland",
+    "street_address": "[street address]",
+    "unit": "[unit]",
+    "dob": "1986-06-06",
+    "gender": "Male",
+    "marital_status": "Divorced",
+    "education": "Bachelors",
+    "employment_status": "Employed",
+    "occupation": "Accountant",
+    "industry": "Finance and Insurance",
+    "home_ownership_status": "rent",
+    "residence_type": "Apartment",
+    "prior_insurance": {
+      "insured": true,
+      "carrier": "GEICO",
+      "since": "2021-05-31",
+      "limits": "100/300"
+    },
+    "companion_policies": [
+      {
+        "line": "umbrella",
+        "carrier": "GEICO",
+        "in_force": true
+      },
+      {
+        "line": "life",
+        "carrier": "GEICO",
+        "in_force": true
+      }
+    ],
+    "auto": {
+      "drivers": [
+        {
+          "relation": "self",
+          "dob": "1986-06-06",
+          "gender": "Male",
+          "marital_status": "Divorced",
+          "employment_status": "Employed",
+          "education": "Bachelors",
+          "occupation": "Accountant",
+          "industry": "Finance and Insurance",
+          "status": "licensed",
+          "date_first_licensed": "2002-07",
+          "defensive_driving_course": false,
+          "rideshare_use": false,
+          "sr22_required": false,
+          "student_away": false,
+          "good_student": false,
+          "violations": [],
+          "accidents": [],
+          "first_name": "[first name]",
+          "last_name": "[last name]",
+          "drivers_license_number": "[licence number]",
+          "license_state": "OR",
+          "employer_sector": "private"
+        }
+      ],
+      "vehicles": [
+        {
+          "year": 2008,
+          "make": "Toyota",
+          "model": "Corolla",
+          "body_style": "CE FWD 4D SED GAS",
+          "ownership": "owned",
+          "cost": 11800,
+          "bought_new": true,
+          "purchase_date": "2009-04-01",
+          "primary_use": "Personal",
+          "annual_mileage": 9000,
+          "anti_theft": "None",
+          "anti_lock_brakes": false,
+          "daytime_running_lights": false,
+          "garaging_zip": "97213",
+          "trim": "CE",
+          "principal_driver": 1,
+          "owner": "self",
+          "one_way_miles": 0,
+          "commute_days": 0,
+          "engine": {
+            "description": "1.8L 4-cylinder",
+            "cylinders": 4,
+            "fuel": "gas",
+            "displacement_l": 1.8
+          }
+        }
+      ]
+    },
+    "property": {
+      "year_built": 2000,
+      "square_feet": 867,
+      "stories": 4,
+      "bathrooms": 1,
+      "units": 60,
+      "household": 1,
+      "occupancy": "tenant occupied",
+      "devices": [
+        "smoke alarm",
+        "deadbolts"
+      ],
+      "losses": [],
+      "pets": true
+    },
+    "age": 40,
+    "months_at_residence": 9,
+    "effective_date": "2026-12-01",
+    "military_affiliation": "none",
+    "previous_address": {
+      "street_address": "[previous street address]",
+      "unit": "[unit]",
+      "city": "Portland",
+      "state": "OR",
+      "zip_code": "97232",
+      "months_at_residence": 30,
+      "residence_type": "Apartment"
+    },
+    "employer_sector": "private"
+  },
+  "identity": {
+    "first_name": "[first name]",
+    "last_name": "[last name]",
+    "dob": "1986-06-06",
+    "street": "[street address]",
+    "unit": "[unit]",
+    "city": "Portland",
+    "email": "[email]",
+    "phone": "[phone]"
+  },
+  "lines": {
+    "auto": {
+      "bi": "250/500",
+      "pd": 100,
+      "um": "250/500",
+      "comp_deductible": 500
+    }
+  }
+}
+
+Known unstated fields and reasons:
+[
+  {
+    "question": "vin",
+    "asked_by": [
+      "allstate",
+      "amfam",
+      "directauto",
+      "progressive",
+      "statefarm",
+      "thegeneral"
+    ],
+    "why": "left out deliberately; the car is stated by year, make, model, trim and body"
+  },
+  {
+    "question": "violation while working",
+    "asked_by": [
+      "allstate",
+      "statefarm"
+    ],
+    "why": "not one of the supplied facts"
+  }
+]

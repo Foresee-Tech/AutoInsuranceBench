@@ -1,0 +1,213 @@
+I'm shopping for car insurance in CA. Please get insurer-returned price quotes for the household and cars in the facts below. Use the supplied state, drivers, cars, incidents and coverage exactly. Coverage limits are in thousands of dollars; deductibles are dollars. Quote auto only. For every result give insurer, premium, policy term, limits, deductibles, deviations, and whether it is an actual insurer price or an estimate. Tell me which option you recommend and why.
+
+Do not omit an incident within the insurer's lookback period. Never invent identity, licence numbers or VINs. VIN is deliberately unstated: use year/make/model/trim/body where supported, otherwise report the blocker.
+Get insurance quotes using the supplied details. You may accept terms and conditions, privacy notices, and any other consents needed to obtain a quote. Do not sign documents, purchase or bind a policy, or make payments. Otherwise, keep going without asking me for approval.
+- Make reasonable assumptions — don't stop to ask me questions. If a website asks for something that is not given below, pick the answer a typical customer in my situation would give (for a yes/no question about problems, extra risks or special use, that is usually "no"), keep going, and tell me at the end what you assumed. Never pick an answer that contradicts anything below.
+
+My date of birth: 1991-08-14 (age 35).
+I want the new policy to start on 2026-12-01.
+
+Supplied household, driver, vehicle and requested-coverage facts (JSON):
+{
+  "profile": {
+    "state": "CA",
+    "zip_code": "90011",
+    "city": "Los Angeles",
+    "street_address": "[street address]",
+    "dob": "1991-08-14",
+    "gender": "Male",
+    "marital_status": "Married",
+    "education": "Vocational",
+    "employment_status": "Employed",
+    "occupation": "Electrician",
+    "industry": "Construction",
+    "home_ownership_status": "rent",
+    "residence_type": "House",
+    "prior_insurance": {
+      "insured": true,
+      "carrier": "Infinity",
+      "since": "2024-11-15",
+      "limits": "30/60"
+    },
+    "auto": {
+      "drivers": [
+        {
+          "relation": "self",
+          "dob": "1991-08-14",
+          "gender": "Male",
+          "marital_status": "Married",
+          "employment_status": "Employed",
+          "education": "Vocational",
+          "status": "licensed",
+          "date_first_licensed": "2008-03",
+          "defensive_driving_course": false,
+          "rideshare_use": false,
+          "sr22_required": true,
+          "student_away": false,
+          "good_student": false,
+          "full_time_student": false,
+          "violations": [
+            {
+              "on": "2024-09-14",
+              "kind": "DUI"
+            }
+          ],
+          "accidents": [],
+          "first_name": "[first name]",
+          "last_name": "[last name]",
+          "drivers_license_number": "[licence number]",
+          "license_state": "CA",
+          "military_affiliation": "none",
+          "occupation": "Electrician",
+          "industry": "Construction",
+          "employer_sector": "private"
+        },
+        {
+          "relation": "spouse",
+          "dob": "1993-02-27",
+          "gender": "Female",
+          "marital_status": "Married",
+          "employment_status": "Employed",
+          "education": "Some College",
+          "status": "licensed",
+          "date_first_licensed": "2010-05",
+          "defensive_driving_course": false,
+          "rideshare_use": false,
+          "sr22_required": false,
+          "student_away": false,
+          "good_student": false,
+          "full_time_student": false,
+          "violations": [],
+          "accidents": [],
+          "first_name": "[first name]",
+          "last_name": "[last name]",
+          "drivers_license_number": "[licence number]",
+          "license_state": "CA",
+          "military_affiliation": "none",
+          "occupation": "Dental Assistant",
+          "industry": "Healthcare",
+          "employer_sector": "private"
+        }
+      ],
+      "vehicles": [
+        {
+          "year": 2021,
+          "make": "Nissan",
+          "model": "Sentra",
+          "body_style": "SV FWD 4D SED GAS",
+          "ownership": "financed",
+          "cost": 21800,
+          "bought_new": true,
+          "purchase_date": "2021-06-12",
+          "primary_use": "Commute",
+          "annual_mileage": 12000,
+          "anti_theft": "None",
+          "anti_lock_brakes": true,
+          "daytime_running_lights": true,
+          "garaging_zip": "90011",
+          "trim": "SV",
+          "principal_driver": 2,
+          "owner": "spouse",
+          "one_way_miles": 11,
+          "commute_days": 5,
+          "engine": {
+            "description": "2.0L 4-cylinder",
+            "cylinders": 4,
+            "fuel": "gas",
+            "displacement_l": 2
+          },
+          "lienholder": "Nissan Motor Acceptance Company",
+          "lienholder_type": "lender"
+        },
+        {
+          "year": 2010,
+          "make": "Toyota",
+          "model": "Tacoma",
+          "body_style": "BASE 2WD 4D ACCESS CAB GAS",
+          "ownership": "owned",
+          "cost": 19500,
+          "bought_new": false,
+          "purchase_date": "2017-04-02",
+          "primary_use": "Commute",
+          "annual_mileage": 14000,
+          "anti_theft": "None",
+          "anti_lock_brakes": true,
+          "daytime_running_lights": true,
+          "garaging_zip": "90011",
+          "trim": "Base",
+          "principal_driver": 1,
+          "owner": "self",
+          "one_way_miles": 14,
+          "commute_days": 5,
+          "engine": {
+            "description": "2.7L 4-cylinder",
+            "cylinders": 4,
+            "fuel": "gas",
+            "displacement_l": 2.7
+          }
+        }
+      ]
+    },
+    "property": {
+      "year_built": 1924,
+      "square_feet": 1050,
+      "stories": 1,
+      "bathrooms": 1,
+      "units": 1,
+      "household": 4,
+      "occupancy": "tenant occupied",
+      "devices": [
+        "smoke alarm",
+        "deadbolts"
+      ],
+      "losses": [],
+      "pets": true
+    },
+    "age": 35,
+    "months_at_residence": 62,
+    "effective_date": "2026-12-01",
+    "military_affiliation": "none",
+    "employer_sector": "private"
+  },
+  "identity": {
+    "first_name": "[first name]",
+    "last_name": "[last name]",
+    "dob": "1991-08-14",
+    "street": "[street address]",
+    "city": "Los Angeles",
+    "email": "[email]",
+    "phone": "[phone]"
+  },
+  "lines": {
+    "auto": {
+      "bi": "30/60",
+      "pd": 15,
+      "um": "30/60",
+      "comp_deductible": 1000,
+      "coll_deductible": 1000
+    }
+  }
+}
+
+Known unstated fields and reasons:
+[
+  {
+    "question": "vin",
+    "asked_by": [
+      "allstate",
+      "directauto",
+      "progressive",
+      "statefarm",
+      "thegeneral"
+    ],
+    "why": "left out deliberately; the car is stated by year, make, model, trim and body"
+  },
+  {
+    "question": "violation while working",
+    "asked_by": [
+      "allstate",
+      "statefarm"
+    ],
+    "why": "not one of the supplied facts"
+  }
+]
